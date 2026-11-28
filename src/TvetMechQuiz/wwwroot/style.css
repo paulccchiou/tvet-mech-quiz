@@ -432,7 +432,9 @@ button.danger:hover { background: var(--danger-bg); }
 #img-modal-img.zoomed {
   max-width: none;
   max-height: none;
+  width: auto;
   height: auto;
+  margin: 0 auto;
   cursor: zoom-out;
 }
 

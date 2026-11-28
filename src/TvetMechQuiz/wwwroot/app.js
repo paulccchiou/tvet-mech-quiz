@@ -980,7 +980,7 @@ function highlight(text, query) {
 }
 
 // ===== Maximized Image Modal =====
-let modalZoom = null; // null = fit-to-screen, otherwise scale factor (e.g. 1.0, 1.25, 1.5, ...)
+let modalZoom = 1.0; // null = fit-to-screen, otherwise scale factor (default 1.0 = original size)
 
 function applyModalZoom() {
   const img = document.getElementById("img-modal-img");
@@ -992,9 +992,13 @@ function applyModalZoom() {
     body.classList.remove("zoomed");
     pct.textContent = "適應";
   } else {
-    const baseW = img.naturalWidth || 900;
     img.className = "zoomed";
-    img.style.width = `${Math.round(baseW * modalZoom)}px`;
+    if (modalZoom === 1.0) {
+      img.style.width = "";
+    } else {
+      const baseW = img.naturalWidth || 900;
+      img.style.width = `${Math.round(baseW * modalZoom)}px`;
+    }
     body.classList.add("zoomed");
     pct.textContent = `${Math.round(modalZoom * 100)}%`;
   }
@@ -1004,10 +1008,14 @@ function openImageModal(src, title) {
   if (!src) return;
   const modal = document.getElementById("img-modal");
   const img = document.getElementById("img-modal-img");
+  const body = document.getElementById("img-modal-body");
   document.getElementById("img-modal-title").textContent = title || "原卷題目截圖";
-  modalZoom = null;
+  modalZoom = 1.0;
+  img.onload = () => applyModalZoom();
   img.src = src;
   applyModalZoom();
+  body.scrollTop = 0;
+  body.scrollLeft = 0;
   modal.hidden = false;
   document.body.classList.add("modal-open");
 }
