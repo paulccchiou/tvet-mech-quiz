@@ -1,0 +1,2082 @@
+{
+  "39": {
+    "question_zh": "這些衣服還是_____，所以你需要把它們晾在太陽下把水分去除。",
+    "options_zh": {
+      "A": "赤裸的",
+      "B": "乾燥的",
+      "C": "薄的",
+      "D": "溼的"
+    },
+    "passage_zh": ""
+  },
+  "40": {
+    "question_zh": "臺灣「蝶王」王冠閎在小學三年級時_____學校游泳隊，從此開啟了他的游泳旅程。",
+    "options_zh": {
+      "A": "阻擋",
+      "B": "加入",
+      "C": "拉",
+      "D": "租"
+    },
+    "passage_zh": ""
+  },
+  "41": {
+    "question_zh": "這位老師對待所有學生都_____，給予每位學生相同的成功機會。",
+    "options_zh": {
+      "A": "粗心地",
+      "B": "平等地",
+      "C": "立即地",
+      "D": "安靜地"
+    },
+    "passage_zh": ""
+  },
+  "42": {
+    "question_zh": "這間飯店距離寧靜美麗的海灘僅幾步之遙，是一個_____放鬆的好地方。",
+    "options_zh": {
+      "A": "困難的",
+      "B": "可怕的",
+      "C": "多岩石的",
+      "D": "合適的"
+    },
+    "passage_zh": ""
+  },
+  "43": {
+    "question_zh": "為了_____更多顧客，這家烘焙咖啡館連續三天推出每杯咖啡 8 折的優惠。",
+    "options_zh": {
+      "A": "吸引",
+      "B": "責怪",
+      "C": "藉口",
+      "D": "預防"
+    },
+    "passage_zh": ""
+  },
+  "44": {
+    "question_zh": "提前一兩天的氣象預報相當_____，大多數時候都能提供正確的天氣資訊。",
+    "options_zh": {
+      "A": "準確的",
+      "B": "懷疑的",
+      "C": "錯誤的",
+      "D": "劣質的"
+    },
+    "passage_zh": ""
+  },
+  "45": {
+    "question_zh": "艾咪（Amy）在測量了她的身體_____後，確定自己發高燒了。",
+    "options_zh": {
+      "A": "存在",
+      "B": "影像",
+      "C": "結構",
+      "D": "體溫"
+    },
+    "passage_zh": ""
+  },
+  "46": {
+    "question_zh": "當頒獎人_____舒淇為第 30 屆釜山影展最佳導演獎得主時，全場觀眾起立鼓掌。",
+    "options_zh": {
+      "A": "宣布",
+      "B": "流傳",
+      "C": "檢查",
+      "D": "保存"
+    },
+    "passage_zh": ""
+  },
+  "47": {
+    "question_zh": "買車時，想要省錢的人會選擇二手車，因為這是一個更實惠的_____。",
+    "options_zh": {
+      "A": "選擇",
+      "B": "材料",
+      "C": "數量",
+      "D": "樣本"
+    },
+    "passage_zh": ""
+  },
+  "48": {
+    "question_zh": "提姆（Tim）_____被布農族的八部合音所感動，他夢想著有一天能在舞台上與他們一起唱歌。",
+    "options_zh": {
+      "A": "生氣地",
+      "B": "勇敢地",
+      "C": "深深地",
+      "D": "公開地"
+    },
+    "passage_zh": ""
+  },
+  "49": {
+    "question_zh": "Customer:  Hi, do you sell phone chargers?\nClerk:\nYes, over there. Take a look, please.\nCustomer:  Great, I’ll take this one. How much is it?\nClerk:\nThat’ll be NT$ 350.      .\nCustomer:  No, just the charger.\nClerk:\nOK, got it.",
+    "options_zh": {
+      "A": "這樣就夠了嗎？（還有需要其他東西嗎？）",
+      "B": "還有其他東西嗎？",
+      "C": "付現還是刷卡？",
+      "D": "它很好用，對吧？"
+    },
+    "passage_zh": ""
+  },
+  "50": {
+    "question_zh": "Jane:  Did you go to the BLACKPINK concert?\nTom:  Nope. I was busy preparing for a singing competition.\nJane:  Oh! And did you go to the TWICE concert?\nTom:       .\nJane:  Lucky you! You got the tickets! I wish I were there with you.",
+    "options_zh": {
+      "A": "他們再也不會來了。",
+      "B": "我和同學一起去的。",
+      "C": "我不是這兩個團體的粉絲。",
+      "D": "你上次和我唱得非常好。"
+    },
+    "passage_zh": ""
+  },
+  "51": {
+    "question_zh": "Liz:  I’m going to the supermarket to pick up two boxes of mandarin oranges. My mother ordered\nthem for Chinese New Year.\nJay:       .\nLiz:  They are a symbol of good fortune. We eat them to bring good luck.",
+    "options_zh": {
+      "A": "從什麼時候開始？",
+      "B": "哪一家超市？",
+      "C": "為什麼是橘子？",
+      "D": "有多少箱橘子？"
+    },
+    "passage_zh": ""
+  },
+  "52": {
+    "question_zh": "Brian:  I heard you’re learning Spanish. Is it hard?\nLily:  Yes, it is, but I like it.\nBrian:  You’re already 30.      .\nLily:  No, not at all. Age is not a big deal.",
+    "options_zh": {
+      "A": "你究竟會怎麼處理它？",
+      "B": "西班牙語不是你最喜歡的語言嗎？",
+      "C": "你什麼時候開始學西班牙語的？",
+      "D": "現在學新語言會不會太晚了？"
+    },
+    "passage_zh": ""
+  },
+  "53": {
+    "question_zh": "Peter:  Gosh. I left my bottled water on my bike.\nRose:  For the whole afternoon? Then don’t drink it. It’s hot outside. The sun may have heated\nit up.\nPeter:       .\nRose:  Chemicals from plastics may have got into the water. It’s not good for your health.\nPeter:  I didn’t know that!",
+    "options_zh": {
+      "A": "那又怎麼了？（有什麼關係？）",
+      "B": "我把腳踏車忘在哪裡了？",
+      "C": "太陽什麼時候下山？",
+      "D": "你為什麼把那個帶在身上？"
+    },
+    "passage_zh": ""
+  },
+  "54": {
+    "question_zh": "Mrs. Wu:  I’m going shopping. Would you mind picking up Jimmy at the sports center?\nMr. Wu:  I’d like to, but I’ll have an online meeting soon.\nMrs. Wu:  We’re out of food for dinner. There’s nothing left in the fridge.\nMr. Wu:       .\nMrs. Wu:  Great! You go book the restaurant now and I’ll get Jimmy.",
+    "options_zh": {
+      "A": "你對運動有興趣嗎？",
+      "B": "我現在可以去購物嗎？",
+      "C": "那 我們今晚可以出去吃。",
+      "D": "我們一起開線上會議吧。"
+    },
+    "passage_zh": ""
+  },
+  "55": {
+    "question_zh": "Ming:  Did you know the skills contest in Taipei last year?\nA-Mei:  The Asian Skills Competition at Nangang Exhibition Center?\nMing:  Yes. I was there. It was very impressive. The Taiwan team did a good job!\nA-Mei:       .\nMing:  Twenty-two in total. We won the team title; we were the best in Asia!",
+    "options_zh": {
+      "A": "我們拿到金牌了嗎？",
+      "B": "你是搭藍 22 公車去的嗎？",
+      "C": "你對汽車噴漆了解多少？",
+      "D": "我們兩年前也有參加比賽嗎？"
+    },
+    "passage_zh": ""
+  },
+  "56": {
+    "question_zh": "Ann:  Hey, I’m writing my resume. What should I put first?\nBen:  You can list your education first.\nAnn:  What’s next?      .\nBen:  Yes. My advice is that you list your past jobs going backwards in time, from your last job to\nyour first job.",
+    "options_zh": {
+      "A": "你的工作計畫？",
+      "B": "我的工作經驗嗎？",
+      "C": "何時開始工作？",
+      "D": "為什麼應徵這份工作？"
+    },
+    "passage_zh": ""
+  },
+  "57": {
+    "question_zh": "Dave:\nGrandma, you need to renew your driver’s license if you want to keep driving.\nGrandma:  But I’m just 71. I thought only people over 75 had to do it.\nDave:\nNot anymore. The new rules say people have to renew their licenses at 70 now.\nGrandma:  That won’t be a problem. I’m very healthy.      .\nDave:\nI totally agree, Grandma. I believe I’ll still get rides from you.",
+    "options_zh": {
+      "A": "也許我現在應該把車賣掉。",
+      "B": "也許是我該停止開車的時候了。",
+      "C": "我確信我能換發駕照。",
+      "D": "我要等到 70 歲才去換駕照。"
+    },
+    "passage_zh": ""
+  },
+  "58": {
+    "question_zh": "Willy:  Did you hear that Dr. Jane Goodall ( 珍古德博士 ) passed away last year?\nJoan:  It’s so sad. She spent her whole life studying chimpanzees in Africa.\nWilly:  Yes.       So now we know better how chimpanzees behave in the wild.",
+    "options_zh": {
+      "A": "她花了很多心力在保護海洋上。",
+      "B": "她真的幫助人們了解這些動物。",
+      "C": "她給了非洲貧窮兒童許多的愛。",
+      "D": "她確實鼓勵人們照顧流浪貓。"
+    },
+    "passage_zh": ""
+  },
+  "59": {
+    "question_zh": "（請見原卷截圖）",
+    "options_zh": {
+      "A": "在……之中",
+      "B": "在……期間",
+      "C": "在……附近",
+      "D": "在……對面"
+    },
+    "passage_zh": "▲ 下篇短文共有4 個空格，為第21 － 24 題，請依短文文意，選出一個最適合該空格的答案。\n5 月 18 日是國際航海婦女節（International Day for Women in Maritime），旨在表彰女性在海洋運輸業中的重要性。2025 年的主題是「女性的海洋機會」（An Ocean of Opportunities for Women）。在臺灣，女性僅佔航海人員的 4%。在 260 名女性航海人員_____，許多人證明瞭航海可以是一份有回報的職涯。黃昭玲便是開路先鋒之一。曾任船長的黃昭玲是臺灣第一位且唯一的女性引水人（harbor pilot）。身為引水人，她引導船舶安全進出港口，這是一份_____需要冒險的工作，例如在大浪中爬上移動中的船舶。另一位先驅是臺灣第一位女性油輪船長林嘉玲。林嘉玲的工作是確保臺灣所有港口都能可靠地運送石油，_____天氣有多糟。黃昭玲和林嘉玲有著艱辛的職涯道路，鑑於女性航海人員面臨各種挑戰，包括船上設施不足。今天，海運業正努力營造性別友善的職場_____。這些努力正在見證成果，臺灣女性船長人數從大約十年前的 6 人增加到 2024 年的 22 人。"
+  },
+  "60": {
+    "question_zh": "（請見原卷截圖）",
+    "options_zh": {
+      "A": "國內的",
+      "B": "偏遠的",
+      "C": "簡單的",
+      "D": "艱難的、辛苦的"
+    },
+    "passage_zh": "▲ 下篇短文共有4 個空格，為第21 － 24 題，請依短文文意，選出一個最適合該空格的答案。\n5 月 18 日是國際航海婦女節（International Day for Women in Maritime），旨在表彰女性在海洋運輸業中的重要性。2025 年的主題是「女性的海洋機會」（An Ocean of Opportunities for Women）。在臺灣，女性僅佔航海人員的 4%。在 260 名女性航海人員之中，許多人證明瞭航海可以是一份有回報的職涯。黃昭玲便是開路先鋒之一。曾任船長的黃昭玲是臺灣第一位且唯一的女性引水人（harbor pilot）。身為引水人，她引導船舶安全進出港口，這是一份_____需要冒險的工作，例如在大浪中爬上移動中的船舶。另一位先驅是臺灣第一位女性油輪船長林嘉玲。林嘉玲的工作是確保臺灣所有港口都能可靠地運送石油，_____天氣有多糟。黃昭玲和林嘉玲有著艱辛的職涯道路，鑑於女性航海人員面臨各種挑戰，包括船上設施不足。今天，海運業正努力營造性別友善的職場_____。這些努力正在見證成果，臺灣女性船長人數從大約十年前的 6 人增加到 2024 年的 22 人。"
+  },
+  "61": {
+    "question_zh": "（請見原卷截圖）",
+    "options_zh": {
+      "A": "即使、縱使",
+      "B": "正好在……的地方",
+      "C": "否則",
+      "D": "以便"
+    },
+    "passage_zh": "▲ 下篇短文共有4 個空格，為第21 － 24 題，請依短文文意，選出一個最適合該空格的答案。\n5 月 18 日是國際航海婦女節（International Day for Women in Maritime），旨在表彰女性在海洋運輸業中的重要性。2025 年的主題是「女性的海洋機會」（An Ocean of Opportunities for Women）。在臺灣，女性僅佔航海人員的 4%。在 260 名女性航海人員之中，許多人證明瞭航海可以是一份有回報的職涯。黃昭玲便是開路先鋒之一。曾任船長的黃昭玲是臺灣第一位且唯一的女性引水人（harbor pilot）。身為引水人，她引導船舶安全進出港口，這是一份艱難需要冒險的工作，例如在大浪中爬上移動中的船舶。另一位先驅是臺灣第一位女性油輪船長林嘉玲。林嘉玲的工作是確保臺灣所有港口都能可靠地運送石油，_____天氣有多糟。黃昭玲和林嘉玲有著艱辛的職涯道路，鑑於女性航海人員面臨各種挑戰，包括船上設施不足。今天，海運業正努力營造性別友善的職場_____。這些努力正在見證成果，臺灣女性船長人數從大約十年前的 6 人增加到 2024 年的 22 人。"
+  },
+  "62": {
+    "question_zh": "（請見原卷截圖）",
+    "options_zh": {
+      "A": "構成職涯障礙",
+      "B": "增加遠洋船隻",
+      "C": "改善女性就業",
+      "D": "提高女性工作挑戰"
+    },
+    "passage_zh": "▲ 下篇短文共有4 個空格，為第21 － 24 題，請依短文文意，選出一個最適合該空格的答案。\n5 月 18 日是國際航海婦女節（International Day for Women in Maritime），旨在表彰女性在海洋運輸業中的重要性。2025 年的主題是「女性的海洋機會」（An Ocean of Opportunities for Women）。在臺灣，女性僅佔航海人員的 4%。在 260 名女性航海人員之中，許多人證明瞭航海可以是一份有回報的職涯。黃昭玲便是開路先鋒之一。曾任船長的黃昭玲是臺灣第一位且唯一的女性引水人（harbor pilot）。身為引水人，她引導船舶安全進出港口，這是一份艱難需要冒險的工作，例如在大浪中爬上移動中的船舶。另一位先驅是臺灣第一位女性油輪船長林嘉玲。林嘉玲的工作是確保臺灣所有港口都能可靠地運送石油，即使天氣有多糟。黃昭玲和林嘉玲有著艱辛的職涯道路，鑑於女性航海人員面臨各種挑戰，包括船上設施不足。今天，海運業正努力營造性別友善的職場_____。這些努力正在見證成果，臺灣女性船長人數從大約十年前的 6 人增加到 2024 年的 22 人。"
+  },
+  "63": {
+    "question_zh": "（請見原卷截圖）",
+    "options_zh": {
+      "A": "空氣品質",
+      "B": "交通流量",
+      "C": "水域安全",
+      "D": "在地文化"
+    },
+    "passage_zh": "▲ 下篇短文共有4 個空格，為第25 － 28 題，請依短文文意，選出一個最適合該空格的答案。\n淡江大橋自 2019 年起開始施工，並於今年完工啟用。它的興建是因為淡水和八里地區近年來快速成長，現在有更多人往返於兩地之間。一旦通車，人們在兩地之間往返時大約可以節省半小時。除了讓_____順暢之外，這座橋樑也將以其特殊的建築風格吸引遊客。它由世界著名的建築師札哈·哈蒂（Zaha Hadid）設計。淡江大橋是臺灣第一座透過國際設計競圖_____的橋樑，將成為世界最長的單塔不對稱斜張橋。展現出藝術與美感，這座 200 公尺高的橋塔直衝天際，_____舞者正雙手合十祈禱。此外，這座橋的造型與淡水河上的夕陽相得益彰，使景致更加引人注目。遊客可以在這裡欣賞河岸風光。憑藉著淡水和八里之間更短的通行時間與其獨特的美感，淡江大橋將在_____中扮演重要角色。這座橋絕對會為臺灣北部民眾帶來交通便利與遊憩效益。"
+  },
+  "64": {
+    "question_zh": "（請見原卷截圖）",
+    "options_zh": {
+      "A": "選出（過去分詞）",
+      "B": "選出（現在分詞）",
+      "C": "被選出",
+      "D": "被選出（不定詞）"
+    },
+    "passage_zh": "▲ 下篇短文共有4 個空格，為第25 － 28 題，請依短文文意，選出一個最適合該空格的答案。\n淡江大橋自 2019 年起開始施工，並於今年完工啟用。它的興建是因為淡水和八里地區近年來快速成長，現在有更多人往返於兩地之間。一旦通車，人們在兩地之間往返時大約可以節省半小時。除了讓交通流量順暢之外，這座橋樑也將以其特殊的建築風格吸引遊客。它由世界著名的建築師札哈·哈蒂（Zaha Hadid）設計。淡江大橋是臺灣第一座透過國際設計競圖_____的橋樑，將成為世界最長的單塔不對稱斜張橋。展現出藝術與美感，這座 200 公尺高的橋塔直衝天際，_____舞者正雙手合十祈禱。此外，這座橋的造型與淡水河上的夕陽相得益彰，使景致更加引人注目。遊客可以在這裡欣賞河岸風光。憑藉著淡水和八里之間更短的通行時間與其獨特的美感，淡江大橋將在_____中扮演重要角色。這座橋絕對會為臺灣北部民眾帶來交通便利與遊憩效益。"
+  },
+  "65": {
+    "question_zh": "（請見原卷截圖）",
+    "options_zh": {
+      "A": "彷彿、好像",
+      "B": "以防萬一",
+      "C": "以便",
+      "D": "只要"
+    },
+    "passage_zh": "▲ 下篇短文共有4 個空格，為第25 － 28 題，請依短文文意，選出一個最適合該空格的答案。\n淡江大橋自 2019 年起開始施工，並於今年完工啟用。它的興建是因為淡水和八里地區近年來快速成長，現在有更多人往返於兩地之間。一旦通車，人們在兩地之間往返時大約可以節省半小時。除了讓交通流量順暢之外，這座橋樑也將以其特殊的建築風格吸引遊客。它由世界著名的建築師札哈·哈蒂（Zaha Hadid）設計。淡江大橋是臺灣第一座透過國際設計競圖選出的橋樑，將成為世界最長的單塔不對稱斜張橋。展現出藝術與美感，這座 200 公尺高的橋塔直衝天際，_____舞者正雙手合十祈禱。此外，這座橋的造型與淡水河上的夕陽相得益彰，使景致更加引人注目。遊客可以在這裡欣賞河岸風光。憑藉著淡水和八里之間更短的通行時間與其獨特的美感，淡江大橋將在_____中扮演重要角色。這座橋絕對會為臺灣北部民眾帶來交通便利與遊憩效益。"
+  },
+  "66": {
+    "question_zh": "（請見原卷截圖）",
+    "options_zh": {
+      "A": "舞蹈與設計",
+      "B": "藝術與競賽",
+      "C": "施工與宗教",
+      "D": "交通與觀光"
+    },
+    "passage_zh": "▲ 下篇短文共有4 個空格，為第25 － 28 題，請依短文文意，選出一個最適合該空格的答案。\n淡江大橋自 2019 年起開始施工，並於今年完工啟用。它的興建是因為淡水和八里地區近年來快速成長，現在有更多人往返於兩地之間。一旦通車，人們在兩地之間往返時大約可以節省半小時。除了讓交通流量順暢之外，這座橋樑也將以其特殊的建築風格吸引遊客。它由世界著名的建築師札哈·哈蒂（Zaha Hadid）設計。淡江大橋是臺灣第一座透過國際設計競圖選出的橋樑，將成為世界最長的單塔不對稱斜張橋。展現出藝術與美感，這座 200 公尺高的橋塔直衝天際，彷彿舞者正雙手合十祈禱。此外，這座橋的造型與淡水河上的夕陽相得益彰，使景致更加引人注目。遊客可以在這裡欣賞河岸風光。憑藉著淡水和八里之間更短的通行時間與其獨特的美感，淡江大橋將在_____中扮演重要角色。這座橋絕對會為臺灣北部民眾帶來交通便利與遊憩效益。"
+  },
+  "67": {
+    "question_zh": "艾莎在她的部落格上發布了什麼？",
+    "options_zh": {
+      "A": "家庭生活",
+      "B": "義大利麵菜單",
+      "C": "電影評論",
+      "D": "學校活動"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第 29 － 30 題\nElsa is telling Pam about her new hobby. Answer the questions based on the conversation and the blog.\nElsa:  Hey, Pam, I’ve started a blog.\nPam:  Really? What kind of things do you post?\nElsa:  Anything I feel like posting.\nPam:  You have to be careful about your personal information.\nElsa:  Of course! I never give out personal information like my address or things like that.\nPam:  And will you link to other sites and other blogs?\nElsa:  Yes, I’ll link to good podcasting blogs.\nElsa’s Blog\nHome\nBlog\nAbout Me\nContact\nRecent Posts\nApril 2, 2026\nWatched Barbie this afternoon with Mom and Dad. I think it is a great movie. Mom and I like it very much, but Dad doesn’t seem impressed. I found some very interesting reviews. Will add links to these blogs when I have finished reading them.\nApril 6, 2026\nHi, I’m Elsa.\nAunt Nancy came to visit today. We haven’t seen her for almost two years. She is my mom’s youngest sister and a successful scientist. She asked what I wanted to be in the future. I said I had no idea at all. But, now I’ll start to think about it.\nApril 8, 2026\nWent to Pa Pasta with Mom. The owner is an Italian chef. He and his wife are my uncle’s friends. They met when my uncle studied in Italy. My favorite dish is Beef Risotto (beef stew with rice).\nMom ordered Spaghetti Vongole (white wine clam pasta). We both had ice cream for dessert. Happy time!"
+  },
+  "68": {
+    "question_zh": "根據文章，艾莎接下來最可能會對她的部落格做什麼？",
+    "options_zh": {
+      "A": "發布她的學校活動。",
+      "B": "連結到南希阿姨的部落格。",
+      "C": "連結到電影評論部落格。",
+      "D": "公布她的住址和出生年月日。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第 29 － 30 題\nElsa is telling Pam about her new hobby. Answer the questions based on the conversation and the blog.\nElsa:  Hey, Pam, I’ve started a blog.\nPam:  Really? What kind of things do you post?\nElsa:  Anything I feel like posting.\nPam:  You have to be careful about your personal information.\nElsa:  Of course! I never give out personal information like my address or things like that.\nPam:  And will you link to other sites and other blogs?\nElsa:  Yes, I’ll link to good podcasting blogs.\nElsa’s Blog\nHome\nBlog\nAbout Me\nContact\nRecent Posts\nApril 2, 2026\nWatched Barbie this afternoon with Mom and Dad. I think it is a great movie. Mom and I like it very much, but Dad doesn’t seem impressed. I found some very interesting reviews. Will add links to these blogs when I have finished reading them.\nApril 6, 2026\nHi, I’m Elsa.\nAunt Nancy came to visit today. We haven’t seen her for almost two years. She is my mom’s youngest sister and a successful scientist. She asked what I wanted to be in the future. I said I had no idea at all. But, now I’ll start to think about it.\nApril 8, 2026\nWent to Pa Pasta with Mom. The owner is an Italian chef. He and his wife are my uncle’s friends. They met when my uncle studied in Italy. My favorite dish is Beef Risotto (beef stew with rice).\nMom ordered Spaghetti Vongole (white wine clam pasta). We both had ice cream for dessert. Happy time!"
+  },
+  "69": {
+    "question_zh": "根據折線圖，2004 年至 2024 年臺灣能源供應的趨勢之一是什麼？",
+    "options_zh": {
+      "A": "天然氣發電量在過去 20 年中逐漸減少。",
+      "B": "核能自 2004 年以來一直佔能源供應的 10% 以上。",
+      "C": "煤炭與煤炭產品自 2004 年以來一直供應約 30% 的總能源。",
+      "D": "石油及石油產品供應的能源在過去 20 年中穩步增加。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第 31 － 32 題\nRead the following line chart and paragraph about energy. Then answer the questions.\nEnergy Supply in Taiwan from 2004 to 2024\n(能源供應折線圖省略)\nRenewable energy in Taiwan includes solar energy. Solar energy comes from natural sources, renews quickly, and does not produce large amounts of greenhouse gases. When considering the transition to solar energy, it is important to weigh both the advantages and disadvantages. One major advantage of solar energy is that sunlight is plentiful and does not run out like natural gas or oil. Solar power can also help lower electricity bills. Besides, with owned solar panels, the property value can be increased. However, solar energy has some challenges. Since it depends on sunlight, we need battery storage systems to save the energy for cloudy days and nighttime. Although these systems are quite expensive, they provide limited energy storage. In addition, solar panels also require a lot of space, which can be a problem in crowded urban areas."
+  },
+  "70": {
+    "question_zh": "根據段落，下列何者是太陽能的挑戰？",
+    "options_zh": {
+      "A": "房屋價值與汙染疑慮",
+      "B": "能源來源與溫室氣體",
+      "C": "能源成本與天氣依賴性",
+      "D": "能源儲存與空間需求"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第 31 － 32 題\nRead the following line chart and paragraph about energy. Then answer the questions.\nEnergy Supply in Taiwan from 2004 to 2024\n(能源供應折線圖省略)\nRenewable energy in Taiwan includes solar energy. Solar energy comes from natural sources, renews quickly, and does not produce large amounts of greenhouse gases. When considering the transition to solar energy, it is important to weigh both the advantages and disadvantages. One major advantage of solar energy is that sunlight is plentiful and does not run out like natural gas or oil. Solar power can also help lower electricity bills. Besides, with owned solar panels, the property value can be increased. However, solar energy has some challenges. Since it depends on sunlight, we need battery storage systems to save the energy for cloudy days and nighttime. Although these systems are quite expensive, they provide limited energy storage. In addition, solar panels also require a lot of space, which can be a problem in crowded urban areas."
+  },
+  "71": {
+    "question_zh": "根據圖表，下列何者正確？",
+    "options_zh": {
+      "A": "起司工廠（The Cheesecake Factory）的單店營收是鼎泰豐的一半。",
+      "B": "Nobu 餐廳的單店營收高於 Mastro's 餐廳。",
+      "C": "Nobu 餐廳的單店營收高於 Del Frisco's Double Eagle Steak House。",
+      "D": "Smith and Wollensky 的單店營收比鼎泰豐多一百萬美元。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第 33 － 35 題\nAs the chart below shows, Din Tai Fung ( 鼎泰豐 ) has emerged as the top-performing restaurant in the United States ( US ) in terms of revenue per store, according to the 2025 Technomic Top 500 Chain Restaurant Report.\nFounded in 1958 in Taiwan as a cooking oil business, Din Tai Fung began selling xiao long bao in 1972 in Taipei. About 25 years later, it opened its first American branch store in Los Angeles. Over the years, it has expanded to 180 branch stores in 13 countries around the world.\nDin Tai Fung’s success was not achieved through expensive ads. Instead, the restaurant chain has built its brand on global consistent product excellence, operational discipline, and social media buzz. Whether in Los Angeles or Taipei, customers experience the same taste and service. Every Din Tai Fung xiao long bao is folded exactly 18 times and weighs precisely 21 grams. Through glass walls, customers can see chefs in the kitchen, making xiao long bao with exactness and care. The way the chefs make the food, the steam coming off the baskets, and the perfect look of each dish all make for great photos and videos. Customers post the pictures and share their dining experience widely online, giving the brand effective publicity. The consistent quality, combined with visual pleasure and the power of social media, has made Din Tai Fung successful and popular in the US.\nrevenue 營收\nThe Revenue per Store for the US Restaurant Chains\n(美國連鎖餐廳單店營收長條圖數據省略)"
+  },
+  "72": {
+    "question_zh": "下列何者「未」被提及為使鼎泰豐成功的原因？",
+    "options_zh": {
+      "A": "每個小籠包都捏褶 18 次、重 21 公克。",
+      "B": "鼎泰豐在全球 13 個國家擁有 180 家分店。",
+      "C": "顧客可以在玻璃牆的廚房內看到廚師準備食物。",
+      "D": "任何分店的顧客服務與餐點口味都一樣。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第 33 － 35 題\nAs the chart below shows, Din Tai Fung ( 鼎泰豐 ) has emerged as the top-performing restaurant in the United States ( US ) in terms of revenue per store, according to the 2025 Technomic Top 500 Chain Restaurant Report.\nFounded in 1958 in Taiwan as a cooking oil business, Din Tai Fung began selling xiao long bao in 1972 in Taipei. About 25 years later, it opened its first American branch store in Los Angeles. Over the years, it has expanded to 180 branch stores in 13 countries around the world.\nDin Tai Fung’s success was not achieved through expensive ads. Instead, the restaurant chain has built its brand on global consistent product excellence, operational discipline, and social media buzz. Whether in Los Angeles or Taipei, customers experience the same taste and service. Every Din Tai Fung xiao long bao is folded exactly 18 times and weighs precisely 21 grams. Through glass walls, customers can see chefs in the kitchen, making xiao long bao with exactness and care. The way the chefs make the food, the steam coming off the baskets, and the perfect look of each dish all make for great photos and videos. Customers post the pictures and share their dining experience widely online, giving the brand effective publicity. The consistent quality, combined with visual pleasure and the power of social media, has made Din Tai Fung successful and popular in the US.\nrevenue 營收\nThe Revenue per Store for the US Restaurant Chains\n(美國連鎖餐廳單店營收長條圖數據省略)"
+  },
+  "73": {
+    "question_zh": "關於鼎泰豐的商業歷史，下列順序何者正確？\na. 於 1972 年開始販售小籠包。\nb. 開設第一家美國分店。\nc. 於臺灣創立食用油生意。\nd. 獲得美國單店最高營收。",
+    "options_zh": {
+      "A": "a → b → c → d",
+      "B": "a → d → c → b",
+      "C": "c → a → b → d",
+      "D": "c → d → b → a"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第 33 － 35 題\nAs the chart below shows, Din Tai Fung ( 鼎泰豐 ) has emerged as the top-performing restaurant in the United States ( US ) in terms of revenue per store, according to the 2025 Technomic Top 500 Chain Restaurant Report.\nFounded in 1958 in Taiwan as a cooking oil business, Din Tai Fung began selling xiao long bao in 1972 in Taipei. About 25 years later, it opened its first American branch store in Los Angeles. Over the years, it has expanded to 180 branch stores in 13 countries around the world.\nDin Tai Fung’s success was not achieved through expensive ads. Instead, the restaurant chain has built its brand on global consistent product excellence, operational discipline, and social media buzz. Whether in Los Angeles or Taipei, customers experience the same taste and service. Every Din Tai Fung xiao long bao is folded exactly 18 times and weighs precisely 21 grams. Through glass walls, customers can see chefs in the kitchen, making xiao long bao with exactness and care. The way the chefs make the food, the steam coming off the baskets, and the perfect look of each dish all make for great photos and videos. Customers post the pictures and share their dining experience widely online, giving the brand effective publicity. The consistent quality, combined with visual pleasure and the power of social media, has made Din Tai Fung successful and popular in the US.\nrevenue 營收\nThe Revenue per Store for the US Restaurant Chains\n(美國連鎖餐廳單店營收長條圖數據省略)"
+  },
+  "74": {
+    "question_zh": "下列何者是上文的最佳結論？",
+    "options_zh": {
+      "A": "在手機的世界裡，青少年將花更多時間在虛擬實境和線上購物等數位科技上。這些科技將幫助他們有效解決問題，因此公司應該開發新功能來滿足他們的需求。",
+      "B": "為了解決這些擔憂，應該允許青少年使用社群媒體兩個原因：結交新朋友以及與人們面對面交談。透過這種方式，他們將對自己的未來更有信心。",
+      "C": "智慧型手機已成為日常生活的一部分。隨著應用程式變得更有趣，青少年無法避免使用數位設備。因此，父母應該幫助孩子從科技中受益，而不是嚴格限制他們的手機使用。",
+      "D": "為了解決這些問題，建議採取以下行動。首先，孩子們應該花更多時間與人面對面互動，而不是在線上交流。此外，學校應該提供更多時間和空間進行自由、無人監督的遊戲。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第 36 － 38 題\nRecent studies show that teenagers experience more anxiety and mental health issues than those in earlier generations. In his book The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness, Professor Jonathan Haidt explains that two major changes in childhood are mainly responsible for their problems.\nFirst, these young people lost real-world freedom during childhood. Their parents tended to protect them too much and carefully control their daily activities. They were not encouraged to explore outdoors, take risks, and solve problems independently. As a result, they might have missed many opportunities to develop confidence and independence. According to Professor Haidt, plenty of free, unsupervised outdoor play is important for healthy development. Without outdoor play, children may be less willing to try new things as they grow into teenagers.\nAnother major change is the shift from a play-based childhood to a phone-based one. Since childhood, these young people have often spent many hours using smartphones and social media for leisure activities. This leads to several problems. For example, they do not get enough sleep because of long hours on screens. Instead of interacting face to face, they often communicate online, making them feel less connected to people in the real world. Also, constant phone messages and addictive apps make it hard for them to stay focused. When they cannot check their phones, they feel anxious."
+  },
+  "75": {
+    "question_zh": "根據文章，下列何者正確？",
+    "options_zh": {
+      "A": "太多自由、無人監督的活動使得青少年難以專注和睡眠。",
+      "B": "父母缺乏引導是造成青少年心理健康問題的主因。",
+      "C": "在以手機為主的童年中成長有助於青少年發展新技能並輕鬆交友。",
+      "D": "童年缺乏戶外遊戲以及過多的線上時間可能會導致青少年的焦慮問題。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第 36 － 38 題\nRecent studies show that teenagers experience more anxiety and mental health issues than those in earlier generations. In his book The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness, Professor Jonathan Haidt explains that two major changes in childhood are mainly responsible for their problems.\nFirst, these young people lost real-world freedom during childhood. Their parents tended to protect them too much and carefully control their daily activities. They were not encouraged to explore outdoors, take risks, and solve problems independently. As a result, they might have missed many opportunities to develop confidence and independence. According to Professor Haidt, plenty of free, unsupervised outdoor play is important for healthy development. Without outdoor play, children may be less willing to try new things as they grow into teenagers.\nAnother major change is the shift from a play-based childhood to a phone-based one. Since childhood, these young people have often spent many hours using smartphones and social media for leisure activities. This leads to several problems. For example, they do not get enough sleep because of long hours on screens. Instead of interacting face to face, they often communicate online, making them feel less connected to people in the real world. Also, constant phone messages and addictive apps make it hard for them to stay focused. When they cannot check their phones, they feel anxious."
+  },
+  "76": {
+    "question_zh": "根據文章，當父母過度保護孩子時，會發生什麼事？",
+    "options_zh": {
+      "A": "他們會更容易自己處理問題。",
+      "B": "他們會發展出強烈的團隊合作和冒險精神。",
+      "C": "他們會更難變得自信和獨立。",
+      "D": "他們清新環境中交朋友會沒有問題。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第 36 － 38 題\nRecent studies show that teenagers experience more anxiety and mental health issues than those in earlier generations. In his book The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness, Professor Jonathan Haidt explains that two major changes in childhood are mainly responsible for their problems.\nFirst, these young people lost real-world freedom during childhood. Their parents tended to protect them too much and carefully control their daily activities. They were not encouraged to explore outdoors, take risks, and solve problems independently. As a result, they might have missed many opportunities to develop confidence and independence. According to Professor Haidt, plenty of free, unsupervised outdoor play is important for healthy development. Without outdoor play, children may be less willing to try new things as they grow into teenagers.\nAnother major change is the shift from a play-based childhood to a phone-based one. Since childhood, these young people have often spent many hours using smartphones and social media for leisure activities. This leads to several problems. For example, they do not get enough sleep because of long hours on screens. Instead of interacting face to face, they often communicate online, making them feel less connected to people in the real world. Also, constant phone messages and addictive apps make it hard for them to stay focused. When they cannot check their phones, they feel anxious."
+  },
+  "77": {
+    "question_zh": "這篇文章主要在談論什麼？",
+    "options_zh": {
+      "A": "臺灣 AI 相關產品的市場",
+      "B": "臺灣電子產業的發展與進步",
+      "C": "人工智慧產業的發展",
+      "D": "臺灣電子製造商的例子"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第 39 － 42 題\nTaiwan is a global high-tech powerhouse because of its dynamic industries. Of these, the electronics industry is best known for its importance in the digital age. This industry has a competitive strength which was built from years of developing expertise in electronics manufacturing.\nElectronics manufacturing in Taiwan began around the mid-20th century. Initially, companies produced mainly components according to customers’ designs and requirements, functioning as contract manufacturers for other brands. In the process, they learned to adapt, innovate, and compete. By the 1990s, Taiwan had become a global leader in computer and notebook production. Major manufacturers developed the expert skills and knowledge for product designing and innovation. Today, some of them are able to provide a full range of electronics manufacturing services ( EMS ). These EMS providers serve various industries that include computing, communications, and consumer electronics. Four Taiwanese manufacturers have made it onto the list of the world’s top ten EMS providers.\nTaiwan’s electronics industry owes its success to several factors. First, there is a ready pool of professionals to meet industry needs. Secondly, official policies provide the necessary industrial support. Thirdly, a wide network of local suppliers adds to better efficiency and innovation. Last but not least, manufacturers pay special attention to producing high-quality products, rather than competing on price.\nCurrently, the great demand for AI products offers new business opportunities. Manufacturers who ride the wave of change are making more money from AI servers than from iPhones. For the first time, AI-related products have beaten consumer electronics in manufacturing business. In fact, Taiwan made over 80 percent of the world’s AI servers ( 伺服器 ) in 2025. Quite clearly, this demonstrates the ability of Taiwan’s electronics industry to move forward with technology."
+  },
+  "78": {
+    "question_zh": "根據文章，下列何者「不是」臺灣電子產業實力強大的重要原因？",
+    "options_zh": {
+      "A": "勞動力人才庫",
+      "B": "政府支援",
+      "C": "商業網絡（供應商網絡）",
+      "D": "產品價格"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第 39 － 42 題\nTaiwan is a global high-tech powerhouse because of its dynamic industries. Of these, the electronics industry is best known for its importance in the digital age. This industry has a competitive strength which was built from years of developing expertise in electronics manufacturing.\nElectronics manufacturing in Taiwan began around the mid-20th century. Initially, companies produced mainly components according to customers’ designs and requirements, functioning as contract manufacturers for other brands. In the process, they learned to adapt, innovate, and compete. By the 1990s, Taiwan had become a global leader in computer and notebook production. Major manufacturers developed the expert skills and knowledge for product designing and innovation. Today, some of them are able to provide a full range of electronics manufacturing services ( EMS ). These EMS providers serve various industries that include computing, communications, and consumer electronics. Four Taiwanese manufacturers have made it onto the list of the world’s top ten EMS providers.\nTaiwan’s electronics industry owes its success to several factors. First, there is a ready pool of professionals to meet industry needs. Secondly, official policies provide the necessary industrial support. Thirdly, a wide network of local suppliers adds to better efficiency and innovation. Last but not least, manufacturers pay special attention to producing high-quality products, rather than competing on price.\nCurrently, the great demand for AI products offers new business opportunities.Manufacturers who ride the wave of change are making more money from AI servers than from iPhones. For the first time, AI-related products have beaten consumer electronics in manufacturing business. In fact, Taiwan made over 80 percent of the world’s AI servers ( 伺服器 ) in 2025. Quite clearly, this demonstrates the ability of Taiwan’s electronics industry to move forward with technology."
+  },
+  "79": {
+    "question_zh": "第 4 段中的 “ride the wave of change” 意思最接近下列何者？",
+    "options_zh": {
+      "A": "放棄這些新機會",
+      "B": "在做出改變時遇到麻煩",
+      "C": "結果錯失了新機會",
+      "D": "利用、順應這項新變革"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第 39 － 42 題\nTaiwan is a global high-tech powerhouse because of its dynamic industries. Of these, the electronics industry is best known for its importance in the digital age. This industry has a competitive strength which was built from years of developing expertise in electronics manufacturing.\nElectronics manufacturing in Taiwan began around the mid-20th century. Initially, companies produced mainly components according to customers’ designs and requirements, functioning as contract manufacturers for other brands. In the process, they learned to adapt, innovate, and compete. By the 1990s, Taiwan had become a global leader in computer and notebook production. Major manufacturers developed the expert skills and knowledge for product designing and innovation. Today, some of them are able to provide a full range of electronics manufacturing services ( EMS ). These EMS providers serve various industries that include computing, communications, and consumer electronics. Four Taiwanese manufacturers have made it onto the list of the world’s top ten EMS providers.\nTaiwan’s electronics industry owes its success to several factors. First, there is a ready pool of professionals to meet industry needs. Secondly, official policies provide the necessary industrial support. Thirdly, a wide network of local suppliers adds to better efficiency and innovation. Last but not least, manufacturers pay special attention to producing high-quality products, rather than competing on price.\nCurrently, the great demand for AI products offers new business opportunities. Manufacturers who ride the wave of change are making more money from AI servers than from iPhones. For the first time, AI-related products have beaten consumer electronics in manufacturing business. In fact, Taiwan made over 80 percent of the world’s AI servers ( 伺服器 ) in 2025. Quite clearly, this demonstrates the ability of Taiwan’s electronics industry to move forward with technology."
+  },
+  "80": {
+    "question_zh": "根據文章，下列何者正確？",
+    "options_zh": {
+      "A": "有十家臺灣公司提供電子製造服務。",
+      "B": "臺灣在 1990 年代是全球最大的 AI 相關產品市場。",
+      "C": "對電子製造商而言，AI 伺服器的銷售情況比智慧型手機更好。",
+      "D": "早期的合約製造商為客戶設計新產品。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第 39 － 42 題\nTaiwan is a global high-tech powerhouse because of its dynamic industries. Of these, the electronics industry is best known for its importance in the digital age. This industry has a competitive strength which was built from years of developing expertise in electronics manufacturing.\nElectronics manufacturing in Taiwan__begin around the mid-20th century. Initially, companies produced mainly components according to customers’ designs and requirements, functioning as contract manufacturers for other brands. In the process, they learned to adapt, innovate, and compete. By the 1990s, Taiwan had become a global leader in computer and notebook production. Major manufacturers developed the expert skills and knowledge for product designing and innovation. Today, some of them are able to provide a full range of electronics manufacturing services ( EMS ). These EMS providers serve various industries that include computing, communications, and consumer electronics. Four Taiwanese manufacturers have made it onto the list of the world’s top ten EMS providers.\nTaiwan’s electronics industry owes its success to several factors. First, there is a ready pool of professionals to meet industry needs. Secondly, official policies provide the necessary industrial support. Thirdly, a wide network of local suppliers adds to better efficiency and innovation. Last but not least, manufacturers pay special attention to producing high-quality products, rather than competing on price.\nCurrently, the great demand for AI products offers new business opportunities. Manufacturers who ride the wave of change are making more money from AI servers than from iPhones. For the first time, AI-related products have beaten consumer electronics in manufacturing business. In fact, Taiwan made over 80 percent of the world’s AI servers ( 伺服器 ) in 2025. Quite clearly, this demonstrates the ability of Taiwan’s electronics industry to move forward with technology."
+  },
+  "234": {
+    "question_zh": "這名小孩正在用彩色粉筆在一張空白紙上______圖畫。",
+    "options_zh": {
+      "A": "畫",
+      "B": "加熱",
+      "C": "郵寄",
+      "D": "打字"
+    }
+  },
+  "235": {
+    "question_zh": "這個房間實在太______了，我甚至找不到空間放這些新椅子。",
+    "options_zh": {
+      "A": "有空的",
+      "B": "擁擠的",
+      "C": "空的",
+      "D": "正面的"
+    }
+  },
+  "236": {
+    "question_zh": "許多人已經攀登過臺灣玉山的主______，這是島上的最高點。",
+    "options_zh": {
+      "A": "基座",
+      "B": "山峰／山頂",
+      "C": "海岸",
+      "D": "山谷"
+    }
+  },
+  "237": {
+    "question_zh": "約翰看著牆上祖父的______後，高興地發現他和祖父長得真的很像。",
+    "options_zh": {
+      "A": "牛群",
+      "B": "珠寶",
+      "C": "肖像畫",
+      "D": "口哨"
+    }
+  },
+  "238": {
+    "question_zh": "人們觸碰雨林中的植物是有風險的，因為有些植物對人類來說可能是______的。",
+    "options_zh": {
+      "A": "流行的",
+      "B": "嫉妒的",
+      "C": "有毒的",
+      "D": "合理的"
+    }
+  },
+  "239": {
+    "question_zh": "政府有______來懲罰酒後駕車的人。",
+    "options_zh": {
+      "A": "權力／權威",
+      "B": "特價品／討價還價",
+      "C": "禮貌",
+      "D": "感染"
+    }
+  },
+  "240": {
+    "question_zh": "夜晚時，當有人經過時，公園裡的感應燈會______自動亮起。",
+    "options_zh": {
+      "A": "自動地",
+      "B": "有機地",
+      "C": "有生產力地",
+      "D": "自私地"
+    }
+  },
+  "241": {
+    "question_zh": "陳傑憲憑藉其出色的表現，______2024年世界棒球12強賽（WBSC Premier12）的MVP（最有價值球員）。",
+    "options_zh": {
+      "A": "以……命名",
+      "B": "取笑",
+      "C": "負責",
+      "D": "脫穎而出成為／獲選為"
+    }
+  },
+  "242": {
+    "question_zh": "瑪麗走向我並再次自我介紹。______，她以為我已經把她的名字忘光了。",
+    "options_zh": {
+      "A": "積極地",
+      "B": "完全地",
+      "C": "內部地",
+      "D": "顯然地"
+    }
+  },
+  "243": {
+    "question_zh": "我姊姊決定拋棄舊習慣，在她的人生中開啟嶄新的一頁。",
+    "options_zh": {
+      "A": "帶來",
+      "B": "繼續",
+      "C": "放棄",
+      "D": "偶遇"
+    }
+  },
+  "244": {
+    "question_zh": "爸爸：嘿，你老是在看手機！\n兒子：我知道。我只是喜歡打電動和看影片。\n爸爸：但如果你用太多手機，可能會傷害眼睛。\n兒子：____________\n爸爸：對啊，我們去慢跑吧。那更有趣。",
+    "options_zh": {
+      "A": "那我就應該少用一點。",
+      "B": "我應該換新手機嗎？",
+      "C": "你也喜歡看影片嗎？",
+      "D": "所以你應該玩線上遊戲。"
+    }
+  },
+  "245": {
+    "question_zh": "露西：你知道塑膠可能需要20年才能分解嗎？\n約翰：太糟了！我們真的需要少用塑膠。\n露西：我同意。____________\n約翰：好主意！我也會試試看。",
+    "options_zh": {
+      "A": "難怪我比較喜歡買塑膠容器。",
+      "B": "所以我所有飲料都繼續使用塑膠吸管。",
+      "C": "這就是為什麼我總是隨身攜帶自己的水壺。",
+      "D": "而且我確保把我買的所有東西都丟掉。"
+    }
+  },
+  "246": {
+    "question_zh": "攤商：這些蔬菜都是無化學添加的。\n顧客：看起來很棒。但雞蛋呢？____________\n攤商：當然！我們每天早晨直接從農場拿貨。它們是最好的。",
+    "options_zh": {
+      "A": "它們新鮮嗎？",
+      "B": "多少錢？",
+      "C": "是你種的嗎？",
+      "D": "你怎麼烹調它們？"
+    }
+  },
+  "247": {
+    "question_zh": "肯：隊伍太長了！我們插隊吧，這樣才能準時進戲院。\n茱莉：門都沒有。____________\n肯：好吧。我們去排隊尾吧。",
+    "options_zh": {
+      "A": "你比較喜歡哪間戲院？",
+      "B": "我們要看哪部電影？",
+      "C": "兩個大人要付多少錢？",
+      "D": "你怎麼會想做出那種事？"
+    }
+  },
+  "248": {
+    "question_zh": "戴夫：我這週四要去面試工作。我該準備什麼？\n南希：良好的第一印象很重要。____________\n戴夫：例如呢？\n南希：西裝或看起來專業的正式服裝。",
+    "options_zh": {
+      "A": "你必須著裝得體。",
+      "B": "你需要小心說話。",
+      "C": "你應該對薪資表現出興趣。",
+      "D": "你應該詢問關於工作的問題。"
+    }
+  },
+  "249": {
+    "question_zh": "安娜：嘿，泰瑞，你知道李洋和王齊麟在巴黎奧運贏得金牌嗎？\n泰瑞：對啊！加上東京奧運的那面，總共有兩面金牌了。\n安娜：他們的球技太不可思議了。而且他們的絕佳默契也讓人印象深刻！\n泰瑞：____________\n安娜：沒錯！這就是為什麼羽球這幾年在臺灣越來越受歡迎。",
+    "options_zh": {
+      "A": "他們已經決定不再一起搭檔了。",
+      "B": "有些人說他們的成功只是運氣好。",
+      "C": "我相信他們不需要再練習了。",
+      "D": "我認為他們的成功鼓舞了許多人。"
+    }
+  },
+  "250": {
+    "question_zh": "媽媽：你猜怎樣？今天在公車上有個高中生讓座給我。他真貼心！\n兒子：____________\n媽媽：也對，因為我工作了一整天，幾乎快睜不開眼了。",
+    "options_zh": {
+      "A": "你說了什麼嗎？",
+      "B": "也許你看起來很累。",
+      "C": "他肯定很喜歡站著。",
+      "D": "他是要下車了嗎？"
+    }
+  },
+  "251": {
+    "question_zh": "客房服務：請問需要幫忙嗎？\n劉太太：是的。我是劉太太。我們剛換了房間，從706房換到1012房。我覺得我在搬家過程中弄丟了圍巾。\n客房服務：真遺憾。____________\n劉太太：它是藍綠色的，絲綢材質的。非常貴！",
+    "options_zh": {
+      "A": "你在哪裡弄丟圍巾的？",
+      "B": "你比較喜歡哪間房間？",
+      "C": "你的圍巾長什麼樣子？",
+      "D": "你為什麼要換到別的房間？"
+    }
+  },
+  "252": {
+    "question_zh": "李女士：強森，你是一位藝術愛好者嗎？\n強森：我對藝術充滿熱情。我主修藝術史與現代雕塑。\n李女士：令人印象深刻！____________\n強森：你們對現代藝術的關注與我的背景和興趣不謀而合。我很興奮能將所學運用這份工作上。\n李女士：聽到這點真好。我們會盡快讓你知道結果。",
+    "options_zh": {
+      "A": "你已經聽到結果了嗎？",
+      "B": "你是主修現代史嗎？",
+      "C": "你的教育背景是什麼？",
+      "D": "為什麼你想在我的畫廊工作？"
+    }
+  },
+  "253": {
+    "question_zh": "保羅：我線上讀了一篇文章。上面說湯瑪斯．愛迪生實際上並沒有發明燈泡。他做的事是讓它能在家庭中運作。\n傑克：真的嗎？____________\n保羅：文章說那是科學家漢弗里．戴維（Humphry Davy）。他創造了第一盞電燈。",
+    "options_zh": {
+      "A": "但最後是誰把它關掉的？",
+      "B": "那究竟是誰最先想出來的？",
+      "C": "到底誰買了第一顆燈泡？",
+      "D": "所以他到底邀請誰去他家？"
+    }
+  },
+  "254": {
+    "question_zh": "（請見原卷截圖）",
+    "options_zh": {
+      "A": "相較於",
+      "B": "除了……之外",
+      "C": "例如",
+      "D": "而不是"
+    },
+    "passage_zh": "▲ 下篇短文共有4個空格，為第21－24題，請依短文文意，選出一個最適合該空格的答案。\n臺灣於2024年9月在法國主辦的第47屆國際技能競賽（WorldSkills Competition）中贏得43個獎項，其中包括兩面金牌。約有1,400名學生在60多個職類中競賽，__21__機器人、木工、以及冷凍空調等。臺灣選手蔡昀融和陳思源分別在家具木工和冷凍空調職類中奪得最高榮譽。蔡昀融表示他投入了許多小時的學習與練習來精進技能。在父親的__22__下，蔡昀融在幼稚園就嘗試了木工。自國中以來，他每天在木工工廠待上12小時以提升技術。至於陳思源，他強調實作訓練的重要性。陳思源在15歲時參加冷凍空調訓練計畫，並在多數人放棄時__23__了這項為期六個月的課程。這兩位得獎者正是「做中學」的明證。他們透過直接經驗與__24__長期的訓練來發展技能。這項競賽也被稱為「技能奧林匹克」，為年輕人提供了一個展現才華的全球舞台。"
+  },
+  "255": {
+    "question_zh": "（請見原卷截圖）",
+    "options_zh": {
+      "A": "在",
+      "B": "由／被",
+      "C": "從",
+      "D": "與"
+    },
+    "passage_zh": "▲ 下篇短文共有4個空格，為第21－24題，請依短文文意，選出一個最適合該空格的答案。\n臺灣於2024年9月在法國主辦的第47屆國際技能競賽（WorldSkills Competition）中贏得43個獎項，其中包括兩面金牌。約有1,400名學生在60多個職類中競賽，__21__機器人、木工、以及冷凍空調等。臺灣選手蔡昀融和陳思源分別在家具木工和冷凍空調職類中奪得最高榮譽。蔡昀融表示他投入了許多小時的學習與練習來精進技能。在父親的__22__下，蔡昀融在幼稚園就嘗試了木工。自國中以來，他每天在木工工廠待上12小時以提升技術。至於陳思源，他強調實作訓練的重要性。陳思源在15歲時參加冷凍空調訓練計畫，並在多數人放棄時__23__了這項為期六個月的課程。這兩位得獎者正是「做中學」的明證。他們透過直接經驗與__24__長期的訓練來發展技能。這項競賽也被稱為「技能奧林匹克」，為年輕人提供了一個展現才華的全球舞台。"
+  },
+  "256": {
+    "question_zh": "（請見原卷截圖）",
+    "options_zh": {
+      "A": "完成",
+      "B": "完成（過去式）",
+      "C": "完成（動名詞／分詞）",
+      "D": "將完成"
+    },
+    "passage_zh": "▲ 下篇短文共有4個空格，為第21－24題，請依短文文意，選出一個最適合該空格的答案。\n臺灣於2024年9月在法國主辦的第47屆國際技能競賽（WorldSkills Competition）中贏得43個獎項，其中包括兩面金牌。約有1,400名學生在60多個職類中競賽，__21__機器人、木工、以及冷凍空調等。臺灣選手蔡昀融和陳思源分別在家具木工和冷凍空調職類中奪得最高榮譽。蔡昀融表示他投入了許多小時的學習與練習來精進技能。在父親的__22__下，蔡昀融在幼稚園就嘗試了木工。自國中以來，他每天在木工工廠待上12小時以提升技術。至於陳思源，他強調實作訓練的重要性。陳思源在15歲時參加冷凍空調訓練計畫，並在多數人放棄時__23__了這項為期六個月的課程。這兩位得獎者正是「做中學」的明證。他們透過直接經驗與__24__長期的訓練來發展技能。這項競賽也被稱為「技能奧林匹克」，為年輕人提供了一個展現才華的全球舞台。"
+  },
+  "257": {
+    "question_zh": "（請見原卷截圖）",
+    "options_zh": {
+      "A": "不斷的練習",
+      "B": "頒獎",
+      "C": "機器人才能",
+      "D": "演說訓練"
+    },
+    "passage_zh": "▲ 下篇短文共有4個空格，為第21－24題，請依短文文意，選出一個最適合該空格的答案。\n臺灣於2024年9月在法國主辦的第47屆國際技能競賽（WorldSkills Competition）中贏得43個獎項，其中包括兩面金牌。約有1,400名學生在60多個職類中競賽，__21__機器人、木工、以及冷凍空調等。臺灣選手蔡昀融和陳思源分別在家具木工和冷凍空調職類中奪得最高榮譽。蔡昀融表示他投入了許多小時的學習與練習來精進技能。在父親的__22__下，蔡昀融在幼稚園就嘗試了木工。自國中以來，他每天在木工工廠待上12小時以提升技術。至於陳思源，他強調實作訓練的重要性。陳思源在15歲時參加冷凍空調訓練計畫，並在多數人放棄時__23__了這項為期六個月的課程。這兩位得獎者正是「做中學」的明證。他們透過直接經驗與__24__長期的訓練來發展技能。這項競賽也被稱為「技能奧林匹克」，為年輕人提供了一個展現才華的全球舞台。"
+  },
+  "258": {
+    "question_zh": "（請見原卷截圖）",
+    "options_zh": {
+      "A": "然而",
+      "B": "因此",
+      "C": "最後",
+      "D": "偶然地"
+    },
+    "passage_zh": "▲ 下篇短文共有4個空格，為第25－28題，請依短文文意，選出一個最適合該空格的答案。\n電子煙曾被宣傳為比普通香菸更健康的選擇。它們甜美的口味和酷炫的設計讓大眾相信它們是無害的。__25__，事實卻是電子煙含有尼古丁，這會導致成癮和肺部損傷。根據費城愛因斯坦醫療中心專家的說法，__26__一茶匙的液態尼古丁就能殺死一個體重91公斤的人。儘管存在風險，在過去五年中，吸電子煙的高中生人數在全球範圍內__27__。在臺灣，越來越多青少年吸電子煙。2021年的一項調查發現，有3.9%的國中生和8.8%的高中生使用電子煙。這種趨勢的一個可能原因是在網路購買電子煙非常容易。賣家甚至會將其配送至超商。__28__，臺灣政府自2023年起禁止電子煙。他們也提醒青少年遵循「三不政策」：不嘗試、不購買、不推薦電子煙。否則，將面臨最高新台幣10,000元的罰款。"
+  },
+  "259": {
+    "question_zh": "（請見原卷截圖）",
+    "options_zh": {
+      "A": "遠到／就……而言",
+      "B": "高達",
+      "C": "少至／只要",
+      "D": "多達"
+    },
+    "passage_zh": "▲ 下篇短文共有4個空格，為第25－28題，請依短文文意，選出一個最適合該空格的答案。\n電子煙曾被宣傳為比普通香菸更健康的選擇。它們甜美的口味和酷炫的設計讓大眾相信它們是無害的。__25__，事實卻是電子煙含有尼古丁，這會導致成癮和肺部損傷。根據費城愛因斯坦醫療中心專家的說法，__26__一茶匙的液態尼古丁就能殺死一個體重91公斤的人。儘管存在風險，在過去五年中，吸電子煙的高中生人數在全球範圍內__27__。在臺灣，越來越多青少年吸電子煙。2021年的一項調查發現，有3.9%的國中生和8.8%的高中生使用電子煙。這種趨勢的一個可能原因是在網路購買電子煙非常容易。賣家甚至會將其配送至超商。__28__，臺灣政府自2023年起禁止電子煙。他們也提醒青少年遵循「三不政策」：不嘗試、不購買、不推薦電子煙。否則，將面臨最高新台幣10,000元的罰款。"
+  },
+  "260": {
+    "question_zh": "（請見原卷截圖）",
+    "options_zh": {
+      "A": "倍增（原形）",
+      "B": "已經倍增（單數）",
+      "C": "將會倍增",
+      "D": "已經倍增（複數）"
+    },
+    "passage_zh": "▲ 下篇短文共有4個空格，為第25－28題，請依短文文意，選出一個最適合該空格的答案。\n電子煙曾被宣傳為比普通香菸更健康的選擇。它們甜美的口味和酷炫的設計讓大眾相信它們是無害的。__25__，事實卻是電子煙含有尼古丁，這會導致成癮和肺部損傷。根據費城愛因斯坦醫療中心專家的說法，__26__一茶匙的液態尼古丁就能殺死一個體重91公斤的人。儘管存在風險，在過去五年中，吸電子煙的高中生人數在全球範圍內__27__。在臺灣，越來越多青少年吸電子煙。2021年的一項調查發現，有3.9%的國中生和8.8%的高中生使用電子煙。這種趨勢的一個可能原因是在網路購買電子煙非常容易。賣家甚至會將其配送至超商。__28__，臺灣政府自2023年起禁止電子煙。他們也提醒青少年遵循「三不政策」：不嘗試、不購買、不推薦電子煙。否則，將面臨最高新台幣10,000元的罰款。"
+  },
+  "261": {
+    "question_zh": "（請見原卷截圖）",
+    "options_zh": {
+      "A": "為阻止這股上升趨勢",
+      "B": "由於價格",
+      "C": "關於時尚",
+      "D": "而不是採取行動"
+    },
+    "passage_zh": "▲ 下篇短文共有4個空格，為第25－28題，請依短文文意，選出一個最適合該空格的答案。\n電子煙曾被宣傳為比普通香菸更健康的選擇。它們甜美的口味和酷炫的設計讓大眾相信它們是無害的。__25__，事實卻是電子煙含有尼古丁，這會導致成癮和肺部損傷。根據費城愛因斯坦醫療中心專家的說法，__26__一茶匙的液態尼古丁就能殺死一個體重91公斤的人。儘管存在風險，在過去五年中，吸電子煙的高中生人數在全球範圍內__27__。在臺灣，越來越多青少年吸電子煙。2021年的一項調查發現，有3.9%的國中生和8.8%的高中生使用電子煙。這種趨勢的一個可能原因是在網路購買電子煙非常容易。賣家甚至會將其配送至超商。__28__，臺灣政府自2023年起禁止電子煙。他們也提醒青少年遵循「三不政策」：不嘗試、不購買、不推薦電子煙。否則，將面臨最高新台幣10,000元的罰款。"
+  },
+  "262": {
+    "question_zh": "這張海報的最佳標題是什麼？",
+    "options_zh": {
+      "A": "女性的力量",
+      "B": "二次世界大戰中的奇才",
+      "C": "諾貝爾獎得主",
+      "D": "世界上的女性化學家"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第29－30題\n根據以下海報回答問題。\n多蘿西．霍奇金（Dorothy Hodgkin）：傑出的化學家，因維生素研究而榮獲1964年諾貝爾獎。\n葛麗絲．霍珀（Grace Hopper）：數學家，電腦科技發展的先驅。她在二戰期間服役於美國海軍。\n瑪麗亞．梅耶（Maria Mayer）：科學家，因原子科學工作而榮獲1963年諾貝爾獎。\n瑪麗亞．米切爾（Maria Mitchell）：著名的天文學家，於1847年發現了一顆新彗星。她是第一位獲選進入美國藝術與科學院的女性。\n南希．羅曼（Nancy Roman）：天文學家，從事火箭與太空探索工作。她在大學時被稱為「數學奇才」。\n吳健雄：核子物理學家，1958年被普林斯頓大學譽為「世界頂尖女性實驗物理學家」。她從中國來到美國。"
+  },
+  "263": {
+    "question_zh": "根據海報，以下哪一項陳述不是真的？",
+    "options_zh": {
+      "A": "瑪麗亞．米切爾是一位發現新彗星的天文學家。",
+      "B": "多蘿西．霍奇金和瑪麗亞．梅耶都是諾貝爾獎得主。",
+      "C": "葛麗絲．霍珀和南希．羅曼擅長數學。",
+      "D": "吳健雄是一位在美國出生的科學家。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第29－30題\n根據以下海報回答問題。\n多蘿西．霍奇金（Dorothy Hodgkin）：傑出的化學家，因維生素研究而榮獲1964年諾貝爾獎。\n葛麗絲．霍珀（Grace Hopper）：數學家，電腦科技發展的先驅。她在二戰期間服役於美國海軍。\n瑪麗亞．梅耶（Maria Mayer）：科學家，因原子科學工作而榮獲1963年諾貝爾獎。\n瑪麗亞．米切爾（Maria Mitchell）：著名的天文學家，於1847年發現了一顆新彗星。她是第一位獲選進入美國藝術與科學院的女性。\n南希．羅曼（Nancy Roman）：天文學家，從事火箭與太空探索工作。她在大學時被稱為「數學奇才」。\n吳健雄：核子物理學家，1958年被普林斯頓大學譽為「世界頂尖女性實驗物理學家」。她從中國來到美國。"
+  },
+  "264": {
+    "question_zh": "根據對話與表格，以下哪一項陳述不是真的？",
+    "options_zh": {
+      "A": "戴夫和貝蒂兩人都會線上玩遊戲和看影片。",
+      "B": "Horizon提供兩種不同類型的學生優惠。",
+      "C": "戴夫目前的上網方案包含每個月10 GB流量。",
+      "D": "貝蒂想要升級她的上網方案以包含20 GB流量。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第31－32題\n戴夫正在徵求貝蒂關於選擇行動上網資費方案的建議。根據下方對話與表格回答問題。\n戴夫：嘿，貝蒂，我需要你對選擇手機資費方案的建議。\n貝蒂：當然。對你而言，上網方案中最重要的是什麼？\n戴夫：我需要大量流量，因為我玩線上遊戲並在線上看大量的影片。\n貝蒂：我也是。你在考慮多少流量？\n戴夫：我目前在Horizon的方案是399元提供10 GB。我正在考慮升級到20 GB。\n貝蒂：如果你經常看影片，你可能需要吃到飽方案。\n戴夫：吃到飽？那不是很超級貴嗎？\n貝蒂：不見得。我的方案是每個月699元，享有網路、通話和簡訊吃到飽。\n戴夫：真的嗎？那我也要換成同一個方案。非常謝謝！\n貝蒂：不客氣！\nHorizon行動上網資費方案\n方案 | 每月費率 | 每月流量\nA* | 新台幣399元 | 10 GB\nB* | 新台幣599元 | 20 GB\nC* | 新台幣699元 | 吃到飽\nD* | 新台幣999元 | 吃到飽\n*僅限學生專屬優惠"
+  },
+  "265": {
+    "question_zh": "根據對話，戴夫最後會選擇哪一個資費方案？",
+    "options_zh": {
+      "A": "方案A",
+      "B": "方案B",
+      "C": "方案C",
+      "D": "方案D"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第31－32題\n戴夫正在徵求貝蒂關於選擇行動上網資費方案的建議。根據下方對話與表格回答問題。\n戴夫：嘿，貝蒂，我需要你對選擇手機資費方案的建議。\n貝蒂：當然。對你而言，上網方案中最重要的是什麼？\n戴夫：我需要大量流量，因為我玩線上遊戲並在線上看大量的影片。\n貝蒂：我也是。你在考慮多少流量？\n戴夫：我目前在Horizon的方案是399元提供10 GB。我正在考慮升級到20 GB。\n貝蒂：如果你經常看影片，你可能需要吃到飽方案。\n戴夫：吃到飽？那不是很超級貴嗎？\n貝蒂：不見得。我的方案是每個月699元，享有網路、通話和簡訊吃到飽。\n戴夫：真的嗎？那我也要換成同一個方案。非常謝謝！\n貝蒂：不客氣！\nHorizon行動上網資費方案\n方案 | 每月費率 | 每月流量\nA* | 新台幣399元 | 10 GB\nB* | 新台幣599元 | 20 GB\nC* | 新台幣699元 | 吃到飽\nD* | 新台幣999元 | 吃到飽\n*僅限學生專屬優惠"
+  },
+  "266": {
+    "question_zh": "2023年哪一個月份的颱風最多？",
+    "options_zh": {
+      "A": "7月",
+      "B": "8月",
+      "C": "9月",
+      "D": "10月"
+    },
+    "passage_zh": "▲ 根據以下圖表，回答第33－35題\n下表包含2021、2022和2023年侵臺颱風的資料。根據下表回答問題。\n年份 | 颱風名稱 | 警報期間（日期） | 臺灣附近強度\n2023 | 小犬 (KOINU) | 2023-10-02 ~ 2023-10-06 | 中度颱風\n2023 | 海葵 (HAIKUI) | 2023-09-01 ~ 2023-09-05 | 中度颱風\n2023 | 蘇拉 (SAOLA) | 2023-08-28 ~ 2023-08-31 | 強烈颱風\n2023 | 卡努 (KHANUN) | 2023-08-01 ~ 2023-08-04 | 中度颱風\n2023 | 杜蘇芮 (DOKSURI) | 2023-07-24 ~ 2023-07-28 | 中度颱風\n2023 | 瑪娃 (MAWAR) | 2023-05-29 ~ 2023-05-31 | 中度颱風\n2022 | 尼莎 (NESAT) | 2022-10-15 ~ 2022-10-16 | 中度颱風\n2022 | 梅花 (MUIFA) | 2022-09-11 ~ 2022-09-13 | 中度颱風\n2022 | 軒嵐諾 (HINNAMNOR) | 2022-09-02 ~ 2022-09-04 | 強烈颱風\n2021 | 圓規 (KOMPASU) | 2021-10-10 ~ 2021-10-12 | 輕度颱風（強烈熱帶風暴）\n2021 | 璨樹 (CHANTHU) | 2021-09-10 ~ 2021-09-13 | 強烈颱風\n2021 | 盧碧 (LUPIT) | 2021-08-04 ~ 2021-08-05 | 輕度颱風（強烈熱帶風暴）\n2021 | 煙花 (IN-FA) | 2021-07-21 ~ 2021-07-24 | 中度颱風\n2021 | 彩雲 (CHOI-WAN) | 2021-06-03 ~ 2021-06-04 | 輕度颱風（強烈熱帶風暴）"
+  },
+  "267": {
+    "question_zh": "以下哪一項陳述是正確的？",
+    "options_zh": {
+      "A": "2021年總共有六個颱風。",
+      "B": "2022年的颱風比2021年多。",
+      "C": "梅花和盧碧兩個颱風都在2022年侵臺。",
+      "D": "這三年期間多數颱風為中度強度。"
+    },
+    "passage_zh": "▲ 根據以下圖表，回答第33－35題\n下表包含2021、2022和2023年侵臺颱風的資料。根據下表回答問題。\n年份 | 颱風名稱 | 警報期間（日期） | 臺灣附近強度\n2023 | 小犬 (KOINU) | 2023-10-02 ~ 2023-10-06 | 中度颱風\n2023 | 海葵 (HAIKUI) | 2023-09-01 ~ 2023-09-05 | 中度颱風\n2023 | 蘇拉 (SAOLA) | 2023-08-28 ~ 2023-08-31 | 強烈颱風\n2023 | 卡努 (KHANUN) | 2023-08-01 ~ 2023-08-04 | 中度颱風\n2023 | 杜蘇芮 (DOKSURI) | 2023-07-24 ~ 2023-07-28 | 中度颱風\n2023 | 瑪娃 (MAWAR) | 2023-05-29 ~ 2023-05-31 | 中度颱風\n2022 | 尼莎 (NESAT) | 2022-10-15 ~ 2022-10-16 | 中度颱風\n2022 | 梅花 (MUIFA) | 2022-09-11 ~ 2022-09-13 | 中度颱風\n2022 | 軒嵐諾 (HINNAMNOR) | 2022-09-02 ~ 2022-09-04 | 強烈颱風\n2021 | 圓規 (KOMPASU) | 2021-10-10 ~ 2021-10-12 | 輕度颱風（強烈熱帶風暴）\n2021 | 璨樹 (CHANTHU) | 2021-09-10 ~ 2021-09-13 | 強烈颱風\n2021 | 盧碧 (LUPIT) | 2021-08-04 ~ 2021-08-05 | 輕度颱風（強烈熱帶風暴）\n2021 | 煙花 (IN-FA) | 2021-07-21 ~ 2021-07-24 | 中度颱風\n2021 | 彩雲 (CHOI-WAN) | 2021-06-03 ~ 2021-06-04 | 輕度颱風（強烈熱帶風暴）"
+  },
+  "268": {
+    "question_zh": "以下哪一個圖表正確顯示了表格中的資料？",
+    "options_zh": {
+      "A": "（請見原卷截圖）",
+      "B": "（請見原卷截圖）",
+      "C": "（請見原卷截圖）",
+      "D": "（請見原卷截圖）"
+    },
+    "passage_zh": "▲ 根據以下圖表，回答第33－35題\n下表包含2021、2022和2023年侵臺颱風的資料。根據下表回答問題。\n年份 | 颱風名稱 | 警報期間（日期） | 臺灣附近強度\n2023 | 小犬 (KOINU) | 2023-10-02 ~ 2023-10-06 | 中度颱風\n2023 | 海葵 (HAIKUI) | 2023-09-01 ~ 2023-09-05 | 中度颱風\n2023 | 蘇拉 (SAOLA) | 2023-08-28 ~ 2023-08-31 | 強烈颱風\n2023 | 卡努 (KHANUN) | 2023-08-01 ~ 2023-08-04 | 中度颱風\n2023 | 杜蘇芮 (DOKSURI) | 2023-07-24 ~ 2023-07-28 | 中度颱風\n2023 | 瑪娃 (MAWAR) | 2023-05-29 ~ 2023-05-31 | 中度颱風\n2022 | 尼莎 (NESAT) | 2022-10-15 ~ 2022-10-16 | 中度颱風\n2022 | 梅花 (MUIFA) | 2022-09-11 ~ 2022-09-13 | 中度颱風\n2022 | 軒嵐諾 (HINNAMNOR) | 2022-09-02 ~ 2022-09-04 | 強烈颱風\n2021 | 圓規 (KOMPASU) | 2021-10-10 ~ 2021-10-12 | 輕度颱風（強烈熱帶風暴）\n2021 | 璨樹 (CHANTHU) | 2021-09-10 ~ 2021-09-13 | 強烈颱風\n2021 | 盧碧 (LUPIT) | 2021-08-04 ~ 2021-08-05 | 輕度颱風（強烈熱帶風暴）\n2021 | 煙花 (IN-FA) | 2021-07-21 ~ 2021-07-24 | 中度颱風\n2021 | 彩雲 (CHOI-WAN) | 2021-06-03 ~ 2021-06-04 | 輕度颱風（強烈熱帶風暴）"
+  },
+  "269": {
+    "question_zh": "這篇文章的主旨是什麼？",
+    "options_zh": {
+      "A": "超級運算的理論",
+      "B": "超級電腦的優缺點",
+      "C": "超級電腦的用途與影響",
+      "D": "超級電腦的醫療實務"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第36－38題\n隨著人工智慧的興起，超級電腦變得比以往更加重要。這些強大的機器能夠快速處理大量資料。它們有助於推動創新並提升現代經濟的效率。越來越多的政府與企業正在建構先進的超級電腦系統。\n世界各地，超級電腦已在多個領域產生影響。在疫情期間，一台超級電腦協助科學家分離並識別COVID-19病毒中的棘蛋白（spike protein）。它分析並比較來自不同國家的樣本，以更深入了解棘蛋白。希望超級電腦也能有助於開發多年來一直深具挑戰性的癌症治療方法。超級電腦可應用的另一個領域是風力發電。它們可以協助預測氣候因素並提升風場運作效率。\n在臺灣，超級電腦一直提供造福企業和大眾的服務。例如，「臺灣AI雲」（Taiwan Computing Cloud）超級電腦協助養豬農民選拔健康的仔豬並預測這些豬隻的生長。選拔在豬隻僅七天大時就開始。透過這種方式，它節省了時間、降低了成本，並提升了畜牧品質。另一個超級電腦系統——中央氣象局的超級電腦，則提升了氣象預報的準確度，並強化了臺灣的地震預警系統。值得一提的是，國家衛生研究院強大的超級電腦支援了先進的生物科技與製藥專案。這有助於改善國民健康。\n總之，超級運算不只是關於科技；它也關於塑造未來。隨著運算能力的增長，它將促成更多的創新與新創造。"
+  },
+  "270": {
+    "question_zh": "第二段中的「It」指的是什麼？",
+    "options_zh": {
+      "A": "一項影響",
+      "B": "疫情",
+      "C": "一台超級電腦",
+      "D": "棘蛋白"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第36－38題\n隨著人工智慧的興起，超級電腦變得比以往更加重要。這些強大的機器能夠快速處理大量資料。它們有助於推動創新並提升現代經濟的效率。越來越多的政府與企業正在建構先進的超級電腦系統。\n世界各地，超級電腦已在多個領域產生影響。在疫情期間，一台超級電腦協助科學家分離並識別COVID-19病毒中的棘蛋白（spike protein）。它分析並比較來自不同國家的樣本，以更深入了解棘蛋白。希望超級電腦也能有助於開發多年來一直深具挑戰性的癌症治療方法。超級電腦可應用的另一個領域是風力發電。它們可以協助預測氣候因素並提升風場運作效率。\n在臺灣，超級電腦一直提供造福企業和大眾的服務。例如，「臺灣AI雲」（Taiwan Computing Cloud）超級電腦協助養豬農民選拔健康的仔豬並預測這些豬隻的生長。選拔在豬隻僅七天大時就開始。透過這種方式，它節省了時間、降低了成本，並提升了畜牧品質。另一個超級電腦系統——中央氣象局的超級電腦，則提升了氣象預報的準確度，並強化了臺灣的地震預警系統。值得一提的是，國家衛生研究院強大的超級電腦支援了先進的生物科技與製藥專案。這有助於改善國民健康。\n總之，超級運算不只是關於科技；它也關於塑造未來。隨著運算能力的增長，它將促成更多的創新與新創造。"
+  },
+  "271": {
+    "question_zh": "根據文章，第三段中沒有提到下列哪一項功能？",
+    "options_zh": {
+      "A": "幫助人們變得更健康",
+      "B": "提升風力發電效能",
+      "C": "改善臺灣的畜牧品質",
+      "D": "提供更準確的天氣預報"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第36－38題\n隨著人工智慧的興起，超級電腦變得比以往更加重要。這些強大的機器能夠快速處理大量資料。它們有助於推動創新並提升現代經濟的效率。越來越多的政府與企業正在建構先進的超級電腦系統。\n世界各地，超級電腦已在多個領域產生影響。在疫情期間，一台超級電腦協助科學家分離並識別COVID-19病毒中的棘蛋白（spike protein）。它分析並比較來自不同國家的樣本，以更深入了解棘蛋白。希望超級電腦也能有助於開發多年來一直深具挑戰性的癌症治療方法。超級電腦可應用的另一個領域是風力發電。它們可以協助預測氣候因素並提升風場運作效率。\n在臺灣，超級電腦一直提供造福企業和大眾的服務。例如，「臺灣AI雲」（Taiwan Computing Cloud）超級電腦協助養豬農民選拔健康的仔豬並預測這些豬隻的生長。選拔在豬隻僅七天大時就開始。透過這種方式，它節省了時間、降低了成本，並提升了畜牧品質。另一個超級電腦系統——中央氣象局的超級電腦，則提升了氣象預報的準確度，並強化了臺灣的地震預警系統。值得一提的是，國家衛生研究院強大的超級電腦支援了先進的生物科技與製藥專案。這有助於改善國民健康。\n總之，超級運算不只是關於科技；它也關於塑造未來。隨著運算能力的增長，它將促成更多的創新與新創造。"
+  },
+  "272": {
+    "question_zh": "這篇文章的主題是什麼？",
+    "options_zh": {
+      "A": "臺灣蘭花產業簡介",
+      "B": "全球蘭花市場的發展",
+      "C": "由臺灣蘭花產業創造的品種",
+      "D": "2024年世界蘭花會議的活動"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第39－42題\n臺灣供應了全球三分之一的蘭花。作為臺灣頂級的花卉出口產品，蘭花在2023年帶來了70億新台幣的出口收益。最受歡迎的出口品種是臺灣獨特的蝴蝶蘭（moth orchids）。蝴蝶蘭經常被用作禮物或展示用途，具有不同的形狀和顏色。\n臺灣的蘭花產業興起於1980年代。隨著溫室農業的應用，它蓬勃發展。事實上，花卉出口額在1995年至2008年間成長了十倍。2007年，臺灣將全球花卉市場的龍頭寶座輸給了荷蘭。為了應對這項挑戰，臺灣種植業者努力讓自己與競爭對手區別開來。他們開始專注於出口蘭花種苗（種子剛長出來的幼小蘭花植物）。2018年，臺灣向80多國出口了價值約45億新台幣的蝴蝶蘭種苗。島上原生蘭花的高度多樣性使得培育許多商業品種成為可能。種植業者將不同的原生種混種以開發新品種。臺灣擁有全球最密集的蘭花溫室種植及相關服務。\n臺灣種植者的成就獲得了全球認可。2024年，臺灣首次主辦世界蘭花會議（World Orchid Conference）。主要議題聚焦於蘭花技術以及保育與保存。臺灣的蘭花產業使用了高科技農業與先進技術。另一方面，在保育與保存方面還有更多工作要做。用於創造新品種的蝴蝶蘭來源正在減少。原生種已逐漸從野外消失。蘭花產業體認到生態保護與經濟成長相輔相成。這就是2018年開始的一項旨在將原生種重新栽種回大自然的志工計畫的目的。假以時日， orchids不僅能裝飾家園，還能豐富臺灣的森林生態系。"
+  },
+  "273": {
+    "question_zh": "第三段的主旨是什麼？",
+    "options_zh": {
+      "A": "原生植物物種與新品種之間的差異",
+      "B": "世界蘭花會議關於蘭花出口的報告",
+      "C": "臺灣蘭花產業中高科技農業的運作",
+      "D": "產業成長與蘭花物種保護之間的平衡"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第39－42題\n臺灣供應了全球三分之一的蘭花。作為臺灣頂級的花卉出口產品，蘭花在2023年帶來了70億新台幣的出口收益。最受歡迎的出口品種是臺灣獨特的蝴蝶蘭（moth orchids）。蝴蝶蘭經常被用作禮物或展示用途，具有不同的形狀和顏色。\n臺灣的蘭花產業興起於1980年代。隨著溫室農業的應用，它蓬勃發展。事實上，花卉出口額在1995年至2008年間成長了十倍。2007年，臺灣將全球花卉市場的龍頭寶座輸給了荷蘭。為了應對這項挑戰，臺灣種植業者努力讓自己與競爭對手區別開來。他們開始專注於出口蘭花種苗（種子剛長出來的幼小蘭花植物）。2018年，臺灣向80多國出口了價值約45億新台幣的蝴蝶蘭種苗。島上原生蘭花的高度多樣性使得培育許多商業品種成為可能。種植業者將不同的原生種混種以開發新品種。臺灣擁有全球最密集的蘭花溫室種植及相關服務。\n臺灣種植者的成就獲得了全球認可。2024年，臺灣首次主辦世界蘭花會議（World Orchid Conference）。主要議題聚焦於蘭花技術以及保育與保存。臺灣的蘭花產業使用了高科技農業與先進技術。另一方面，在保育與保存方面還有更多工作要做。用於創造新品種的蝴蝶蘭來源正在減少。原生種已逐漸從野外消失。蘭花產業體認到生態保護與經濟成長相輔相成。這就是2018年開始的一項旨在將原生種重新栽種回大自然的志工計畫的目的。假以時日，蘭花不僅能裝飾家園，還能豐富臺灣的森林生態系。"
+  },
+  "274": {
+    "question_zh": "根據文章，以下哪一項陳述是正確的？",
+    "options_zh": {
+      "A": "蝴蝶蘭是臺灣最大的花卉進口項目。",
+      "B": "臺灣種植業者混合原生種來生產新的蘭花品種。",
+      "C": "荷蘭擁有全球最大的溫室蘭花產業。",
+      "D": "志工在2018年從野外移除原生蘭花植物。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第39－42題\n臺灣供應了全球三分之一的蘭花。作為臺灣頂級的花卉出口產品，蘭花在2023年帶來了70億新台幣的出口收益。最受歡迎的出口品種是臺灣獨特的蝴蝶蘭（moth orchids）。蝴蝶蘭經常被用作禮物或展示用途，具有不同的形狀和顏色。\n臺灣的蘭花產業興起於1980年代。隨著溫室農業的應用，它蓬勃發展。事實上，花卉出口額在1995年至2008年間成長了十倍。2007年，臺灣將全球花卉市場的龍頭寶座輸給了荷蘭。為了應對這項挑戰，臺灣種植業者努力讓自己與競爭對手區別開來。他們開始專注於出口蘭花種苗（種子剛長出來的幼小蘭花植物）。2018年，臺灣向80多國出口了價值約45億新台幣的蝴蝶蘭種苗。島上原生蘭花的高度多樣性使得培育許多商業品種成為可能。種植業者將不同的原生種混種以開發新品種。臺灣擁有全球最密集的蘭花溫室種植及相關服務。\n臺灣種植者的成就獲得了全球認可。2024年，臺灣首次主辦世界蘭花會議（World Orchid Conference）。主要議題聚焦於蘭花技術以及保育與保存。臺灣的蘭花產業使用了高科技農業與先進技術。另一方面，在保育與保存方面還有更多工作要做。用於創造新品種的蝴蝶蘭來源正在減少。原生種已逐漸從野外消失。蘭花產業體認到生態保護與經濟成長相輔相成。這就是2018年開始的一項旨在將原生種重新栽種回大自然的志工計畫的目的。假以時日，蘭花不僅能裝飾家園，還能豐富臺灣的森林生態系。"
+  },
+  "275": {
+    "question_zh": "根據臺灣蘭花產業的歷史時間軸，排列下列事件。\na. 臺灣蘭花出口收益達到70億新台幣。\nb. 臺灣失去全球蘭花市場的龍頭寶座。\nc. 臺灣向80多國出口蝴蝶蘭種苗。\nd. 臺灣主辦世界蘭花會議。",
+    "options_zh": {
+      "A": "b → d → c → a",
+      "B": "b → c → a → d",
+      "C": "c → a → b → d",
+      "D": "c → d → b → a"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第39－42題\n臺灣供應了全球三分之一的蘭花。作為臺灣頂級的花卉出口產品，蘭花在2023年帶來了70億新台幣的出口收益。最受歡迎的出口品種是臺灣獨特的蝴蝶蘭（moth orchids）。蝴蝶蘭經常被用作禮物或展示用途，具有不同的形狀和顏色。\n臺灣的蘭花產業興起於1980年代。隨著溫室農業的應用，它蓬勃發展。事實上，花卉出口額在1995年至2008年間成長了十倍。2007年，臺灣將全球花卉市場的龍頭寶座輸給了荷蘭。為了應對這項挑戰，臺灣種植業者努力讓自己與競爭對手區別開來。他們開始專注於出口蘭花種苗（種子剛長出來的幼小蘭花植物）。2018年，臺灣向80多國出口了價值約45億新台幣的蝴蝶蘭種苗。島上原生蘭花的高度多樣性使得培育許多商業品種成為可能。種植業者將不同的原生種混種以開發新品種。臺灣擁有全球最密集的蘭花溫室種植及相關服務。\n臺灣種植者的成就獲得了全球認可。2024年，臺灣首次主辦世界蘭花會議（World Orchid Conference）。主要議題聚焦於蘭花技術以及保育與保存。臺灣的蘭花產業使用了高科技農業與先進技術。另一方面，在保育與保存方面還有更多工作要做。用於創造新品種的蝴蝶蘭來源正在減少。原生種已逐漸從野外消失。蘭花產業體認到生態保護與經濟成長相輔相成。這就是2018年開始的一項旨在將原生種重新栽種回大自然的志工計畫的目的。假以時日，蘭花不僅能裝飾家園，還能豐富臺灣的森林生態系。"
+  },
+  "429": {
+    "question_zh": "強尼正戴著一頂非常       的帽子，看起來跟其他人的很不一樣。",
+    "options_zh": {
+      "A": "常見的",
+      "B": "一般的",
+      "C": "規律的",
+      "D": "特別的"
+    },
+    "passage_zh": ""
+  },
+  "430": {
+    "question_zh": "嘈雜的聲音讓我很難      ，所以我總是找一個安靜的地方全神貫注地讀書。",
+    "options_zh": {
+      "A": "彎曲",
+      "B": "專心",
+      "C": "驚慌",
+      "D": "漫遊"
+    },
+    "passage_zh": ""
+  },
+  "431": {
+    "question_zh": "這裡有一個煮雞湯的好       ：加一點鹽。這會使湯變得美味。",
+    "options_zh": {
+      "A": "嘴唇",
+      "B": "間隙",
+      "C": "訣竅（小建議）",
+      "D": "打盹"
+    },
+    "passage_zh": ""
+  },
+  "432": {
+    "question_zh": "我爺爺每天都在       相同時間睡覺。他大約晚上 9 點上床睡覺。",
+    "options_zh": {
+      "A": "簡短地",
+      "B": "流利地",
+      "C": "溫柔地",
+      "D": "大約（粗略地）"
+    },
+    "passage_zh": ""
+  },
+  "433": {
+    "question_zh": "與室友保持友善可以幫助你避免與他們產生       。",
+    "options_zh": {
+      "A": "對話",
+      "B": "衝突",
+      "C": "個性",
+      "D": "關係"
+    },
+    "passage_zh": ""
+  },
+  "434": {
+    "question_zh": "傑克是一個非常       的人。不管你怎麼努力說服他，他絕不會改變自己的決定。",
+    "options_zh": {
+      "A": "隨和的",
+      "B": "民主的",
+      "C": "順從的",
+      "D": "頑固的（固執的）"
+    },
+    "passage_zh": ""
+  },
+  "435": {
+    "question_zh": "郭婞淳在 2020 東京奧運會上贏得了金牌。我非常       她，並希望有一天能像她一樣。",
+    "options_zh": {
+      "A": "佩服（欣賞）",
+      "B": "嚇唬",
+      "C": "給……留下深刻印象",
+      "D": "懷疑"
+    },
+    "passage_zh": ""
+  },
+  "436": {
+    "question_zh": "儘管艾美上週手臂受傷，她仍然能像以前一樣       地拉小提琴。",
+    "options_zh": {
+      "A": "隨便地",
+      "B": "殘酷地",
+      "C": "流暢地（順利地）",
+      "D": "嚴格地"
+    },
+    "passage_zh": ""
+  },
+  "437": {
+    "question_zh": "梅（May）如果想坐飛機旅行，就必須克服（       ）她對搭飛機的恐懼。",
+    "options_zh": {
+      "A": "戰勝（打敗）",
+      "B": "打獵",
+      "C": "恢復",
+      "D": "選擇"
+    },
+    "passage_zh": ""
+  },
+  "438": {
+    "question_zh": "駕駛員在斑馬線前不停車並讓行人先通過是違反法律的。如果駕駛員這樣做，將會被罰款。",
+    "options_zh": {
+      "A": "違法的",
+      "B": "國家的",
+      "C": "政治的",
+      "D": "不尋常的"
+    },
+    "passage_zh": ""
+  },
+  "439": {
+    "question_zh": "顧客：\n我想點一份蚵仔煎和炒麵。\n攤商老闆：\n好的。您的餐點會在五分鐘內準備好。\n顧客：\n我不會用筷子。我可以跟您要一支叉子嗎？\n攤商老闆：\n__________\n顧客：\n謝謝你。",
+    "options_zh": {
+      "A": "不用客氣。",
+      "B": "當然，拿去吧。",
+      "C": "蚵仔也很美味。",
+      "D": "沒錯，我們有泡麵。"
+    },
+    "passage_zh": ""
+  },
+  "440": {
+    "question_zh": "蒂娜（Tina）：\n有個老朋友明天要來看我。我已經十年沒見過他了。\n麥克（Mike）：\n老朋友？__________\n蒂娜（Tina）：\n他想告訴我一些關於他女朋友的事。他們分手了！\n麥克（Mike）：\n替他感到遺憾。",
+    "options_zh": {
+      "A": "他幾歲？",
+      "B": "他為什麼要來？",
+      "C": "你什麼時候會見到他？",
+      "D": "他在找誰？"
+    },
+    "passage_zh": ""
+  },
+  "441": {
+    "question_zh": "陳太太：\n我聽說新鄰居昨天搬進來了。\n陳先生：\n__________\n陳太太：\n還沒嗎？他們長什麼樣子？\n陳先生：\n那位女士高而瘦，男的有點胖胖的。",
+    "options_zh": {
+      "A": "我很高興我剛才見過他們。",
+      "B": "鄰居養了兩隻貓。",
+      "C": "他們在這裡經營小生意。",
+      "D": "我以為你已經見過他們了。"
+    },
+    "passage_zh": ""
+  },
+  "442": {
+    "question_zh": "亞當（Adam）：\n我們都知道萊特兄弟（The Wright brothers）在 1903 年駕駛了第一架飛機。但你知道他們之中是哪一位駕駛的嗎？\n傑基（Jacky）：\n哥哥開的。\n亞當（Adam）：\n我很驚訝你知道這個。好吧。__________\n傑基（Jacky）：\n大約只有 12 秒。\n亞當（Adam）：\n哇，你真的知道很多！",
+    "options_zh": {
+      "A": "這趟飛行持續了多久？",
+      "B": "他哥哥幾歲？",
+      "C": "他之前嘗試過多少次？",
+      "D": "這架飛機實際上飛了多遠？"
+    },
+    "passage_zh": ""
+  },
+  "443": {
+    "question_zh": "艾美（Amy）：\n你完成表演藝術課的報告了嗎？\n珍妮特（Janet）：\n完成了。__________\n艾美（Amy）：\n像是什麼？\n珍妮特（Janet）：\n例如，過去女性是不被允許在舞台上表演的。\n艾美（Amy）：\n這真的很不公平，不是嗎？",
+    "options_zh": {
+      "A": "但我還沒把它交給強森教授。",
+      "B": "而且我讀了許多關於著名藝術家的書。",
+      "C": "但我不太確定我媽媽是否允許我在舞台上表演。",
+      "D": "而且我收集了許多關於戲劇的資料。"
+    },
+    "passage_zh": ""
+  },
+  "444": {
+    "question_zh": "麗塔（Rita）：\n你為什麼申請這個職位？\n班（Ben）：\n我想在大公司工作。你們公司非常適合我。\n麗塔（Rita）：\n在這個職位上，你必須領導一個小團隊。你在其他工作上是如何展現領導力的？\n班（Ben）：\n__________\n麗塔（Rita）：\n那很好。",
+    "options_zh": {
+      "A": "在過去十年裡，我為我的團隊領導工作。",
+      "B": "我想在一個較小的團隊中申請一份完美的工作。",
+      "C": "從現在開始，我將在這家大公司領導一個團隊。",
+      "D": "在我目前職位上，我管理一個由十名員工組成的團隊。"
+    },
+    "passage_zh": ""
+  },
+  "445": {
+    "question_zh": "蘇（Sue）：\n專案進行得怎麼樣？\n埃里克（Eric）：\n進行得很順利。\n蘇（Sue）：\n噢，很好。__________\n埃里克（Eric）：\n他們很棒，而且有很多有創意的點子。\n蘇（Sue）：\n聽到這個我很高興。",
+    "options_zh": {
+      "A": "但是誰覺得身體不舒服？",
+      "B": "但是他們是怎麼來辦公室的？",
+      "C": "那新同事們怎麼樣呢？",
+      "D": "而且這個專案將於何時創建？"
+    },
+    "passage_zh": ""
+  },
+  "446": {
+    "question_zh": "傑森（Jason）：\n你在哪裡？簡報快要開始了。\n蘇珊（Susan）：\n我快到了。今天早上的交通狀況糟透了。\n傑森（Jason）：\n__________\n蘇珊（Susan）：\n好，拜託你了。你可以先開始，剩下的投影片我自己來處理。",
+    "options_zh": {
+      "A": "你想讓我取消簡報嗎？",
+      "B": "你想讓我點些點心和飲料嗎？",
+      "C": "你想讓我先介紹前幾頁嗎？",
+      "D": "你想讓我關掉音響設備嗎？"
+    },
+    "passage_zh": ""
+  },
+  "447": {
+    "question_zh": "學生：\n先生，我們正在募款來幫助拯救雨林。您想要捐點錢嗎？\n男士：\n你在開玩笑嗎？__________ 這對我沒有影響！\n學生：\n嗯，先生，雨林對我們非常重要。我們使用的許多東西都是由雨林植物製成的，比如我們穿的衣服。\n男士：\n哦，我明白了。年輕人，我捐 500 元新台幣。",
+    "options_zh": {
+      "A": "我永遠不會拯救雨水！",
+      "B": "我不會拿你的錢。",
+      "C": "你最喜歡的穿衣風格是什麼？",
+      "D": "我為什麼非得拯救雨林不可？"
+    },
+    "passage_zh": ""
+  },
+  "448": {
+    "question_zh": "傑克（Jack）：\n我收到飯店發來的簡訊。他們要求我們點擊一個連結來確認我們的預訂。\n露西（Lucy）：__________ 這個訊息看起來很奇怪。\n傑克（Jack）：\n但這會不會是新政策？我擔心我們的預訂會被取消。\n露西（Lucy）：\n讓我打個電話給飯店。謹慎總比遺憾好（安全第一）。",
+    "options_zh": {
+      "A": "嘿，別那麼做。",
+      "B": "現在就點下去吧。",
+      "C": "當然，請便。",
+      "D": "這是標準程序。"
+    },
+    "passage_zh": ""
+  },
+  "449": {
+    "question_zh": "▲ 下篇短文共有4 個空格，為第21 － 24 題，請依短文文意，選出一個最適合該空格的答案。\nLiving on Orchid Island, the Yami ( Tao ) people are able to keep their traditions going. The best-known tradition is the “flying fish season” of spring and summer. Flying fish  21  as a gift from heaven. During the festival period, the local people have to be very careful of their actions and words in order not to break with traditions.  22  the years, hundreds and thousands of tourists have visited Orchid Island every flying fish season. Many tourists have shown a lack of respect for local customs. Therefore, residents keep reminding tourists to avoid  23 . One thing tourists should not do is touching the fishing boats when taking pictures. Traditionally, Yami ( Tao ) women and outsiders are not allowed to touch the fishing boats.  24  thing tourists should not do is entering the backyard of houses where local residents dry their flying fish. Acts of disrespect, according to local fishermen, would bring bad luck. Tourists should remember not to disturb normal life on the island.",
+    "options_zh": {
+      "A": "視為",
+      "B": "被視為（過去式）",
+      "C": "被視為（現在式被動）",
+      "D": "正在視為"
+    },
+    "passage_zh": "▲ 下篇短文共有4 個空格，為第21 － 24 題，請依短文文意，選出一個最適合該空格的答案。\n居住在蘭嶼的雅美（達悟）族人能夠延續他們的傳統。最著名的傳統是春夏兩季的「飛魚季」。飛魚被視為上天的恩賜。在節慶期間，當地人必須非常注意自己的言行舉止，以免破壞傳統。多年來，成千上萬的觀光客在每個飛魚季造訪蘭嶼。許多觀光客表現出對當地習俗的不尊重。因此，居民不斷提醒觀光客避免粗魯行為。觀光客不應該做的一件事是拍照時觸摸拼板舟（漁船）。傳統上，雅美（達悟）族女性和外人是不被允許觸摸拼板舟的。觀光客不應該做的另一件事是進入當地居民晾曬飛魚的房屋後院。根據當地漁夫的說法，不尊重的行為會帶來厄運。觀光客應該記住不要打擾島上的正常生活。"
+  },
+  "450": {
+    "question_zh": "（請參照上方短文）",
+    "options_zh": {
+      "A": "大約",
+      "B": "在……下方",
+      "C": "在……期間（跨越多年、超過）",
+      "D": "沒有"
+    },
+    "passage_zh": "▲ 下篇短文共有4 個空格，為第21 － 24 題，請依短文文意，選出一個最適合該空格的答案。\n居住在蘭嶼的雅美（達悟）族人能夠延續他們的傳統。最著名的傳統是春夏兩季的「飛魚季」。飛魚被視為上天的恩賜。在節慶期間，當地人必須非常注意自己的言行舉止，以免破壞傳統。多年來，成千上萬的觀光客在每個飛魚季造訪蘭嶼。許多觀光客表現出對當地習俗的不尊重。因此，居民不斷提醒觀光客避免粗魯行為。觀光客不應該做的一件事是拍照時觸摸拼板舟（漁船）。傳統上，雅美（達悟）族女性和外人是不被允許觸摸拼板舟的。觀光客不應該做的另一件事是進入當地居民晾曬飛魚的房屋後院。根據當地漁夫的說法，不尊重的行為會帶來厄運。觀光客應該記住不要打擾島上的正常生活。"
+  },
+  "451": {
+    "question_zh": "（請參照上方短文）",
+    "options_zh": {
+      "A": "良好的禮貌",
+      "B": "粗魯的行為",
+      "C": "花錢",
+      "D": "表現出體貼"
+    },
+    "passage_zh": "▲ 下篇短文共有4 個空格，為第21 － 24 題，請依短文文意，選出一個最適合該空格的答案。\n居住在蘭嶼的雅美（達悟）族人能夠延續他們的傳統。最著名的傳統是春夏兩季的「飛魚季」。飛魚被視為上天的恩賜。在節慶期間，當地人必須非常注意自己的言行舉止，以免破壞傳統。多年來，成千上萬的觀光客在每個飛魚季造訪蘭嶼。許多觀光客表現出對當地習俗的不尊重。因此，居民不斷提醒觀光客避免粗魯行為。觀光客不應該做的一件事是拍照時觸摸拼板舟（漁船）。傳統上，雅美（達悟）族女性和外人是不被允許觸摸拼板舟的。觀光客不應該做的另一件事是進入當地居民晾曬飛魚的房屋後院。根據當地漁夫的說法，不尊重的行為會帶來厄運。觀光客應該記住不要打擾島上的正常生活。"
+  },
+  "452": {
+    "question_zh": "（請參照上方短文）",
+    "options_zh": {
+      "A": "另一（個）",
+      "B": "其他（的）",
+      "C": "任何其他",
+      "D": "沒有其他"
+    },
+    "passage_zh": "▲ 下篇短文共有4 個空格，為第21 － 24 題，請依短文文意，選出一個最適合該空格的答案。\n居住在蘭嶼的雅美（達悟）族人能夠延續他們的傳統。最著名的傳統是春夏兩季的「飛魚季」。飛魚被視為上天的恩賜。在節慶期間，當地人必須非常注意自己的言行舉止，以免破壞傳統。多年來，成千上萬的觀光客在每個飛魚季造訪蘭嶼。許多觀光客表現出對當地習俗的不尊重。因此，居民不斷提醒觀光客避免粗魯行為。觀光客不應該做的一件事是拍照時觸摸拼板舟（漁船）。傳統上，雅美（達悟）族女性和外人是不被允許觸摸拼板舟的。觀光客不應該做的另一件事是進入當地居民晾曬飛魚的房屋後院。根據當地漁夫的說法，不尊重的行為會帶來厄運。觀光客應該記住不要打擾島上的正常生活。"
+  },
+  "453": {
+    "question_zh": "▲ 下篇短文共有4 個空格，為第25 － 28 題，請依短文文意，選出一個最適合該空格的答案。\nThe 3D printer is a machine that can create three-dimensional solid objects. In the printing process, the printer adds layers upon layers of materials until a solid object is completed.  25 ,\n3D printers only made small, simple plastic objects. But now, 3D printer technology can help house builders know the exact amount of materials they need even before they start construction. Therefore, building 3D printed homes requires fewer resources and produces  26  waste than the traditional way.\nThe 3D printer can improve the quality of the objects they create by using artificial intelligence ( AI ). One of the most exciting applications of AI in 3D printing  27  generative design. Generative design is a computer-aided design technique that uses AI to improve the design process. It helps create lighter and stronger structures. This is because AI can find the best way to reduce the weight of a structure  28  increasing its strength. In this way, better buildings can be created.",
+    "options_zh": {
+      "A": "最後",
+      "B": "不久",
+      "C": "起初",
+      "D": "總而言之"
+    },
+    "passage_zh": "▲ 下篇短文共有4 個空格，為第25 － 28 題，請依短文文意，選出一個最適合該空格的答案。\n3D印表機是可以創造三維實體物件的機器。在列印過程中，印表機一層又一層地添加材料，直到完成一個實體物件。起初，3D印表機只能製作小型、簡單的塑膠物件。但現在，3D印表機技術可以幫助房屋建造者在動工前就知道他們需要的確切材料數量。因此，建造3D列印房屋比傳統方式需要更少的資源並產生更少的廢棄物。\n3D印表機可以透過使用人工智慧（AI）來提高它們所創造物件的質量。人工智慧在3D列印中最令人興奮的應用之一是生成式設計。生成式設計是一種利用人工智慧來改善設計過程的電腦輔助設計技術。它有助於創造更輕、更強固的結構。這是因為人工智慧可以找到在增加結構強度的同時減少結構重量的最佳方法。透過這種方式，可以建造出更好的建築物。"
+  },
+  "454": {
+    "question_zh": "（請參照上方短文）",
+    "options_zh": {
+      "A": "最後的",
+      "B": "較少的（less）",
+      "C": "最少的",
+      "D": "少許"
+    },
+    "passage_zh": "▲ 下篇短文共有4 個空格，為第25 － 28 題，請依短文文意，選出一個最適合該空格的答案。\n3D印表機是可以創造三維實體物件的機器。在列印過程中，印表機一層又一層地添加材料，直到完成一個實體物件。起初，3D印表機只能製作小型、簡單的塑膠物件。但現在，3D印表機技術可以幫助房屋建造者在動工前就知道他們需要的確切材料數量。因此，建造3D列印房屋比傳統方式需要更少的資源並產生更少的廢棄物。\n3D印表機可以透過使用人工智慧（AI）來提高它們所創造物件的質量。人工智慧在3D列印中最令人興奮的應用之一是生成式設計。生成式設計是一種利用人工智慧來改善設計過程的電腦輔助設計技術。它有助於創造更輕、更強固的結構。這是因為人工智慧可以找到在增加結構強度的同時減少結構重量的最佳方法。透過這種方式，可以建造出更好的建築物。"
+  },
+  "455": {
+    "question_zh": "（請參照上方短文）",
+    "options_zh": {
+      "A": "is（單數現在式）",
+      "B": "are",
+      "C": "has",
+      "D": "have"
+    },
+    "passage_zh": "▲ 下篇短文共有4 個空格，為第25 － 28 題，請依短文文意，選出一個最適合該空格的答案。\n3D印表機是可以創造三維實體物件的機器。在列印過程中，印表機一層又一層地添加材料，直到完成一個實體物件。起初，3D印表機只能製作小型、簡單的塑膠物件。但現在，3D印表機技術可以幫助房屋建造者在動工前就知道他們需要的確切材料數量。因此，建造3D列印房屋比傳統方式需要更少的資源並產生更少的廢棄物。\n3D印表機可以透過使用人工智慧（AI）來提高它們所創造物件的質量。人工智慧在3D列印中最令人興奮的應用之一是生成式設計。生成式設計是一種利用人工智慧來改善設計過程的電腦輔助設計技術。它有助於創造更輕、更強固的結構。這是因為人工智慧可以找到在增加結構強度的同時減少結構重量的最佳方法。透過這種方式，可以建造出更好的建築物。"
+  },
+  "456": {
+    "question_zh": "（請參照上方短文）",
+    "options_zh": {
+      "A": "也不",
+      "B": "自從 / 因為",
+      "C": "除非",
+      "D": "同時 / 而（while）"
+    },
+    "passage_zh": "▲ 下篇短文共有4 個空格，為第25 － 28 題，請依短文文意，選出一個最適合該空格的答案。\n3D印表機是可以創造三維實體物件的機器。在列印過程中，印表機一層又一層地添加材料，直到完成一個實體物件。起初，3D印表機只能製作小型、簡單的塑膠物件。但現在，3D印表機技術可以幫助房屋建造者在動工前就知道他們需要的確切材料數量。因此，建造3D列印房屋比傳統方式需要更少的資源並產生更少的廢棄物。\n3D印表機可以透過使用人工智慧（AI）來提高它們所創造物件的質量。人工智慧在3D列印中最令人興奮的應用之一是生成式設計。生成式設計是一種利用人工智慧來改善設計過程的電腦輔助設計技術。它有助於創造更輕、更強固的結構。這是因為人工智慧可以找到在增加結構強度的同時減少結構重量的最佳方法。透過這種方式，可以建造出更好的建築物。"
+  },
+  "457": {
+    "question_zh": "關於此時刻表，下列何者「不是」真的？",
+    "options_zh": {
+      "A": "802 次列車從週一到週日每週天天營運。",
+      "B": "1510 次列車從台中到台北所花的時間比 1202 次列車長。",
+      "C": "如果薩庫拉先生（Mr. Sakula）在星期六搭乘 606 次列車，他將於 08:30 抵達桃園。",
+      "D": "從台中到南港，204 次列車將在板橋和台北停靠。"
+    },
+    "passage_zh": "▲ 根據以下圖表，回答第29 － 30 題\n（時刻表略：1510, 802, 1202, 1602, 1302, 204, 606 及其停靠台中、苗栗、新竹、桃園、板橋、台北、南港的時間）"
+  },
+  "458": {
+    "question_zh": "瑪麗亞（Maria）計畫這個星期六早上搭乘火車從台中到台北。途中，丹尼（Denny）將在新竹上車與她會合。他們將於上午 08:50 在台北車站會見李先生。哪一班火車是她最好的選擇？",
+    "options_zh": {
+      "A": "802 號",
+      "B": "1202 號",
+      "C": "1602 號",
+      "D": "606 號"
+    },
+    "passage_zh": "▲ 根據以下圖表，回答第29 － 30 題\n（時刻表略：1510, 802, 1202, 1602, 1302, 204, 606 及其停靠台中、苗栗、新竹、桃園、板橋、台北、南港的時間）"
+  },
+  "459": {
+    "question_zh": "敏華（Minhua）和雅婷（Yating）對從事「團隊運動」感興趣，她們可能會加入哪些社團？",
+    "options_zh": {
+      "A": "籃球與舉重",
+      "B": "羽球與騎自行車",
+      "C": "游泳與羽球",
+      "D": "橄欖球與籃球"
+    },
+    "passage_zh": "▲ 根據以下圖表，回答第31 － 32 題\n2022年亞運會後，敏華、雅婷和富豪被激發想要加入大學學生運動社團。根據下方海報回答問題。（社團包含：羽球、籃球、騎自行車、橄欖球、游泳、舉重及其遊玩方式與練習時間）"
+  },
+  "460": {
+    "question_zh": "富豪在星期一和星期二的晚上要工作。他可能會加入哪些社團？",
+    "options_zh": {
+      "A": "羽球、騎自行車、橄欖球",
+      "B": "籃球、游泳、舉重",
+      "C": "橄欖球、舉重、游泳",
+      "D": "騎自行車、籃球、羽球"
+    },
+    "passage_zh": "▲ 根據以下圖表，回答第31 － 32 題\n2022年亞運會後，敏華、雅婷和富豪被激發想要加入大學學生運動社團。根據下方海報回答問題。（社團包含：羽球、籃球、騎自行車、橄欖球、游泳、舉重及其遊玩方式與練習時間）"
+  },
+  "461": {
+    "question_zh": "哪一項設施或服務是兩家飯店都有提供的？",
+    "options_zh": {
+      "A": "戶外泳池",
+      "B": "商務中心",
+      "C": "免費無線網路",
+      "D": "洗衣服務"
+    },
+    "passage_zh": "▲ 根據以下圖表，回答第33 － 35 題\n麗娜（Lina）正在計畫一趟旅行，並在某個旅遊景點比較兩家飯店。根據以下資訊回答問題。"
+  },
+  "462": {
+    "question_zh": "如果麗娜住在距離主題樂園較近的那家飯店，她開車去主題樂園必須行駛多遠？",
+    "options_zh": {
+      "A": "2 公里",
+      "B": "6 公里",
+      "C": "8 公里",
+      "D": "16 公里"
+    },
+    "passage_zh": "▲ 根據以下圖表，回答第33 － 35 題\n麗娜（Lina）正在計畫一趟旅行，並在某個旅遊景點比較兩家飯店。根據以下資訊回答問題。"
+  },
+  "463": {
+    "question_zh": "下列何者正確？",
+    "options_zh": {
+      "A": "如果麗娜喜歡使用健身中心，她應該選擇宇宙飯店（Universe Hotel）。",
+      "B": "如果麗娜喜歡在泳池游泳，她應該選擇宇宙飯店（Universe Hotel）。",
+      "C": "麗娜在克魯斯飯店（Cruise Hotel）住單人房必須支付 1,800 元新台幣。",
+      "D": "麗娜能夠在克魯斯飯店（Cruise Hotel）隨時使用客房服務。"
+    },
+    "passage_zh": "▲ 根據以下圖表，回答第33 － 35 題\n麗娜（Lina）正在計畫一趟旅行，並在某個旅遊景點比較兩家飯店。根據以下資訊回答問題。"
+  },
+  "464": {
+    "question_zh": "這篇文章的主旨是什麼？",
+    "options_zh": {
+      "A": "如何想出一個演講",
+      "B": "如何在晶片製造中獲得成功",
+      "C": "如何掌握人工智慧中的機會",
+      "D": "如何應對困難的情況"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第36 － 38 題\n黃仁勳（Jensen Huang）是輝達（NVIDIA）的執行長，輝達是一家生產人工智慧（AI）晶片的領先公司。2023年，黃仁勳被列入AI領域最具影響力的100位人物之一。作為許多人的啟發對象，黃仁勳鼓勵年輕人把握AI將帶來的機會。同時，他提醒他們對挑戰抱持積極的態度。\n去年在台灣對大學畢業生的演講中，黃仁勳分享了他過去三十年學到的兩個重要教訓。第一個教訓是不要因失敗而沮喪。1996年，他的公司因產業的急劇變化而幾近倒閉。他們很快意識到自己犯了錯誤，黃仁勳謙虛地向一位主要客戶尋求協助。在客戶的支持下，公司繼續發明了引導他們走向未來成功的晶片。黃仁勳的建議是永遠誠實面對自己的錯誤並尋求協助。\n第二個教訓是儘管有困難也要堅持下去。2007年，公司對產品改進進行了昂貴的投資。新產品多年來一直賣得不好，直到它們開始被用於機器學習。這段經歷教會黃仁勳和他的同事們去承受實現願景所需的痛苦與磨難。他們持續的努力幫助輝達建立成為全球AI技術的領導者。\n黃仁勳的人生故事也是關於鞭策自己做得更好。出生於台灣，黃仁勳在九歲時搬到美國。他後來獲得兩個工程學位，之後在兩家晶片公司工作。1993年，在他30歲生日那天，他和兩個朋友創辦了輝達。今天，黃仁勳經常建議學生過著有目標的生活，要朝著自己的目標奔跑，而不是走路。"
+  },
+  "465": {
+    "question_zh": "根據文章，下列何者「不是」展現「鞭策自己做得更好」的例子？",
+    "options_zh": {
+      "A": "在晶片公司工作",
+      "B": "在 1993 年達到 30 歲的年齡",
+      "C": "獲得兩個工程學位",
+      "D": "與兩個朋友共同創辦輝達"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第36 － 38 題\n黃仁勳（Jensen Huang）是輝達（NVIDIA）的執行長，輝達是一家生產人工智慧（AI）晶片的領先公司。2023年，黃仁勳被列入AI領域最具影響力的100位人物之一。作為許多人的啟發對象，黃仁勳鼓勵年輕人把握AI將帶來的機會。同時，他提醒他們對挑戰抱持積極的態度。\n去年在台灣對大學畢業生的演講中，黃仁勳分享了他過去三十年學到的兩個重要教訓。第一個教訓是不要因失敗而沮喪。1996年，他的公司因產業的急劇變化而幾近倒閉。他們很快意識到自己犯了錯誤，黃仁勳謙虛地向一位主要客戶尋求協助。在客戶的支持下，公司繼續發明了引導他們走向未來成功的晶片。黃仁勳的建議是永遠誠實面對自己的錯誤並尋求協助。\n第二個教訓是儘管有困難也要堅持下去。2007年，公司對產品改進進行了昂貴的投資。新產品多年來一直賣得不好，直到它們開始被用於機器學習。這段經歷教會黃仁勳和他的同事們去承受實現願景所需的痛苦與磨難。他們持續的努力幫助輝達建立成為全球AI技術的領導者。\n黃仁勳的人生故事也是關於鞭策自己做得更好。出生於台灣，黃仁勳在九歲時搬到美國。他後來獲得兩個工程學位，之後在兩家晶片公司工作。1993年，在他30歲生日那天，他和兩個朋友創辦了輝達。今天，黃仁勳經常建議學生過著有目標的生活，要朝著自己的目標奔跑，而不是走路。"
+  },
+  "466": {
+    "question_zh": "根據文章，將下列事件按其發生的先後順序排列：\na. 當新產品被用於機器學習時，它們帶來了利潤。\nb. 黃仁勳的公司因為產業中的挑戰而幾乎倒閉。\nc. 黃仁勳成為人工智慧領域最具影響力的 100 位人物之一。\nd. 公司承認他們的錯誤並獲得幫助來開發一項產品。",
+    "options_zh": {
+      "A": "b → a → c → d",
+      "B": "b → d → a → c",
+      "C": "c → d → b → a",
+      "D": "c → a → d → b"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第36 － 38 題\n黃仁勳（Jensen Huang）是輝達（NVIDIA）的執行長，輝達是一家生產人工智慧（AI）晶片的領先公司。2023年，黃仁勳被列入AI領域最具影響力的100位人物之一。作為許多人的啟發對象，黃仁勳鼓勵年輕人把握AI將帶來的機會。同時，他提醒他們對挑戰抱持積極的態度。\n去年在台灣對大學畢業生的演講中，黃仁勳分享了他過去三十年學到的兩個重要教訓。第一個教訓是不要因失敗而沮喪。1996年，他的公司因產業的急劇變化而幾近倒閉。他們很快意識到自己犯了錯誤，黃仁勳謙虛地向一位主要客戶尋求協助。在客戶的支持下，公司繼續發明了引導他們走向未來成功的晶片。黃仁勳的建議是永遠誠實面對自己的錯誤並尋求協助。\n第二個教訓是儘管有困難也要堅持下去。2007年，公司對產品改進進行了昂貴的投資。新產品多年來一直賣得不好，直到它們開始被用於機器學習。這段經歷教會黃仁勳和他的同事們去承受實現願景所需的痛苦與磨難。他們持續的努力幫助輝達建立成為全球AI技術的領導者。\n黃仁勳的人生故事也是關於鞭策自己做得更好。出生於台灣，黃仁勳在九歲時搬到美國。他後來獲得工程學位，之後在兩家晶片公司工作。1993年，在他30歲生日那天，他和兩個朋友創辦了輝達。今天，黃仁勳經常建議學生過著有目標的生活，要朝著自己的目標奔跑，而不是走路。"
+  },
+  "467": {
+    "question_zh": "這篇文章主要在談論什麼？",
+    "options_zh": {
+      "A": "台灣太空工程面臨的挑戰",
+      "B": "希臘海神崔頓（Triton）的描述",
+      "C": "氣象預報技術的差異",
+      "D": "台灣氣象衛星的介紹"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第39 － 42 題\n2023年10月9日，台灣製造的第一顆氣象衛星「獵風者（Triton）」成功進入太空。這也是世界上第四顆使用GNSS-R儀器收集氣象資料的衛星。其目的是幫助我們更準確地預測天氣。\n這顆衛星以希臘古代海神崔頓（Triton）命名。海神統御風浪。衛星崔頓能夠收集波高和海面風速等資料。崔頓使用一種收集從地球表面反射信號的技術。它攜帶GNSS-R儀器來接收從海面發回的信號。海面越平靜，信號就越強，表示風速越弱。這些資訊很有價值，因為風速資料不容易收集。此類資訊有助於改善對颱風強度和移動路徑的預測。崔頓主要觀測大西洋、印度洋和中太平洋的天氣變化。\n始於2014年的崔頓，是國家太空中心（TASA）與在地企業豐碩合作的成果。TASA開發了GNSS-R儀器以及如機載電腦和GPS接收器等關鍵組件。超過20個本土研究團隊與製造商參與開發地面站設備。該衛星有82%是在台灣開發與製造的。\n既然獵風者已在太空中，我們可以期待它提供更準確的資訊並支援防災。崔頓的成功對全球氣象預報做出了貢獻。這也是台灣太空工程向前邁出的重要一步。\n（註：Triton: 獵風者氣象衛星；TASA: Taiwan Space Agency 國家太空中心；GNSS-R: Global Navigation Satellite System-Reflectometry 全球導航衛星系統反射訊號接收儀）"
+  },
+  "468": {
+    "question_zh": "第二段中的「reflected」意思最接近下列何者？",
+    "options_zh": {
+      "A": "調查（looked into）",
+      "B": "由……製成",
+      "C": "發回（傳回 / 反射）",
+      "D": "以……命名"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第39 － 42 題\n2023年10月9日，台灣製造的第一顆氣象衛星「獵風者（Triton）」成功進入太空。這也是世界上第四顆使用GNSS-R儀器收集氣象資料的衛星。其目的是幫助我們更準確地預測天氣。\n這顆衛星以希臘古代海神崔頓（Triton）命名。海神統御風浪。衛星崔頓能夠收集波高和海面風速等資料。崔頓使用一種收集從地球表面反射信號的技術。它攜帶GNSS-R儀器來接收從海面發回的信號。海面越平靜，信號就越強，表示風速越弱。這些資訊很有價值，因為風速資料不容易收集。此類資訊有助於改善對颱風強度和移動路徑的預測。崔頓主要觀測大西洋、印度洋和中太平洋的天氣變化。\n始於2014年的崔頓，是國家太空中心（TASA）與在地企業豐碩合作的成果。TASA開發了GNSS-R儀器以及如機載電腦和GPS接收器等關鍵組件。超過20個本土研究團隊與製造商參與開發地面站設備。該衛星有82%是在台灣開發與製造的。\n既然獵風者已在太空中，我們可以期待它提供更準確的資訊並支援防災。崔頓的成功對全球氣象預報做出了貢獻。這也是台灣太空工程向前邁出的重要一步。\n（註：Triton: 獵風者氣象衛星；TASA: Taiwan Space Agency 國家太空中心；GNSS-R: Global Navigation Satellite System-Reflectometry 全球導航衛星系統反射訊號接收儀）"
+  },
+  "469": {
+    "question_zh": "根據文章，下列何者正確？",
+    "options_zh": {
+      "A": "獵風者在 2014 年之前就開始收集風速資料。",
+      "B": "獵風者的所有部分都是在台灣開發和生產的。",
+      "C": "獵風者展現了台灣太空技術的進步。",
+      "D": "少於 20 家本土公司參與了獵風者計畫。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第39 － 42 題\n2023年10月9日，台灣製造的第一顆氣象衛星「獵風者（Triton）」成功進入太空。這也是世界上第四顆使用GNSS-R儀器收集氣象資料的衛星。其目的是幫助我們更準確地預測天氣。\n這顆衛星以希臘古代海神崔頓（Triton）命名。海神統御風浪。衛星崔頓能夠收集波高和海面風速等資料。崔頓使用一種收集從地球表面反射信號的技術。它攜帶GNSS-R儀器來接收從海面發回的信號。海面越平靜，信號就越強，表示風速越弱。這些資訊很有價值，因為風速資料不容易收集。此類資訊有助於改善對颱風強度和移動路徑的預測。崔頓主要觀測大西洋、印度洋和中太平洋的天氣變化。\n始於2014年的崔頓，是國家太空中心（TASA）與在地企業豐碩合作的成果。TASA開發了GNSS-R儀器以及如機載電腦和GPS接收器等關鍵組件。超過20個本土研究團隊與製造商參與開發地面站設備。該衛星有82%是在台灣開發與製造的。\n既然獵風者已在太空中，我們可以期待它提供更準確的資訊並支援防災。崔頓的成功對全球氣象預報做出了貢獻。這也是台灣太空工程向前邁出的重要一步。\n（註：Triton: 獵風者氣象衛星；TASA: Taiwan Space Agency 國家太空中心；GNSS-R: Global Navigation Satellite System-Reflectometry 全球導航衛星系統反射訊號接收儀）"
+  },
+  "470": {
+    "question_zh": "從文中可以推斷關於獵風者貢獻的下列何者？",
+    "options_zh": {
+      "A": "它有助於減少惡劣天氣造成的損害。",
+      "B": "它提高了颱風的速度和強度。",
+      "C": "它連接了大西洋和印度洋。",
+      "D": "它測量衛星距離海面的高度。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第39 － 42 題\n2023年10月9日，台灣製造的第一顆氣象衛星「獵風者（Triton）」成功進入太空。這也是世界上第四顆使用GNSS-R儀器收集氣象資料的衛星。其目的是幫助我們更準確地預測天氣。\n這顆衛星以希臘古代海神崔頓（Triton）命名。海神統御風浪。衛星崔頓能夠收集波高和海面風速等資料。崔頓使用一種收集從地球表面反射信號的技術。它攜帶GNSS-R儀器來接收從海面發回的信號。海面越平靜，信號就越強，表示風速越弱。這些資訊很有價值，因為風速資料不容易收集。此類資訊有助於改善對颱風強度和移動路徑的預測。崔頓主要觀測大西洋、印度洋和中太平洋的天氣變化。\n始於2014年的崔頓，是國家太空中心（TASA）與在地企業豐碩合作的成果。TASA開發了GNSS-R儀器以及如機載電腦和GPS接收器等關鍵組件。超過20個本土研究團隊與製造商參與開發地面站設備。該衛星有82%是在台灣開發與製造的。\n既然獵風者已在太空中，我們可以期待它提供更準確的資訊並支援防災。崔頓的成功對全球氣象預報做出了貢獻。這也是台灣太空工程向前邁出的重要一步。\n（註：Triton: 獵風者氣象衛星；TASA: Taiwan Space Agency 國家太空中心；GNSS-R: Global Navigation Satellite System-Reflectometry 全球導航衛星系統反射訊號接收儀）"
+  },
+  "624": {
+    "question_zh": "這個小鎮的居民得知唯一的電影院下個月就要倒閉了，感到非常____________。",
+    "options_zh": {
+      "A": "有線電視",
+      "B": "震驚",
+      "C": "管子",
+      "D": "區域"
+    },
+    "passage_zh": ""
+  },
+  "625": {
+    "question_zh": "這個動物權益團體打算____________一個派對，為街頭貓咪募款。",
+    "options_zh": {
+      "A": "打破",
+      "B": "打架",
+      "C": "舉辦",
+      "D": "拼寫"
+    },
+    "passage_zh": ""
+  },
+  "626": {
+    "question_zh": "我____________寫完這部小說了，今晚就要完成最後一章。",
+    "options_zh": {
+      "A": "幾乎",
+      "B": "已經",
+      "C": "總是",
+      "D": "總共"
+    },
+    "passage_zh": ""
+  },
+  "627": {
+    "question_zh": "在某些國家，直視某人的眼睛太久被認為是____________的，所以你應該避免這麼做。",
+    "options_zh": {
+      "A": "基本的",
+      "B": "古典的",
+      "C": "合法的",
+      "D": "粗魯的"
+    },
+    "passage_zh": ""
+  },
+  "628": {
+    "question_zh": "如果你一直往氣球裡吹氣，它就會「砰」的一聲____________。",
+    "options_zh": {
+      "A": "瞄準",
+      "B": "破裂",
+      "C": "探索",
+      "D": "發光"
+    },
+    "passage_zh": ""
+  },
+  "629": {
+    "question_zh": "老闆同意調高工人的____________，這樣他們就能賺更多錢來改善生活。",
+    "options_zh": {
+      "A": "許可證",
+      "B": "風險",
+      "C": "規模",
+      "D": "薪資"
+    },
+    "passage_zh": ""
+  },
+  "630": {
+    "question_zh": "因為我的牙齒對甜食非常____________，所以我都不吃糖果和餅乾。",
+    "options_zh": {
+      "A": "有吸引力的",
+      "B": "有效的",
+      "C": "積極的",
+      "D": "敏感的"
+    },
+    "passage_zh": ""
+  },
+  "631": {
+    "question_zh": "艾咪向學校爭取經費的提案沒有遇到任何____________，因此她為自己的專案取得了所有需要的資金。",
+    "options_zh": {
+      "A": "欣賞",
+      "B": "感激",
+      "C": "阻力",
+      "D": "同情"
+    },
+    "passage_zh": ""
+  },
+  "632": {
+    "question_zh": "威廉的母親在車禍中____________受傷；她必須在醫院住上一陣子。",
+    "options_zh": {
+      "A": "嚴重地",
+      "B": "便宜地",
+      "C": "幾乎不",
+      "D": "不久"
+    },
+    "passage_zh": ""
+  },
+  "633": {
+    "question_zh": "我很抱歉沒有任何____________的錢可以借你。我所有的錢都用來幫我媽買新手機了。",
+    "options_zh": {
+      "A": "多餘的",
+      "B": "熱的",
+      "C": "快的",
+      "D": "軟的"
+    },
+    "passage_zh": ""
+  },
+  "634": {
+    "question_zh": "Anita:\n馬路對面有一家著名的中餐廳。他們供應最棒的北京烤鴨。\nSergio:\n對啊，在我搬離這裡之前，我以前每週都去那裡。\nAnita:\n我真的很想嚐嚐他們的北京烤鴨。\nSergio:\n____________。",
+    "options_zh": {
+      "A": "它離這裡很遠嗎？",
+      "B": "它真的很好吃嗎？",
+      "C": "你曾經去過那裡嗎？",
+      "D": "你現在還經常去那裡嗎？"
+    },
+    "passage_zh": ""
+  },
+  "635": {
+    "question_zh": "Betty:\n喂。我打電話是為了你們刊登的五房出租公寓廣告。請問還租得到嗎？\nManager:\n是的，還有。\nBetty:\n____________。可以告訴我地址嗎？",
+    "options_zh": {
+      "A": "你想去看一下嗎？",
+      "B": "你在哪裡看到這則廣告的？",
+      "C": "你什麼時候想去看？",
+      "D": "你的朋友會跟你一起去嗎？"
+    },
+    "passage_zh": ""
+  },
+  "636": {
+    "question_zh": "Alex:\n我有興趣買一台電動車。\nSales:\n很好的選擇。它們造成的污染較少，而且城裡有很多地方可以幫你的車充電。\nAlex:\n如果我想離開市區怎麼辦？在需要充電之前我可以開多遠？\nSales:\n____________。",
+    "options_zh": {
+      "A": "它走得太遠了。",
+      "B": "你別無選擇。",
+      "C": "它的續航里程為 200 公里。",
+      "D": "據我所知，這是免費的。"
+    },
+    "passage_zh": ""
+  },
+  "637": {
+    "question_zh": "Jane:\n你猜我上個月去巴黎旅行時看到了什麼？\nRoy:\n我打賭你看到了艾菲爾鐵塔，對吧？\nJane:\n我當然看到了。而且我還看到了《蒙娜麗莎》。\nRoy:\n你是說達文西的《蒙娜麗莎》嗎？\nJane:\n____________我在羅浮宮看到的。",
+    "options_zh": {
+      "A": "怎麼可能！",
+      "B": "就是那個。",
+      "C": "你真幸運！",
+      "D": "別客氣。"
+    },
+    "passage_zh": ""
+  },
+  "638": {
+    "question_zh": "David:\n你喜歡看柔道比賽嗎？\nAnnie:\n完全不喜歡。不過，我是楊勇緯的超級粉絲。\nDavid:\n真的嗎？你認識他？\nAnnie:\n他又才華洋溢、強壯，而且當然非常可愛。他甚至贏得過奧運獎牌！\nDavid:\n哇！____________。",
+    "options_zh": {
+      "A": "你是怎麼認識他的？",
+      "B": "他真正喜歡什麼？",
+      "C": "你喜歡他哪一點？",
+      "D": "他是怎麼知道柔道的？"
+    },
+    "passage_zh": ""
+  },
+  "639": {
+    "question_zh": "Jimmy:\n金老師，我需要找一份兼職工作。\nMs. King:\n可以請問原因嗎？\nJimmy:\n我需要自食其力完成學業。\nMs. King:\n我明白了。____________\nJimmy:\n我打字蠻快的。",
+    "options_zh": {
+      "A": "你多久需要這份工作？",
+      "B": "你具備什麼樣的技能？",
+      "C": "你需要什麼樣的支援？",
+      "D": "你對這所學校了解多少？"
+    },
+    "passage_zh": ""
+  },
+  "640": {
+    "question_zh": "Secretary:\n您好，系主任辦公室，請問有什麼需要幫忙的嗎？\nJack:\n早安，先生/小姐。我找黃博士。\nSecretary:\n____________\nJack:\n好的。能否轉告他，他的學生 Jack 想跟他預約呢？\nSecretary:\n沒問題，我幫你查一下他的行程。",
+    "options_zh": {
+      "A": "我很抱歉這裡沒有这个人。",
+      "B": "很抱歉您撥錯號碼了。",
+      "C": "恐怕他已經不在這裡工作了。",
+      "D": "恐怕他現在不在辦公室裡。"
+    },
+    "passage_zh": ""
+  },
+  "641": {
+    "question_zh": "Ms. Lin:\n婷老師，Stella 昨天芭蕾舞表演太精彩了。她好棒。\nMs. Ting:\n____________\nMs. Lin:\n真不敢相信。她一定是個天才。",
+    "options_zh": {
+      "A": "她多久練習一次芭蕾舞？",
+      "B": "她學芭蕾舞多久了？",
+      "C": "人們幾歲開始學芭蕾舞？",
+      "D": "你一場芭蕾舞表演要付多少錢？"
+    },
+    "passage_zh": ""
+  },
+  "642": {
+    "question_zh": "Angel:\n你有在網路上結交過新朋友嗎？\nTeddy:\n有的，我有。我們現在還保持聯絡。\nAngel:\n你是怎麼認識他們的？\nTeddy:\n____________",
+    "options_zh": {
+      "A": "我加入了某個網路社群。",
+      "B": "我們從未在網路上交談過。",
+      "C": "他們在街上認識了新朋友。",
+      "D": "他繼續玩線上遊戲。"
+    },
+    "passage_zh": ""
+  },
+  "643": {
+    "question_zh": "Nancy:\n我們出去打羽球吧。你知道羽球裝備和器材放在哪裡嗎？\nDanny:\n它們不是在你旁邊的衣櫃裡嗎？\nNancy:\n____________\nDanny:\n幹嘛不去車庫看看？",
+    "options_zh": {
+      "A": "對，在這裡。",
+      "B": "我在這裡沒看到。",
+      "C": "它們聽起來離你比較近。",
+      "D": "不，我們把它們丟了。"
+    },
+    "passage_zh": ""
+  },
+  "644": {
+    "question_zh": "請依短文文意，選出最適當的答案（第 21 題）。",
+    "options_zh": {
+      "A": "因為 (for)",
+      "B": "也不 (nor)",
+      "C": "所以 (so)",
+      "D": "然而 (yet)"
+    },
+    "passage_zh": "▲   下篇短文共有5 個空格，為第21 － 25 題，請依短文文意，選出一個最適合該空格的答案。\n臺灣的東海岸提供了壯麗的海洋野生動物景觀。夏天看到鯨魚的機率非常高。要發現鯨魚相當容易，因為每年 4 月至 10 月期間，鯨魚都會游過臺灣東海岸。如今，賞鯨已成為一項受歡迎的活動。賞鯨的最佳時間是 6 月至 8 月，此時海面平靜。賞鯨是宜蘭、臺東和花蓮縣旅遊業的重要組成部分。自 1997 年以來，賞鯨行程一直在舉辦，且船班也不斷增加。預期業者應遵守管理該活動的規定。例如，為了更近距離觀察鯨魚，船隻應從動物的後方接近。官方指南中包含了一份負責任的賞鯨原則清單，以減少旅遊業對世界上最大動物行為的影響。"
+  },
+  "645": {
+    "question_zh": "請依短文文意，選出最適當的答案（第 22 題）。",
+    "options_zh": {
+      "A": "became",
+      "B": "become",
+      "C": "has become",
+      "D": "will become"
+    },
+    "passage_zh": "▲   下篇短文共有5 個空格，為第21 － 25 題，請依短文文意，選出一個最適合該空格的答案。\n臺灣的東海岸提供了壯麗的海洋野生動物景觀。夏天看到鯨魚的機率非常高。要發現鯨魚相當容易，因為每年 4 月至 10 月期間，鯨魚都會游過臺灣東海岸。如今，賞鯨已成為一項受歡迎的活動。賞鯨的最佳時間是 6 月至 8 月，此時海面平靜。賞鯨是宜蘭、臺東和花蓮縣旅遊業的重要組成部分。自 1997 年以來，賞鯨行程一直在舉辦，且船班也不斷增加。預期業者應遵守管理該活動的規定。例如，為了更近距離觀察鯨魚，船隻應從動物的後方接近。官方指南中包含了一份負責任的賞鯨原則清單，以減少旅遊業對世界上最大動物行為的影響。"
+  },
+  "646": {
+    "question_zh": "請依短文文意，選出最適當的答案（第 23 題）。",
+    "options_zh": {
+      "A": "why",
+      "B": "when",
+      "C": "how",
+      "D": "which"
+    },
+    "passage_zh": "▲   下篇短文共有5 個空格，為第21 － 25 題，請依短文文意，選出一個最適合該空格的答案。\n臺灣的東海岸提供了壯麗的海洋野生動物景觀。夏天看到鯨魚的機率非常高。要發現鯨魚相當容易，因為每年 4 月至 10 月期間，鯨魚都會游過臺灣東海岸。如今，賞鯨已成為一項受歡迎的活動。賞鯨的最佳時間是 6 月至 8 月，此時海面平靜。賞鯨是宜蘭、臺東和花蓮縣旅遊業的重要組成部分。自 1997 年以來，賞鯨行程一直在舉辦，且船班也不斷增加。預期業者應遵守管理該活動的規定。例如，為了更近距離觀察鯨魚，船隻應從動物的後方接近。官方指南中包含了一份負責任的賞鯨原則清單，以減少旅遊業對世界上最大動物行為的影響。"
+  },
+  "647": {
+    "question_zh": "請依短文文意，選出最適當的答案（第 24 題）。",
+    "options_zh": {
+      "A": "around",
+      "B": "against",
+      "C": "off",
+      "D": "over"
+    },
+    "passage_zh": "▲   下篇短文共有5 個空格，為第21 － 25 題，請依短文文意，選出一個最適合該空格的答案。\n臺灣的東海岸提供了壯麗的海洋野生動物景觀。夏天看到鯨魚的機率非常高。要發現鯨魚相當容易，因為每年 4 月至 10 月期間，鯨魚都會游過臺灣東海岸。如今，賞鯨已成為一項受歡迎的活動。賞鯨的最佳時間是 6 月至 8 月，此時海面平靜。賞鯨是宜蘭、臺東和花蓮縣旅遊業的重要組成部分。自 1997 年以來，賞鯨行程一直在舉辦，且船班也不斷增加。預期業者應遵守管理該活動的規定。例如，為了更近距離觀察鯨魚，船隻應從動物的後方接近。官方指南中包含了一份負責任的賞鯨原則清單，以減少旅遊業對世界上最大動物行為的影響。"
+  },
+  "648": {
+    "question_zh": "請依短文文意，選出最適當的答案（第 25 題）。",
+    "options_zh": {
+      "A": "接受 (accept)",
+      "B": "承認 (admit)",
+      "C": "影響 (affect)",
+      "D": "接近 (approach)"
+    },
+    "passage_zh": "▲   下篇短文共有5 個空格，為第21 － 25 題，請依短文文意，選出一個最適合該空格的答案。\n臺灣的東海岸提供了壯麗的海洋野生動物景觀。夏天看到鯨魚的機率非常高。要發現鯨魚相當容易，因為每年 4 月至 10 月期間，鯨魚都會游過臺灣東海岸。如今，賞鯨已成為一項受歡迎的活動。賞鯨的最佳時間是 6 月至 8 月，此時海面平靜。賞鯨是宜蘭、臺東和花蓮縣旅遊業的重要組成部分。自 1997 年以來，賞鯨行程一直在舉辦，且船班也不斷增加。預期業者應遵守管理該活動的規定。例如，為了更近距離觀察鯨魚，船隻應從動物的後方接近。官方指南中包含了一份負責任的賞鯨原則清單，以減少旅遊業對世界上最大動物行為的影響。"
+  },
+  "649": {
+    "question_zh": "請依短文文意，選出最適當的答案（第 26 題）。",
+    "options_zh": {
+      "A": "called",
+      "B": "calling",
+      "C": "and called",
+      "D": "while calling"
+    },
+    "passage_zh": "▲   下篇短文共有5 個空格，為第26 － 30 題，請依短文文意，選出一個最適合該空格的答案。\n人們在看到需要幫助的陌生人時會採取不同的行動。在心理學中，有兩種關於人們在該情況下行為方式的理論，即旁觀者效應和好撒瑪利亞人效應。旁觀者是指看到問題卻只是站在那裡觀看的人，而好撒瑪利亞人則指幫助陷入困境的陌生人的人。旁觀者不肯插手幫忙，而好撒瑪利亞人則會挺身而出伸出援手。旁觀者不幫忙是因為他或她不想在嘗試幫忙時因犯錯而看起來很愚蠢。另一方面，好撒瑪利亞人幫忙是因為他或她希望別人看到他或她有多樂於助人。此外，好撒瑪利亞人會密切關注其他好撒瑪利亞人。他或她的行動是基於別人在做什麼。如果他或她看到別人也在幫忙，他或她也更有可能伸出援手。所以，當你看到需要幫助的陌生人時，你會成為旁觀者還是好撒瑪利亞人？"
+  },
+  "650": {
+    "question_zh": "請依短文文意，選出最適當的答案（第 27 題）。",
+    "options_zh": {
+      "A": "刪除 (cross out)",
+      "B": "繳交 (hand in)",
+      "C": "介入、插手 (step in)",
+      "D": "逐出 (throw out)"
+    },
+    "passage_zh": "▲   下篇短文共有5 個空格，為第26 － 30 題，請依短文文意，選出一個最適合該空格的答案。\n人們在看到需要幫助的陌生人時會採取不同的行動。在心理學中，有兩種關於人們在該情況下行為方式的理論，即旁觀者效應和好撒瑪利亞人效應。旁觀者是指看到問題卻只是站在那裡觀看的人，而好撒瑪利亞人則指幫助陷入困境的陌生人的人。旁觀者不肯插手幫忙，而好撒瑪利亞人則會挺身而出伸出援手。旁觀者不幫忙是因為他或她不想在嘗試幫忙時因犯錯而看起來很愚蠢。另一方面，好撒瑪利亞人幫忙是因為他或她希望別人看到他或她有多樂於助人。此外，好撒瑪利亞人會密切關注其他好撒瑪利亞人。他或她的行動是基於別人在做什麼。如果他或她看到別人也在幫忙，他或她也更有可能伸出援手。所以，當你看到需要幫助的陌生人時，你會成為旁觀者還是好撒瑪利亞人？"
+  },
+  "651": {
+    "question_zh": "請依短文文意，選出最適當的答案（第 28 題）。",
+    "options_zh": {
+      "A": "因此 (As a result)",
+      "B": "總結來說 (To sum up)",
+      "C": "首先 (In the first place)",
+      "D": "另一方面 (On the other hand)"
+    },
+    "passage_zh": "▲   下篇短文共有5 個空格，為第26 － 30 題，請依短文文意，選出一個最適合該空格的答案。\n人們在看到需要幫助的陌生人時會採取不同的行動。在心理學中，有兩種關於人們在該情況下行為方式的理論，即旁觀者效應和好撒瑪利亞人效應。旁觀者是指看到問題卻只是站在那裡觀看的人，而好撒瑪利亞人則指幫助陷入困境的陌生人的人。旁觀者不肯插手幫忙，而好撒瑪利亞人則會挺身而出伸出援手。旁觀者不幫忙是因為他或她不想在嘗試幫忙時因犯錯而看起來很愚蠢。另一方面，好撒瑪利亞人幫忙是因為他或她希望別人看到他或她有多樂於助人。此外，好撒瑪利亞人會密切關注其他好撒瑪利亞人。他或她的行動是基於別人在做什麼。如果他或她看到別人也在幫忙，他或她也更有可能伸出援手。所以，當你看到需要幫助的陌生人時，你會成為旁觀者還是好撒瑪利亞人？"
+  },
+  "652": {
+    "question_zh": "請依短文文意，選出最適當的答案（第 29 題）。",
+    "options_zh": {
+      "A": "at",
+      "B": "in",
+      "C": "of",
+      "D": "to"
+    },
+    "passage_zh": "▲   下篇短文共有5 個空格，為第26 － 30 題，請依短文文意，選出一個最適合該空格的答案。\n人們在看到需要幫助的陌生人時會採取不同的行動。在心理學中，有兩種關於人們在該情況下行為方式的理論，即旁觀者效應和好撒瑪利亞人效應。旁觀者是指看到問題卻只是站在那裡觀看的人，而好撒瑪利亞人則指幫助陷入困境的陌生人的人。旁觀者不肯插手幫忙，而好撒瑪利亞人則會挺身而出伸出援手。旁觀者不幫忙是因為他或她不想在嘗試幫忙時因犯錯而看起來很愚蠢。另一方面，好撒瑪利亞人幫忙是因為他或她希望別人看到他或她有多樂於助人。此外，好撒瑪利亞人會密切關注其他好撒瑪利亞人。他或她的行動是基於別人在做什麼。如果他或她看到別人也在幫忙，他或她也更有可能伸出援手。所以，當你看到需要幫助的陌生人時，你會成為旁觀者還是好撒瑪利亞人？"
+  },
+  "653": {
+    "question_zh": "請依短文文意，選出最適當的答案（第 30 題）。",
+    "options_zh": {
+      "A": "也不 (neither)",
+      "B": "否則 (otherwise)",
+      "C": "也 (as well)",
+      "D": "目前為止 (so far)"
+    },
+    "passage_zh": "▲   下篇短文共有5 個空格，為第26 － 30 題，請依短文文意，選出一個最適合該空格的答案。\n人們在看到需要幫助的陌生人時會採取不同的行動。在心理學中，有兩種關於人們在該情況下行為方式的理論，即旁觀者效應和好撒瑪利亞人效應。旁觀者是指看到問題卻只是站在那裡觀看的人，而好撒瑪利亞人則指幫助陷入困境的陌生人的人。旁觀者不肯插手幫忙，而好撒瑪利亞人則會挺身而出伸出援手。旁觀者不幫忙是因為他或她不想在嘗試幫忙時因犯錯而看起來很愚蠢。另一方面，好撒瑪利亞人幫忙是因為他或她希望別人看到他或她有多樂於助人。此外，好撒瑪利亞人會密切關注其他好撒瑪利亞人。他或她的行動是基於別人在做什麼。如果他或她看到別人也在幫忙，他或她也更有可能伸出援手。所以，當你看到需要幫助的陌生人時，你會成為旁觀者還是好撒瑪利亞人？"
+  },
+  "654": {
+    "question_zh": "David每個月花多少錢買碳酸飲料（軟性飲料）？",
+    "options_zh": {
+      "A": "大約 800 新臺幣。",
+      "B": "超過 500 新臺幣。",
+      "C": "剛好 400 新臺幣。",
+      "D": "少於 200 新臺幣。"
+    },
+    "passage_zh": "▲  根據以下圖表，回答第31 － 32 題\n以下圖表顯示了 Mary、Sam、David 和 Linda 每月零用錢的花費方式。請根據提供資訊回答問題。\n每月支出 (新臺幣)\n1200 | \n1000 | \n 800 |        [Mary]\n 600 |        [Sam]\n 400 |        [David]\n 200 |        [Linda]\n     +-----------------------------------\n      零食    軟性飲料    交通    娛樂"
+  },
+  "655": {
+    "question_zh": "下列何者正確？",
+    "options_zh": {
+      "A": "Mary 在交通上花的錢最多。",
+      "B": "Sam 花在零食上的錢比 Linda 多。",
+      "C": "Linda 在軟性飲料上花的錢和 Mary 一樣多。",
+      "D": "David 在娛樂上花的錢比 Sam 少。"
+    },
+    "passage_zh": "▲  根據以下圖表，回答第31 － 32 題\n以下圖表顯示了 Mary、Sam、David 和 Linda 每月零用錢的花費方式。請根據提供資訊回答問題。\n每月支出 (新臺幣)\n1200 | \n1000 | \n 800 |        [Mary]\n 600 |        [Sam]\n 400 |        [David]\n 200 |        [Linda]\n     +-----------------------------------\n      零食    軟性飲料    交通    娛樂"
+  },
+  "656": {
+    "question_zh": "你應該查看哪個部分來了解如何服用這種藥物？",
+    "options_zh": {
+      "A": "用途 (Uses)",
+      "B": "警告 (Warnings)",
+      "C": "用法用量 (Directions)",
+      "D": "其他資訊 (Other information)"
+    },
+    "passage_zh": "▲  根據以下圖表，回答第33 － 35 題\n請閱讀以下藥品標示並回答隨後的問題。\n藥品資訊\n【用途】暫時緩解下列症狀：打噴嚏、流鼻水、眼睛水汪汪且發癢。\n【警告】若您有以下情況，使用前請先詢問醫生：青光眼、呼吸問題。\n使用本產品時：可能會想睡覺、避免飲用含酒精飲料、駕駛機動車輛或操作機械時請小心。\n若懷孕或哺乳，使用前請先詢問醫生。\n【用法用量】\n成人及 12 歲（含）以上兒童：每 4 至 6 小時服 2 片；24 小時內不得超過 12 片。\n12 歲以下兒童：請詢問醫生。\n【其他資訊】存放在陰涼乾燥處。"
+  },
+  "657": {
+    "question_zh": "如果你想服用這種藥，應該注意哪種副作用？",
+    "options_zh": {
+      "A": "你可能會覺得涼爽且皮膚乾燥。",
+      "B": "你可能會覺得想睡覺且無法清楚思考。",
+      "C": "你可能會流淚和流鼻水。",
+      "D": "你可能會眼睛發癢且呼吸不順。"
+    },
+    "passage_zh": "▲  根據以下圖表，回答第33 － 35 題\n請閱讀以下藥品標示並回答隨後的問題。\n藥品資訊\n【用途】暫時緩解下列症狀：打噴嚏、流鼻水、眼睛水汪汪且發癢。\n【警告】若您有以下情況，使用前請先詢問醫生：青光眼、呼吸問題。\n使用本產品時：可能會想睡覺、避免飲用含酒精飲料、駕駛機動車輛或操作機械時請小心。\n若懷孕或哺乳，使用前請先詢問醫生。\n【用法用量】\n成人及 12 歲（含）以上兒童：每 4 至 6 小時服 2 片；24 小時內不得超過 12 片。\n12 歲以下兒童：請詢問醫生。\n【其他資訊】存放在陰涼乾燥處。"
+  },
+  "658": {
+    "question_zh": "根據標示，下列何者正確？",
+    "options_zh": {
+      "A": "13 歲的兒童一天可以吃十片藥。",
+      "B": "成人應搭配含酒精飲料服用此藥。",
+      "C": "患者可以每六小時吃兩片藥來治療青光眼。",
+      "D": "30 歲的孕婦應在未詢問醫生的情況下服藥。"
+    },
+    "passage_zh": "▲  根據以下圖表，回答第33 － 35 題\n請閱讀以下藥品標示並回答隨後的問題。\n藥品資訊\n【用途】暫時緩解下列症狀：打噴嚏、流鼻水、眼睛水汪汪且發癢。\n【警告】若您有以下情況，使用前請先詢問醫生：青光眼、呼吸問題。\n使用本產品時：可能會想睡覺、避免飲用含酒精飲料、駕駛機動車輛或操作機械時請小心。\n若懷孕或哺乳，使用前請先詢問醫生。\n【用法用量】\n成人及 12 歲（含）以上兒童：每 4 至 6 小時服 2 片；24 小時內不得超過 12 片。\n12 歲以下兒童：請詢問醫生。\n【其他資訊】存放在陰涼乾燥處。"
+  },
+  "659": {
+    "question_zh": "下列哪一項「未」被提及為求職詐騙的運作方式？",
+    "options_zh": {
+      "A": "應徵者必須把手機交給僱主。",
+      "B": "應徵者被要求在受僱前先匯款。",
+      "C": "應徵者在販售商品前必須先花錢購買商品。",
+      "D": "應徵者可能會獲得報酬，允許他人使用自己的銀行帳戶進行轉帳。"
+    },
+    "passage_zh": "▲  閱讀下文，回答第36 － 37 題\n以下公告由某高中在暑假前張貼。請根據所提供之資訊回答問題。\n如何防範求職詐騙\n詐騙是誘騙人們將金錢或個人資料交給犯罪分子的手法。在求職詐騙中，犯罪分子假冒僱主，以提供工作為由騙取你的金錢或個人資料。通常，他們會以極少的技能、心力或經驗換取巨額金錢。以下是常見的求職詐騙手法與避免受騙的提示。\n常見求職詐騙：\n• 某類求職詐騙要求你使用自己的銀行帳戶為他人接收並轉交款項。他們會支付你協助轉帳的費用。\n• 有些詐騙者可能會要求你將錢存入他們的帳戶。或者，他們甚至在提供工作之前就向你索取銀行詳細資料。\n• 另一種情況是，假僱主想要安排面試。但首先，他們要求你提供銀行帳戶資料、身分證掃描檔或其他個人資訊。\n• 如果有公司要求你在販售產品前先購買產品，請小心！\n需要注意的事項：\n• 工作描述不明確：提供的工作資訊極少，且不需要任何技能或經驗。\n• 報酬高得令人難以置信：工作只需付出極少心力就能獲得高回報。\n• 索取個人資訊：如果你提供銀行帳戶資料，詐騙者可能會用它來犯罪。\n記住：如果工作機會看起來好得令人難以置信，那它很可能是詐騙。\n我該如何保護自己？\n對公司以及聲稱正在招聘你的人進行背景調查。如果工作機會感覺不太對勁，請隨時聯繫學校教職員尋求協助。"
+  },
+  "660": {
+    "question_zh": "下列何者正確？",
+    "options_zh": {
+      "A": "詐騙者是協助尋找犯罪分子的人。",
+      "B": "該公告提供了一份常見求職詐騙網站的名單。",
+      "C": "求職者應該多了解僱主的背景。",
+      "D": "學校教職員協助僱主對求職廣告感到滿意。"
+    },
+    "passage_zh": "▲  閱讀下文，回答第36 － 37 題\n以下公告由某高中在暑假前張貼。請根據所提供之資訊回答問題。\n如何防範求職詐騙\n詐騙是誘騙人們將金錢或個人資料交給犯罪分子的手法。在求職詐騙中，犯罪分子假冒僱主，以提供工作為由騙取你的金錢或個人資料。通常，他們會以極少的技能、心力或經驗換取巨額金錢。以下是常見的求職詐騙手法與避免受騙的提示。\n常見求職詐騙：\n• 某類求職詐騙要求你使用自己的銀行帳戶為他人接收並轉交款項。他們會支付你協助轉帳的費用。\n• 有些詐騙者可能會要求你將錢存入他們的帳戶。或者，他們甚至在提供工作之前就向你索取銀行詳細資料。\n• 另一種情況是，假僱主想要安排面試。但首先，他們要求你提供銀行帳戶資料、身分證掃描檔或其他個人資訊。\n• 如果有公司要求你在販售產品前先購買產品，請小心！\n需要注意的事項：\n• 工作描述不明確：提供的工作資訊極少，且不需要任何技能或經驗。\n• 報酬高得令人難以置信：工作只需付出極少心力就能獲得高回報。\n• 索取個人資訊：如果你提供銀行帳戶資料，詐騙者可能會用它來犯罪。\n記住：如果工作機會看起來好得令人難以置信，那它很可能是詐騙。\n我該如何保護自己？\n對公司以及聲稱正在招聘你的人進行背景調查。如果工作機會感覺不太對勁，請隨時聯繫學校教職員尋求協助。"
+  },
+  "661": {
+    "question_zh": "本文的主旨是什麼？",
+    "options_zh": {
+      "A": "追蹤教練的表現。",
+      "B": "利用科技工具培訓運動員。",
+      "C": "完善教練的身體動作。",
+      "D": "防止科技工具損壞。"
+    },
+    "passage_zh": "▲  閱讀下文，回答第38 － 42 題\n科技正持續朝更好的方向改變運動產業。稱為感測器的電子設備可以偵測變化，並提供關於運動員健康與動作的即時資訊。科技透過即時追蹤運動員的表現、完善運動員的動作以及預防運動傷害，改變了一些運動員的訓練方式。\n利用運動員佩戴的感測器，運動教練可以即時測量和追蹤表現。幾乎關於運動員的一切都可以被測量，從呼吸和心率到汗水和溫度。即時資訊可以幫助教練決定每個運動員需要更多關注哪些方面。在練習期間，教練可以讀取數據並決定何時該休息、伸展或加強訓練。然而，在過去，練習過程會被記錄下來，運動員的表現則會在練習結束後才進行評判。\n科技工具也提供了大量關於運動員動作的資訊。這些工具可以測量運動員的確切位置、距離和速度。例如，游泳選手身體上的感測器提供了諸如入水角度和腿部動作等數據。觀察這些動作可以讓教練幫助運動員完善他們的表現。\n科技對運動訓練最重要的影響是運動傷害大幅減少。訓練軟體可以協助教練監督訓練的所有方面，包括飲食、能量和睡眠。這有助於在練習期間預防疲勞和自發性傷害。科技不僅讓運動員從訓練中獲得最大效益，還能保持免受傷害。運動科技無疑會提升運動員的潛能。"
+  },
+  "662": {
+    "question_zh": "第一段中的片語「live tracking」意思最接近下列何者？",
+    "options_zh": {
+      "A": "在活動結束後檢查活動",
+      "B": "討論可能發生的活動",
+      "C": "在活動發生前追蹤",
+      "D": "在活動正在進行時進行觀察"
+    },
+    "passage_zh": "▲  閱讀下文，回答第38 － 42 題\n科技正持續朝更好的方向改變運動產業。稱為感測器的電子設備可以偵測變化，並提供關於運動員健康與動作的即時資訊。科技透過即時追蹤運動員的表現、完善運動員的動作以及預防運動傷害，改變了一些運動員的訓練方式。\n利用運動員佩戴的感測器，運動教練可以即時測量和追蹤表現。幾乎關於運動員的一切都可以被測量，從呼吸和心率到汗水和溫度。即時資訊可以幫助教練決定每個運動員需要更多關注哪些方面。在練習期間，教練可以讀取數據並決定何時該休息、伸展或加強訓練。然而，在過去，練習過程會被記錄下來，運動員的表現則會在練習結束後才進行評判。\n科技工具也提供了大量關於運動員動作的資訊。這些工具可以測量運動員的確切位置、距離和速度。例如，游泳選手身體上的感測器提供了諸如入水角度和腿部動作等數據。觀察這些動作可以讓教練幫助運動員完善他們的表現。\n科技對運動訓練最重要的影響是運動傷害大幅減少。訓練軟體可以協助教練監督訓練的所有方面，包括飲食、能量和睡眠。這有助於在練習期間預防疲勞和自發性傷害。科技不僅讓運動員從訓練中獲得最大效益，還能保持免受傷害。運動科技無疑會提升運動員的潛能。"
+  },
+  "663": {
+    "question_zh": "根據本文，科技如何改變了運動訓練？",
+    "options_zh": {
+      "A": "運動員和教練可以擁有健康的飲食。",
+      "B": "運動員和教練可以在練習期間停下來。",
+      "C": "教練只能在練習結束後才能了解運動員的表現。",
+      "D": "教練可以在練習期間立即得知運動員的表現。"
+    },
+    "passage_zh": "▲  閱讀下文，回答第38 － 42 題\n科技正持續朝更好的方向改變運動產業。稱為感測器的電子設備可以偵測變化，並提供關於運動員健康與動作的即時資訊。科技透過即時追蹤運動員的表現、完善運動員的動作以及預防運動傷害，改變了一些運動員的訓練方式。\n利用運動員佩戴的感測器，運動教練可以即時測量和追蹤表現。幾乎關於運動員的一切都可以被測量，從呼吸和心率到汗水和溫度。即時資訊可以幫助教練決定每個運動員需要更多關注哪些方面。在練習期間，教練可以讀取數據並決定何時該休息、伸展或加強訓練。然而，在過去，練習過程會被記錄下來，運動員的表現則會在練習結束後才進行評判。\n科技工具也提供了大量關於運動員動作的資訊。這些工具可以測量運動員的確切位置、距離和速度。例如，游泳選手身體上的感測器提供了諸如入水角度和腿部動作等數據。觀察這些動作可以讓教練幫助運動員完善他們的表現。\n科技對運動訓練最重要的影響是運動傷害大幅減少。訓練軟體可以協助教練監督訓練的所有方面，包括飲食、能量和睡眠。這有助於在練習期間預防疲勞和自發性傷害。科技不僅讓運動員從訓練中獲得最大效益，還能保持免受傷害。運動科技無疑會提升運動員的潛能。"
+  },
+  "664": {
+    "question_zh": "依作者之見，在運動訓練中使用科技的最好好處是什麼？",
+    "options_zh": {
+      "A": "避免運動傷害。",
+      "B": "觀看表現。",
+      "C": "記錄運動練習。",
+      "D": "使動作臻於完美。"
+    },
+    "passage_zh": "▲  閱讀下文，回答第38 － 42 題\n科技正持續朝更好的方向改變運動產業。稱為感測器的電子設備可以偵測變化，並提供關於運動員健康與動作的即時資訊。科技透過即時追蹤運動員的表現、完善運動員的動作以及預防運動傷害，改變了一些運動員的訓練方式。\n利用運動員佩戴的感測器，運動教練可以即時測量和追蹤表現。幾乎關於運動員的一切都可以被測量，從呼吸和心率到汗水和溫度。即時資訊可以幫助教練決定每個運動員需要更多關注哪些方面。在練習期間，教練可以讀取數據並決定何時該休息、伸展或加強訓練。然而，在過去，練習過程會被記錄下來，運動員的表現則會在練習結束後才進行評判。\n科技工具也提供了大量關於運動員動作的資訊。這些工具可以測量運動員的確切位置、距離和速度。例如，游泳選手身體上的感測器提供了諸如入水角度和腿部動作等數據。觀察這些動作可以讓教練幫助運動員完善他們的表現。\n科技對運動訓練最重要的影響是運動傷害大幅減少。訓練軟體可以協助教練監督訓練的所有方面，包括飲食、能量和睡眠。這有助於在練習期間預防疲勞和自發性傷害。科技不僅讓運動員從訓練中獲得最大效益，還能保持免受傷害。運動科技無疑會提升運動員的潛能。"
+  },
+  "665": {
+    "question_zh": "下列敘述何者正確？",
+    "options_zh": {
+      "A": "運動員可以偵測感測器設備的動作。",
+      "B": "科技工具僅測量運動員的心率。",
+      "C": "當游泳選手佩戴感測器時，教練會以完美的角度跳水。",
+      "D": "科技工具可以顯示運動員的詳細動作。"
+    },
+    "passage_zh": "▲  閱讀下文，回答第38 － 42 題\n科技正持續朝更好的方向改變運動產業。稱為感測器的電子設備可以偵測變化，並提供關於運動員健康與動作的即時資訊。科技透過即時追蹤運動員的表現、完善運動員的動作以及預防運動傷害，改變了一些運動員的訓練方式。\n利用運動員佩戴的感測器，運動教練可以即時測量和追蹤表現。幾乎關於運動員的一切都可以被測量，從呼吸和心率到汗水和溫度。即時資訊可以幫助教練決定每個運動員需要更多關注哪些方面。 在練習期間，教練可以讀取數據並決定何時該休息、伸展或加強訓練。然而，在過去，練習過程會被記錄下來，運動員的表現則會在練習結束後才進行評判。\n科技工具也提供了大量關於運動員動作的資訊。這些工具可以測量運動員的確切位置、距離和速度。例如，游泳選手身體上的感測器提供了諸如入水角度和腿部動作等數據。觀察這些動作可以讓教練幫助運動員完善他們的表現。\n科技對運動訓練最重要的影響是運動傷害大幅減少。訓練軟體可以協助教練監督訓練的所有方面，包括飲食、能量和睡眠。這有助於在練習期間預防疲勞和自發性傷害。科技不僅讓運動員從訓練中獲得最大效益，還能保持免受傷害。運動科技無疑會提升運動員的潛能。"
+  },
+  "819": {
+    "question_zh": "我們最好早點出發，以便__ 擁擠的車潮，準時回到家。",
+    "options_zh": {
+      "A": "避免、避開",
+      "B": "掉落",
+      "C": "邀請",
+      "D": "介意"
+    },
+    "passage_zh": ""
+  },
+  "820": {
+    "question_zh": "Anny 的孫子總是充滿__，每天都想去公園。",
+    "options_zh": {
+      "A": "精力、活力",
+      "B": "匆忙",
+      "C": "身分",
+      "D": "安全"
+    },
+    "passage_zh": ""
+  },
+  "821": {
+    "question_zh": "我最近胖了這麼多，以至於這條牛仔褲對我來說太__了，穿不下。",
+    "options_zh": {
+      "A": "寬鬆的",
+      "B": "成熟的",
+      "C": "迅速的",
+      "D": "緊的"
+    },
+    "passage_zh": ""
+  },
+  "822": {
+    "question_zh": "我的老闆完全接受了我的建議，並不斷點頭以__他完全同意。",
+    "options_zh": {
+      "A": "否定、否認",
+      "B": "藉口、原諒",
+      "C": "忘記",
+      "D": "表明、顯示"
+    },
+    "passage_zh": ""
+  },
+  "823": {
+    "question_zh": "為了保護您的頭部，騎機車時您必須戴__。",
+    "options_zh": {
+      "A": "鬍子",
+      "B": "安全帽",
+      "C": "項鍊",
+      "D": "領帶"
+    },
+    "passage_zh": ""
+  },
+  "824": {
+    "question_zh": "大衛的__髮色是棕色，但他最近把它染成了紫色。",
+    "options_zh": {
+      "A": "古代的",
+      "B": "歷史的",
+      "C": "自然的",
+      "D": "相反的"
+    },
+    "passage_zh": ""
+  },
+  "825": {
+    "question_zh": "我們如計畫__買到了農曆年假期間的火車票，並且在票一開賣時就完成了預訂。",
+    "options_zh": {
+      "A": "提前、前面",
+      "B": "幾乎",
+      "C": "任何一個",
+      "D": "甚至"
+    },
+    "passage_zh": ""
+  },
+  "826": {
+    "question_zh": "為了舒緩壓力，洪先生決定聽睡前音樂來__。",
+    "options_zh": {
+      "A": "簡報、發表",
+      "B": "出版",
+      "C": "放鬆、消遣",
+      "D": "名譽、聲望"
+    },
+    "passage_zh": ""
+  },
+  "827": {
+    "question_zh": "昨晚警察在街上追捕銀行搶匪。",
+    "options_zh": {
+      "A": "乞求",
+      "B": "追逐、追捕",
+      "C": "稱讚",
+      "D": "對待、治療"
+    },
+    "passage_zh": ""
+  },
+  "828": {
+    "question_zh": "我__地瀏覽了紀錄，但找不到任何關於你提到的那個人的資訊。",
+    "options_zh": {
+      "A": "最終",
+      "B": "稍微地",
+      "C": "偶爾",
+      "D": "徹底地、詳細地"
+    },
+    "passage_zh": ""
+  },
+  "829": {
+    "question_zh": "父親：好！我們準備開始烤蛋糕了。我們需要先找一些東西。\n兒子：那我該拿什麼？\n父親：嗯，__\n兒子：哦！抱歉，我昨天把整瓶都喝光了！",
+    "options_zh": {
+      "A": "蛋糕現在正在烤。",
+      "B": "我需要兩杯牛奶。",
+      "C": "去幫我拿一些麵粉。",
+      "D": "我們需要50公克的奶油。"
+    },
+    "passage_zh": ""
+  },
+  "830": {
+    "question_zh": "Judy：好了，這是你的茶。但是如你所要求的，沒有點心。\nTina：哦，謝謝。\nJudy：__\n我還剩下一些自製餅乾。我媽媽做的。\nTina：哦，不用了，謝謝。我很好。我真的很飽。",
+    "options_zh": {
+      "A": "你確定我不能吃任何餅乾嗎？",
+      "B": "你知道你不應該吃太多嗎？",
+      "C": "你確定你不想吃點東西嗎？",
+      "D": "你知道你應該幫我買些東西嗎？"
+    },
+    "passage_zh": ""
+  },
+  "831": {
+    "question_zh": "Ann：你想在電腦展上看什麼？\nKen：我想找有虛擬實境裝置的攤位。\nAnn：虛擬實境？\nKen：你必須戴上頭戴式顯示器，當遊戲啟動時，你會覺得自己真的身處遊戲之中。\nAnn：__",
+    "options_zh": {
+      "A": "它是如何運作的？",
+      "B": "你看到了什麼？",
+      "C": "它是何時設立的？",
+      "D": "你去了哪裡？"
+    },
+    "passage_zh": ""
+  },
+  "832": {
+    "question_zh": "Ted：你想繞著跑道再慢跑一圈嗎？\nSue：當然，我想我做得到。\nTed：如果你累了，可以在這裡等我。我知道你有一陣子沒慢跑了。\nSue：__\n來吧，我們走。",
+    "options_zh": {
+      "A": "別擔心我。",
+      "B": "請掩飾你的蹤跡。",
+      "C": "不，我會在這裡等。",
+      "D": "是的，你對慢跑感到厭倦。"
+    },
+    "passage_zh": ""
+  },
+  "833": {
+    "question_zh": "旅遊業者：早安，女士，歡迎光臨趣旅行。我叫Willy。有什麼我可以幫您的嗎？\nAlice：我是來了解更多關於你們的旅遊特惠資訊的。\n旅遊業者：很好。__\nAlice：我想我大約會在六月去。",
+    "options_zh": {
+      "A": "你想看什麼？",
+      "B": "你打算什麼時候去旅遊？",
+      "C": "六月的天氣如何？",
+      "D": "你想去哪裡？"
+    },
+    "passage_zh": ""
+  },
+  "834": {
+    "question_zh": "Ann：你想看電影嗎？戲院有一部超棒的動畫片。\nDan：動畫？你是說像卡通一樣嗎？\nAnn：一點也不。許多大人也跟小孩一樣喜歡動畫。\nDan：真的嗎？__\nAnn：太好了。電影晚上7點開始。你要我開車去接你嗎？",
+    "options_zh": {
+      "A": "那不是只給小孩看的嗎？",
+      "B": "再次看到它不是很棒嗎？",
+      "C": "小孩子會跟我們一起去嗎？",
+      "D": "你現在買票了嗎？"
+    },
+    "passage_zh": ""
+  },
+  "835": {
+    "question_zh": "銀行行員：請問有什麼需要幫忙的嗎？\nSimon：是的，請問我該去哪裡詢問貸款事宜？\n銀行行員：__\nSimon：謝謝你。",
+    "options_zh": {
+      "A": "你打算貸多少錢？",
+      "B": "明年的利率是多少？",
+      "C": "恐怕我們今年不提供任何貸款。",
+      "D": "貸款部門的經理可以協助你。"
+    },
+    "passage_zh": ""
+  },
+  "836": {
+    "question_zh": "妻子：那麼，你喜歡哪間公寓？\n丈夫：我喜歡郵局附近的那間。最棒的是它有一個免費停車位。\n妻子：__\n我覺得火車站附近的那間比較好。我們可以坐火車去辦公室。而且租金便宜多了！\n丈夫：對，你說得對。我們就租那間吧。",
+    "options_zh": {
+      "A": "我們可以在公園休息。",
+      "B": "但我們沒有車。",
+      "C": "這是最好的選擇。",
+      "D": "但在那裡停車並不便宜。"
+    },
+    "passage_zh": ""
+  },
+  "837": {
+    "question_zh": "Tim：你最喜歡哪種假期？\nKelly：__\nTim：聽起來不錯。不過，我喜歡活動。我喜歡參觀各地並去博物館。",
+    "options_zh": {
+      "A": "當然是慵懶的假期。",
+      "B": "購物假期很棒。",
+      "C": "我喜歡去出差。",
+      "D": "我喜歡工作並存錢。"
+    },
+    "passage_zh": ""
+  },
+  "838": {
+    "question_zh": "經理：林氏牛排館。請問有什麼我可以幫忙的嗎？\nWhite先生：嗨，__\n經理：請稍等……有的，我這裡有您的預訂。是晚上6:30。\nWhite先生：沒錯。不幸的是，我們的行程延誤了。我有可能將預約改到星期五嗎？\n經理：當然可以。沒問題。",
+    "options_zh": {
+      "A": "我聽說你們剛更新了菜單。",
+      "B": "我只是想確認你們這個星期五是否有營業。",
+      "C": "我想靠窗預訂一張雙人桌。",
+      "D": "我今晚以James White的名義預約了一個座位。"
+    },
+    "passage_zh": ""
+  },
+  "839": {
+    "question_zh": "孩子何時應該開始學習使用電腦？答案取決於你問__。有些幼兒教育工作者認為「越早越好」。他們相信在現代社會中，電腦技能對每個孩子來說都是必不可少的，就像閱讀和算數一樣。因此，孩子們應該在小學之前就開始使用和玩電腦。然而，其他教育工作者則認為電腦可能會對孩子的心理發展產生負面影響。他們表示，獨自玩電腦的孩子學不會如何與他人分享或互動。此外，由於電腦螢幕會顯示一切，孩子們沒有充分運用想像力。也許孩子們使用電腦的最佳方式是每天只使用一小段時間。如果一個孩子每天只使用電腦三十分鐘，她或他依然有充足的時間在電腦之外學習和玩耍。",
+    "options_zh": {
+      "A": "which",
+      "B": "whom",
+      "C": "whose",
+      "D": "how"
+    },
+    "passage_zh": "▲ 下篇短文共有5 個空格，為第21 － 25 題，請依短文文意，選出一個最適合該空格的答案。\n何時開始讓兒童使用電腦？答案取決於你詢問的對象。有些幼兒教育工作者認為「越早越好」。他們認為在現代社會中，電腦技能對每個孩子都至關重要，正如閱讀和計數一樣。因此，兒童應在小學入學前就開始接觸與使用電腦。然而，其他教育工作者則認為電腦可能會對兒童的心智發展產生負面影響。他們指出，獨自玩電腦的孩子無法學會如何與他人分享或互動。再者，由於電腦螢幕呈現了一切，孩子們未能充分發揮想像力。或許兒童使用電腦的最佳方式是每天僅限用一小段時間。若孩子每天僅使用電腦三十分鐘，他們仍有充裕的時間在離開電腦的地方學習與玩耍。"
+  },
+  "840": {
+    "question_zh": "孩子何時應該開始學習使用電腦？答案取決於你問的人。有些幼兒教育工作者認為「越早越好」。他們相信在現代社會中，電腦技能對每個孩子來說都是必不可少的，就像閱讀和算數一樣。__，孩子們應該在小學之前就開始使用和玩電腦。然而，其他教育工作者則認為電腦可能會對孩子的心理發展產生負面影響。他們表示，獨自玩電腦的孩子學不會如何與他人分享或互動。此外，由於電腦螢幕會顯示一切，孩子們沒有充分運用想像力。也許孩子們使用電腦的最佳方式是每天只使用一小段時間。如果一個孩子每天只使用電腦三十分鐘，她或他依然有充足的時間在電腦之外學習和玩耍。",
+    "options_zh": {
+      "A": "Instead",
+      "B": "Nonetheless",
+      "C": "Otherwise",
+      "D": "Therefore"
+    },
+    "passage_zh": "▲ 下篇短文共有5 個空格，為第21 － 25 題，請依短文文意，選出一個最適合該空格的答案。\n何時開始讓兒童使用電腦？答案取決於你詢問的對象。有些幼兒教育工作者認為「越早越好」。他們認為在現代社會中，電腦技能對每個孩子都至關重要，正如閱讀和計數一樣。因此，兒童應在小學入學前就開始接觸與使用電腦。然而，其他教育工作者則認為電腦可能會對兒童的心智發展產生負面影響。他們指出，獨自玩電腦的孩子無法學會如何與他人分享或互動。再者，由於電腦螢幕呈現了一切，孩子們未能充分發揮想像力。或許兒童使用電腦的最佳方式是每天僅限用一小段時間。若孩子每天僅使用電腦三十分鐘，他們仍有充裕的時間在離開電腦的地方學習與玩耍。"
+  },
+  "841": {
+    "question_zh": "孩子何時應該開始學習使用電腦？答案取決於你問的人。有些幼兒教育工作者認為「越早越好」。他們相信在現代社會中，電腦技能對每個孩子來說都是必不可少的，就像閱讀和算數一樣。因此，孩子們應該在小學之前就開始使用和玩電腦。然而，其他教育工作者則認為電腦可能會對孩子的心理發展產生負面影響__。他們表示，獨自玩電腦的孩子學不會如何與他人分享或互動。此外，由於電腦螢幕會顯示一切，孩子們沒有充分運用想像力。也許孩子們使用電腦的最佳方式是每天只使用一小段時間。如果一個孩子每天只使用電腦三十分鐘，她或他依然有充足的時間在電腦之外學習和玩耍。",
+    "options_zh": {
+      "A": "near",
+      "B": "from",
+      "C": "on",
+      "D": "at"
+    },
+    "passage_zh": "▲ 下篇短文共有5 個空格，為第21 － 25 題，請依短文文意，選出一個最適合該空格的答案。\n何時開始讓兒童使用電腦？答案取決於你詢問的對象。有些幼兒教育工作者認為「越早越好」。他們認為在現代社會中，電腦技能對每個孩子都至關重要，正如閱讀和計數一樣。因此，兒童應在小學入學前就開始接觸與使用電腦。然而，其他教育工作者則認為電腦可能會對兒童的心智發展產生負面影響。他們指出，獨自玩電腦的孩子無法學會如何與他人分享或互動。再者，由於電腦螢幕呈現了一切，孩子們未能充分發揮想像力。或許兒童使用電腦的最佳方式是每天僅限用一小段時間。若孩子每天僅使用電腦三十分鐘，他們仍有充裕的時間在離開電腦的地方學習與玩耍。"
+  },
+  "842": {
+    "question_zh": "孩子何時應該開始學習使用電腦？答案取決於你問的人。有些幼兒教育工作者認為「越早越好」。他們相信在現代社會中，電腦技能對每個孩子來說都是必不可少的，就像閱讀和算數一樣。因此，孩子們應該在小學之前就開始使用和玩電腦。然而，其他教育工作者則認為電腦可能會對孩子的心理發展產生負面影響。他們表示，獨自玩電腦的孩子學不會如何與他人分享或互動。此外，由於電腦螢幕會顯示一切，孩子們沒有充分運用想像力__。也許孩子們使用電腦的最佳方式是每天只使用一小段時間。如果一個孩子每天只使用電腦三十分鐘，她或他依然有充足的時間在電腦之外學習和玩耍。",
+    "options_zh": {
+      "A": "because",
+      "B": "or",
+      "C": "so that",
+      "D": "rather than"
+    },
+    "passage_zh": "▲ 下篇短文共有5 個空格，為第21 － 25 題，請依短文文意，選出一個最適合該空格的答案。\n何時開始讓兒童使用電腦？答案取決於你詢問的對象。有些幼兒教育工作者認為「越早越好」。他們認為在現代社會中，電腦技能對每個孩子都至關重要，正如閱讀和計數一樣。因此，兒童應在小學入學前就開始接觸與使用電腦。然而，其他教育工作者則認為電腦可能會對兒童的心智發展產生負面影響。他們指出，獨自玩電腦的孩子無法學會如何與他人分享或互動。再者，由於電腦螢幕呈現了一切，孩子們未能充分發揮想像力。或許兒童使用電腦的最佳方式是每天僅限用一小段時間。若孩子每天僅使用電腦三十分鐘，他們仍有充裕的時間在離開電腦的地方學習與玩耍。"
+  },
+  "843": {
+    "question_zh": "孩子何時應該開始學習使用電腦？答案取決於你問的人。有些幼兒教育工作者認為「越早越好」。他們相信在現代社會中，電腦技能對每個孩子來說都是必不可少的，就像閱讀和算數一樣。因此，孩子們應該在小學之前就開始使用和玩電腦。然而，其他教育工作者則認為電腦可能會對孩子的心理發展產生負面影響。他們表示，獨自玩電腦的孩子學不會如何與他人分享或互動。此外，由於電腦螢幕會顯示一切，孩子們沒有充分運用想像力。也許孩子們使用電腦的最佳方式__每天只使用一小段時間。如果一個孩子每天只使用電腦三十分鐘，她或他依然有充足的時間在電腦之外學習和玩耍。",
+    "options_zh": {
+      "A": "are",
+      "B": "is",
+      "C": "have",
+      "D": "has"
+    },
+    "passage_zh": "▲ 下篇短文共有5 個空格，為第21 － 25 題，請依短文文意，選出一個最適合該空格的答案。\n何時開始讓兒童使用電腦？答案取決於你詢問的對象。有些幼兒教育工作者認為「越早越好」。他們認為在現代社會中，電腦技能對每個孩子都至關重要，正如閱讀和計數一樣。因此，兒童應在小學入學前就開始接觸與使用電腦。然而，其他教育工作者則認為電腦可能會對兒童的心智發展產生負面影響。他們指出，獨自玩電腦的孩子無法學會如何與他人分享或互動。再者，由於電腦螢幕呈現了一切，孩子們未能充分發揮想像力。或許兒童使用電腦的最佳方式是每天僅限用一小段時間。若孩子每天僅使用電腦三十分鐘，他們仍有充裕的時間在離開電腦的地方學習與玩耍。"
+  },
+  "844": {
+    "question_zh": "台灣有兩個政府專案計畫提供資金，讓外籍配偶的子女更深入了解父母的文化背景。這些計畫旨在幫助年輕人與父母的祖國建立__。這些地方大多位於東南亞，約有18萬名外籍配偶來自這些地區。其中一個計畫資助參與者訪問他們新住民父母的祖國。目的是深入了解當地文化與語言。另一個計畫則組織前往東南亞台資企業的參訪行程。越南接收了最大宗的台商投資。這些台商企業為6萬名台灣人提供了就業機會。當他們從台灣招聘新員工時，會__該人員適應越南文化的能力。對於許多父母源自越南的年輕台灣人來說，這提供了在父母祖國工作的機會。",
+    "options_zh": {
+      "A": "into",
+      "B": "onto",
+      "C": "from",
+      "D": "with"
+    },
+    "passage_zh": "▲ 下篇短文共有5 個空格，為第26 － 30 題，請依短文文意，選出一個最適合該空格的答案。\n台灣有兩個政府專案提供資金給外國出生父母的子女，幫助他們更多了解父母的文化背景。這些專案旨在協助年輕人與父母的家鄉建立聯繫。這些地方大多位於東南亞，約有18萬名嫁給台灣公民的外籍人士來自該處。其中一個專案資助參與者探訪其移民父母的母國。其目的是深入了解當地文化與語言。另一個專案則籌辦前往東南亞台資企業的參訪行程。越南獲得最大筆的台灣投資。這些台資企業為6萬名台灣人提供了就業職缺。當他們從台灣招募新員工時，會尋找該人員適應越南文化的能力。對於許多具有越南血統的年輕台灣人而言，這提供了一個在其父母母國工作的機會。"
+  },
+  "845": {
+    "question_zh": "台灣有兩個政府專案計畫提供資金，讓外籍配偶的子女更深入了解父母的文化背景。這些計畫旨在幫助年輕人與父母的祖國建立聯繫。這些地方大多位於東南亞，約有18萬名外籍人士__台灣公民來自該處。其中一個計畫資助參與者訪問他們新住民父母的祖國。目的是深入了解當地文化與語言。另一個計畫則組織前往東南亞台資企業的參訪行程。越南接收了最大宗的台商投資。這些台商企業為6萬名台灣人提供了就業機會。當他們從台灣招聘新員工時，會尋找該人員適應越南文化的能力。對於許多父母源自越南的年輕台灣人來說，這提供了在父母祖國工作的機會。",
+    "options_zh": {
+      "A": "marry",
+      "B": "married",
+      "C": "will marry",
+      "D": "are married"
+    },
+    "passage_zh": "▲ 下篇短文共有5 個空格，為第26 － 30 題，請依短文文意，選出一個最適合該空格的答案。\n台灣有兩個政府專案提供資金給外國出生父母的子女，幫助他們更多了解父母的文化背景。這些專案旨在協助年輕人與父母的家鄉建立聯繫。這些地方大多位於東南亞，約有18萬名嫁給台灣公民的外籍人士來自該處。其中一個專案資助參與者探訪其移民父母的母國。其目的是深入了解當地文化與語言。另一個專案則籌辦前往東南亞台資企業的參訪行程。越南獲得最大筆的台灣投資。這些台資企業為6萬名台灣人提供了就業職缺。當他們從台灣招募新員工時，會尋找該人員適應越南文化的能力。對於許多具有越南血統的年輕台灣人而言，這提供了一個在其父母母國工作的機會。"
+  },
+  "846": {
+    "question_zh": "台灣有兩個政府專案計畫提供資金，讓外籍配偶的子女更深入了解父母的文化背景。這些計畫旨在幫助年輕人與父母的祖國建立聯繫。這些地方大多位於東南亞，約有18萬名嫁給台灣公民的外籍人士來自該處。其中一個計畫資助參與者訪問他們新住民父母的祖國。目的是深入了解當地文化與語言。__計畫則組織前往東南亞台資企業的參訪行程。越南接收了最大宗的台商投資。這些台商企業為6萬名台灣人提供了就業機會。當他們從台灣招聘新員工時，會尋找該人員適應越南文化的能力。對於許多父母源自越南的年輕台灣人來說，這提供了在父母祖國工作的機會。",
+    "options_zh": {
+      "A": "Any",
+      "B": "Other",
+      "C": "The other",
+      "D": "The only"
+    },
+    "passage_zh": "▲ 下篇短文共有5 個空格，為第26 － 30 題，請依短文文意，選出一個最適合該空格的答案。\n台灣有兩個政府專案提供資金給外國出生父母的子女，幫助他們更多了解父母的文化背景。這些專案旨在協助年輕人與父母的家鄉建立聯繫。這些地方大多位於東南亞，約有18萬名嫁給台灣公民的外籍人士來自該處。其中一個專案資助參與者探訪其移民父母的母國。其目的是深入了解當地文化與語言。另一個專案則籌辦前往東南亞台資企業的參訪行程。越南獲得最大筆的台灣投資。這些台資企業為6萬名台灣人提供了就業職缺。當他們從台灣招募新員工時，會尋找該人員適應越南文化的能力。對於許多具有越南血統的年輕台灣人而言，這提供了一個在其父母母國工作的機會。"
+  },
+  "847": {
+    "question_zh": "台灣有兩個政府專案計畫提供資金，讓外籍配偶的子女更深入了解父母的文化背景。這些計畫旨在幫助年輕人與父母的祖國建立聯繫。這些地方大多位於東南亞，約有18萬名嫁給台灣公民的外籍人士來自該處。其中一個計畫資助參與者訪問他們新住民父母的祖國。目的是深入了解當地文化與語言。另一個計畫則組織前往東南亞台資企業的參訪行程。越南，__，接收了最大宗的台商投資。這些台商企業為6萬名台灣人提供了就業機會。當他們從台灣招聘新員工時，會尋找該人員適應越南文化的能力。對於許多父母源自越南的年輕台灣人來說，這提供了在父母祖國工作的機會。",
+    "options_zh": {
+      "A": "however",
+      "B": "similarly",
+      "C": "for example",
+      "D": "in addition"
+    },
+    "passage_zh": "▲ 下篇短文共有5 個空格，為第26 － 30 題，請依短文文意，選出一個最適合該空格的答案。\n台灣有兩個政府專案提供資金給外國出生父母的子女，幫助他們更多了解父母的文化背景。這些專案旨在協助年輕人與父母的家鄉建立聯繫。這些地方大多位於東南亞，約有18萬名嫁給台灣公民的外籍人士來自該處。其中一個專案資助參與者探訪其移民父母的母國。其目的是深入了解當地文化與語言。另一個專案則籌辦前往東南亞台資企業的參訪行程。越南獲得最大筆的台灣投資。這些台資企業為6萬名台灣人提供了就業職缺。當他們從台灣招募新員工時，會尋找該人員適應越南文化的能力。對於許多具有越南血統的年輕台灣人而言，這提供了一個在其父母母國工作的機會。"
+  },
+  "848": {
+    "question_zh": "台灣有兩個政府專案計畫提供資金，讓外籍配偶的子女更深入了解父母的文化背景。這些計畫旨在幫助年輕人與父母的祖國建立聯繫。這些地方大多位於東南亞，約有18萬名嫁給台灣公民的外籍人士來自該處。其中一個計畫資助參與者訪問他們新住民父母的祖國。目的是深入了解當地文化與語言。另一個計畫則組織前往東南亞台資企業的參訪行程。越南，例如，接收了最大宗的台商投資。這些台商企業為6萬名台灣人提供了就業機會。當他們從台灣招聘新員工時，會__該人員適應越南文化的能力。對於許多父母源自越南的年輕台灣人來說，這提供了在父母祖國工作的機會。",
+    "options_zh": {
+      "A": "get off",
+      "B": "get over",
+      "C": "look after",
+      "D": "look for"
+    },
+    "passage_zh": "▲ 下篇短文共有5 個空格，為第26 － 30 題，請依短文文意，選出一個最適合該空格的答案。\n台灣有兩個政府專案提供資金給外國出生父母的子女，幫助他們更多了解父母的文化背景。這些專案旨在協助年輕人與父母的家鄉建立聯繫。這些地方大多位於東南亞，約有18萬名嫁給台灣公民的外籍人士來自該處。其中一個專案資助參與者探訪其移民父母的母國。其目的是深入了解當地文化與語言。另一個專案則籌辦前往東南亞台資企業的參訪行程。越南獲得最大筆的台灣投資。這些台資企業為6萬名台灣人提供了就業職缺。當他們從台灣招募新員工時，會尋找該人員適應越南文化的能力。對於許多具有越南血統的年輕台灣人而言，這提供了一個在其父母母國工作的機會。"
+  },
+  "849": {
+    "question_zh": "既然每個房間只有一位房客，2021年5月有多少房客入住這家飯店？",
+    "options_zh": {
+      "A": "30",
+      "B": "40",
+      "C": "50",
+      "D": "60"
+    },
+    "passage_zh": "▲ 根據以下圖表，回答第31 － 32 題\n鑽石飯店是一家防疫旅館。它有七十間客房供客人入住。每個房間只能有一位房客。這個折線圖顯示了2020年和2021年客房的入住情況。\n鑽石飯店入住客房數\n房間數\n一月\n二月\n三月\n四月\n五月\n六月\n七月\n八月\n九月\n十月\n十一月\n十二月\n2020\n2021"
+  },
+  "850": {
+    "question_zh": "根據折線圖，下列何者正確？",
+    "options_zh": {
+      "A": "2021年7月，這家飯店的所有房間都住滿了。",
+      "B": "2021年6月，這家飯店大約有40間空房。",
+      "C": "2021年在該飯店接受隔離的人數多於2020年。",
+      "D": "2020年4月，這家飯店有超過40間房間被入住。"
+    },
+    "passage_zh": "▲ 根據以下圖表，回答第31 － 32 題\n鑽石飯店是一家防疫旅館。它有七十間客房供客人入住。每個房間只能有一位房客。這個折線圖顯示了2020年和2021年客房的入住情況。\n鑽石飯店入住客房數\n房間數\n一月\n二月\n三月\n四月\n五月\n六月\n七月\n八月\n九月\n十月\n十一月\n十二月\n2020\n2021"
+  },
+  "851": {
+    "question_zh": "這項競賽的主題是什麼？",
+    "options_zh": {
+      "A": "製作一部關於學生生活與特殊教育的影片。",
+      "B": "專為熱愛學校的學生創作一部影片。",
+      "C": "製作一部關於學校對自己有何特殊意義的短片。",
+      "D": "拍攝一段一分鐘的校慶活動影片。"
+    },
+    "passage_zh": "▲ 根據以下公告，回答第33 － 34 題"
+  },
+  "852": {
+    "question_zh": "根據競賽規則，下列何者正確？",
+    "options_zh": {
+      "A": "影片必須是卡拉諾（Karano）歷屆校友的參賽作品。",
+      "B": "評審只能針對創意和品質評分。",
+      "C": "學生必須在2022年12月1日前繳交影片。",
+      "D": "參賽者只能使用法律允許的素材。"
+    },
+    "passage_zh": "▲ 根據以下公告，回答第33 － 34 題"
+  },
+  "853": {
+    "question_zh": "根據Jim的電子郵件，下列何者正確？",
+    "options_zh": {
+      "A": "庫斯科（Cuzco）有3,400人居住。",
+      "B": "Jim每週7天都在學校幫忙。",
+      "C": "Jim在庫斯科待了大約4個星期。",
+      "D": "從庫斯科步行到馬丘比丘大約需要3小時。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第35 － 37 題"
+  },
+  "854": {
+    "question_zh": "Molly寫電子郵件給Jim時人在哪裡？",
+    "options_zh": {
+      "A": "庫斯科",
+      "B": "倫敦",
+      "C": "巴黎",
+      "D": "馬丘比丘"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第35 － 37 題"
+  },
+  "855": {
+    "question_zh": "從這些電子郵件中可以推斷出下列何者？",
+    "options_zh": {
+      "A": "Jim會說西班牙語和英語。",
+      "B": "Jim擅長藝術並且喜歡達文西的畫作。",
+      "C": "Molly知道Jim會喜歡這份志工工作。",
+      "D": "Molly比大英博物館更喜歡羅浮宮。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第35 － 37 題"
+  },
+  "856": {
+    "question_zh": "這篇文章的目的是什麼？",
+    "options_zh": {
+      "A": "它向我們介紹了碳補集、利用與封存（CCUS）。",
+      "B": "它勸告我們不要採用CCUS。",
+      "C": "它介紹了新的CCUS專案。",
+      "D": "它展示了CCUS對技術的影響。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第38 － 42 題\n二氧化碳（CO2）能很好地留住太陽的熱量，大氣中該氣體的微小增加甚至能使地球變得更溫暖。碳補集、利用與封存（CCUS）是指能夠防止工廠和發電廠產生的二氧化碳導致全球暖化的各種技術。這個概念很簡單，過程中只有幾個主要步驟。第一步是捕捉工廠煙囪的碳排放。例如，可以在煙囪中放置過濾器，使碳被捕捉而無法進入大氣中。然後，將氣體透過管線輸送到可以儲存或使用的地方。如果儲存於地下，它就不會助長氣候危機。如果加以利用，例如，它可以用來幫助生長溫室植物或製造汽水。\n雖然CCUS專案顯然能造福環境，但這些專案並不單純，因為有許多問題需要處理，例如維護儲存場址，這放慢了全球CCUS專案的啟動腳步。因此，目前運作的CCUS專案寥寥無幾，仍不足以認真協助解決世界的碳排放問題。\n這項技術的早期先行者是美國、加拿大和挪威。好消息是，CCUS現在已在其他國家獲得發展動能，過去三年內已有30個新專案啟動。國際能源署表示，必須有更多專案來防止碳排放過度加熱地球。"
+  },
+  "857": {
+    "question_zh": "CCUS的過程是什麼？",
+    "options_zh": {
+      "A": "捕捉二氧化碳，然後予以保留或使用。",
+      "B": "使用二氧化碳，然後將其儲存在溫室植物中。",
+      "C": "將二氧化碳透過管線輸送，然後捕捉它以引發氣候危機。",
+      "D": "將二氧化碳儲存於地下，然後用管線輸送到煙囪。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第38 － 42 題\n二氧化碳（CO2）能很好地留住太陽的熱量，大氣中該氣體的微小增加甚至能使地球變得更溫暖。碳補集、利用與封存（CCUS）是指能夠防止工廠和發電廠產生的二氧化碳導致全球暖化的各種技術。這個概念很簡單，過程中只有幾個主要步驟。第一步是捕捉工廠煙囪的碳排放。例如，可以在煙囪中放置過濾器，使碳被捕捉而無法進入大氣中。然後，將氣體透過管線輸送到可以儲存或使用的地方。如果儲存於地下，它就不會助長氣候危機。如果加以利用，例如，它可以用來幫助生長溫室植物或製造汽水。\n雖然CCUS專案顯然能造福環境，但這些專案並不單純，因為有許多問題需要處理，例如維護儲存場址，這放慢了全球CCUS專案的啟動腳步。因此，目前運作的CCUS專案寥寥無幾，仍不足以認真協助解決世界的碳排放問題。\n這項技術的早期先行者是美國、加拿大和挪威。好消息是，CCUS現在已在其他國家獲得發展動能，過去三年內已有30個新專案啟動。國際能源署表示，必須有更多專案來防止碳排放過度加熱地球。"
+  },
+  "858": {
+    "question_zh": "為什麼要把二氧化碳放到地下？",
+    "options_zh": {
+      "A": "為了照亮溫室。",
+      "B": "為了冷卻汽水。",
+      "C": "為了限制全球暖化。",
+      "D": "為了惡化氣候變遷。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第38 － 42 題\n二氧化碳（CO2）能很好地留住太陽的熱量，大氣中該氣體的微小增加甚至能使地球變得更溫暖。碳補集、利用與封存（CCUS）是指能夠防止工廠和發電廠產生的二氧化碳導致全球暖化的各種技術。這個概念很簡單，過程中只有幾個主要步驟。第一步是捕捉工廠煙囪的碳排放。例如，可以在煙囪中放置過濾器，使碳被捕捉而無法進入大氣中。然後，將氣體透過管線輸送到可以儲存或使用的地方。如果儲存於地下，它就不會助長氣候危機。如果加以利用，例如，它可以用來幫助生長溫室植物或製造汽水。\n雖然CCUS專案顯然能造福環境，但這些專案並不單純，因為有許多問題需要處理，例如維護儲存場址，這放慢了全球CCUS專案的啟動腳步。因此，目前運作的CCUS專案寥寥無幾，仍不足以認真協助解決世界的碳排放問題。\n這項技術的早期先行者是美國、加拿大和挪威。好消息是，CCUS現在已在其他國家獲得發展動能，過去三年內已有30個新專案啟動。國際能源署表示，必須有更多專案來防止碳排放過度加熱地球。"
+  },
+  "859": {
+    "question_zh": "下列何者與第二段中的「momentum」意思最接近？",
+    "options_zh": {
+      "A": "減少",
+      "B": "進展、動能",
+      "C": "財富",
+      "D": "運氣、幸運"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第38 － 42 題\n二氧化碳（CO2）能很好地留住太陽的熱量，大氣中該氣體的微小增加甚至能使地球變得更溫暖。碳補集、利用與封存（CCUS）是指能夠防止工廠和發電廠產生的二氧化碳導致全球暖化的各種技術。這個概念很簡單，過程中只有幾個主要步驟。第一步是捕捉工廠煙囪的碳排放。例如，可以在煙囪中放置過濾器，使碳被捕捉而無法進入大氣中。然後，將氣體透過管線輸送到可以儲存或使用的地方。如果儲存於地下，它就不會助長氣候危機。如果加以利用，例如，它可以用來幫助生長溫室植物或製造汽水。\n雖然CCUS專案顯然能造福環境，但這些專案並不單純，因為有許多問題需要處理，例如維護儲存場址，這放慢了全球CCUS專案的啟動腳步。因此，目前運作的CCUS專案寥寥無幾，仍不足以認真協助解決世界的碳排放問題。\n這項技術的早期先行者是美國、加拿大和挪威。好消息是，CCUS現在已在其他國家獲得發展動能，過去三年內已有30個新專案啟動。國際能源署表示，必須有更多專案來防止碳排放過度加熱地球。"
+  },
+  "860": {
+    "question_zh": "從第二段可以得出什麼結論？",
+    "options_zh": {
+      "A": "為了省錢，CCUS將從現在開始停止。",
+      "B": "使用CCUS的國家數量可能會增加。",
+      "C": "CCUS有益於解決儲存場址維護等問題。",
+      "D": "現有的CCUS專案足以停止地球變暖。"
+    },
+    "passage_zh": "▲ 閱讀下文，回答第38 － 42 題\n二氧化碳（CO2）能很好地留住太陽的熱量，大氣中該氣體的微小增加甚至能使地球變得更溫暖。碳補集、利用與封存（CCUS）是指能夠防止工廠和發電廠產生的二氧化碳導致全球暖化的各種技術。這個概念很簡單，過程中只有幾個主要步驟。第一步是捕捉工廠煙囪的碳排放。例如，可以在煙囪中放置過濾器，使碳被捕捉而無法進入大氣中。然後，將氣體透過管線輸送到可以儲存或使用的地方。如果儲存於地下，它就不會助長氣候危機。如果加以利用，例如，它可以用來幫助生長溫室植物或製造汽水。\n雖然CCUS專案顯然能造福環境，但這些專案並不單純，因為有許多問題需要處理，例如維護儲存場址，這放慢了全球CCUS專案的啟動腳步。因此，目前運作的CCUS專案寥寥無幾，仍不足以認真協助解決世界的碳排放問題。\n這項技術的早期先行者是美國、加拿大和挪威。好消息是，CCUS現在已在其他國家獲得發展動能，過去三年內已有30個新專案啟動。國際能源署表示，必須有更多專案來防止碳排放過度加熱地球。"
+  }
+}
