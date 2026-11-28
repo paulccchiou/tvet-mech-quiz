@@ -403,14 +403,12 @@ function renderQuestion() {
 
   document.getElementById("q-stem").textContent = q.question;
 
-  // Original cropped image button (opens maximized modal) + copy button
+  // Original cropped image button (opens maximized modal)
   const imgBox = document.getElementById("q-image-box");
   const imgBtn = document.getElementById("q-image-btn");
-  const copyBtn = document.getElementById("q-image-copy-btn");
   if (q.image) {
     imgBtn.dataset.modalImg = q.image;
     imgBtn.dataset.modalTitle = `${qLabel(q)} 原卷題目截圖`;
-    copyBtn.dataset.copyImg = q.image;
     imgBox.hidden = false;
   } else {
     imgBox.hidden = true;
