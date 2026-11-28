@@ -86,6 +86,7 @@ function showView(name) {
   document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
   document.getElementById(`view-${name}`).classList.add("active");
   document.querySelectorAll(".navbtn").forEach(b => b.classList.toggle("active", b.dataset.view === name));
+  document.body.classList.toggle("in-quiz", name === "quiz");
   if (name === "home") renderResumeBlock();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
@@ -121,6 +122,7 @@ async function boot() {
   attachResultHandlers();
   attachHistoryHandlers();
   attachSearchHandlers();
+  attachImageModalHandlers();
   attachNav();
   attachNavGuard();
   showView("home");
@@ -386,6 +388,9 @@ function renderQuestion() {
     pBody.textContent = q.passage || "";
     if (q.passage_image) {
       pImg.src = q.passage_image;
+      pImg.dataset.modalImg = q.passage_image;
+      pImg.dataset.modalTitle = `${qLabel(q)} 題組原卷截圖`;
+      pImg.title = "點擊放大檢視原卷截圖";
       pImgWrap.hidden = false;
     } else {
       pImgWrap.hidden = true;
@@ -398,18 +403,15 @@ function renderQuestion() {
 
   document.getElementById("q-stem").textContent = q.question;
 
-  // Original cropped image
+  // Original cropped image button (opens maximized modal)
   const imgBox = document.getElementById("q-image-box");
-  const imgEl = document.getElementById("q-image");
+  const imgBtn = document.getElementById("q-image-btn");
   if (q.image) {
-    imgEl.src = q.image;
+    imgBtn.dataset.modalImg = q.image;
+    imgBtn.dataset.modalTitle = `${qLabel(q)} 原卷題目截圖`;
     imgBox.hidden = false;
-    const hasGraphicPlaceholder = Object.values(q.options || {}).some(v => String(v).includes("請見原卷截圖"));
-    const mentionsFig = /如圖|下圖|附圖|右圖|左圖|圖\s*[（(]|表\s*[（(]/i.test(q.question);
-    imgBox.open = hasGraphicPlaceholder || mentionsFig || q.subject === "mathc" || q.subject === "pro1";
   } else {
     imgBox.hidden = true;
-    imgBox.open = false;
   }
 
   // Options (single choice)
@@ -854,10 +856,10 @@ function detailItem(q, picked, ok, note) {
       + `<span class="opt-text">${escapeHtml(text)}${mark}</span></li>`;
   }
   const passageHtml = q.passage
-    ? `<details class="passage-box"><summary>題組引文／閱讀文章</summary><div class="passage-body"><div class="passage-text">${escapeHtml(q.passage)}</div>${q.passage_image ? `<div class="passage-img-wrap"><img src="${escapeHtml(q.passage_image)}" alt="題組原卷截圖" loading="lazy" /></div>` : ""}</div></details>`
+    ? `<details class="passage-box"><summary>題組引文／閱讀文章</summary><div class="passage-body"><div class="passage-text">${escapeHtml(q.passage)}</div>${q.passage_image ? `<div class="passage-img-wrap"><img src="${escapeHtml(q.passage_image)}" data-modal-img="${escapeHtml(q.passage_image)}" data-modal-title="${escapeHtml(qLabel(q))} 題組原卷截圖" title="點擊放大檢視" alt="題組原卷截圖" loading="lazy" /></div>` : ""}</div></details>`
     : "";
   const imageHtml = q.image
-    ? `<details class="image-box"><summary>觀看原卷題目截圖</summary><div class="image-body"><img src="${escapeHtml(q.image)}" alt="原卷截圖" loading="lazy" /></div></details>`
+    ? `<div class="image-btn-row"><button type="button" class="img-modal-btn" data-modal-img="${escapeHtml(q.image)}" data-modal-title="${escapeHtml(qLabel(q))} 原卷題目截圖">🔍 觀看原卷題目截圖</button></div>`
     : "";
   const noteHtml = note
     ? `<div class="note-view"><div class="note-label">我的筆記</div><div class="note-text">${escapeHtml(note)}</div></div>`
@@ -952,7 +954,7 @@ function searchItem(q, query, note) {
     ? `<details class="passage-box"><summary>題組引文／閱讀文章</summary><div class="passage-body"><div class="passage-text">${highlight(q.passage, query)}</div></div></details>`
     : "";
   const imageHtml = q.image
-    ? `<details class="image-box"><summary>觀看原卷題目截圖</summary><div class="image-body"><img src="${escapeHtml(q.image)}" alt="原卷截圖" loading="lazy" /></div></details>`
+    ? `<div class="image-btn-row"><button type="button" class="img-modal-btn" data-modal-img="${escapeHtml(q.image)}" data-modal-title="${escapeHtml(qLabel(q))} 原卷題目截圖">🔍 觀看原卷題目截圖</button></div>`
     : "";
   const noteHtml = note
     ? `<div class="note-view"><div class="note-label">我的筆記</div><div class="note-text">${highlight(note, query)}</div></div>`
@@ -975,6 +977,84 @@ function highlight(text, query) {
   const esc = escapeHtml(String(text));
   const q = escapeHtml(query).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   return esc.replace(new RegExp(q, "gi"), m => `<mark>${m}</mark>`);
+}
+
+// ===== Maximized Image Modal =====
+let modalZoom = null; // null = fit-to-screen, otherwise scale factor (e.g. 1.0, 1.25, 1.5, ...)
+
+function applyModalZoom() {
+  const img = document.getElementById("img-modal-img");
+  const body = document.getElementById("img-modal-body");
+  const pct = document.getElementById("img-zoom-pct");
+  if (modalZoom == null) {
+    img.className = "fit";
+    img.style.width = "";
+    body.classList.remove("zoomed");
+    pct.textContent = "適應";
+  } else {
+    const baseW = img.naturalWidth || 900;
+    img.className = "zoomed";
+    img.style.width = `${Math.round(baseW * modalZoom)}px`;
+    body.classList.add("zoomed");
+    pct.textContent = `${Math.round(modalZoom * 100)}%`;
+  }
+}
+
+function openImageModal(src, title) {
+  if (!src) return;
+  const modal = document.getElementById("img-modal");
+  const img = document.getElementById("img-modal-img");
+  document.getElementById("img-modal-title").textContent = title || "原卷題目截圖";
+  modalZoom = null;
+  img.src = src;
+  applyModalZoom();
+  modal.hidden = false;
+  document.body.classList.add("modal-open");
+}
+
+function closeImageModal() {
+  const modal = document.getElementById("img-modal");
+  if (modal.hidden) return;
+  modal.hidden = true;
+  document.body.classList.remove("modal-open");
+}
+
+function attachImageModalHandlers() {
+  const modal = document.getElementById("img-modal");
+  const img = document.getElementById("img-modal-img");
+
+  document.addEventListener("click", (e) => {
+    const trigger = e.target.closest("[data-modal-img]");
+    if (!trigger) return;
+    openImageModal(trigger.dataset.modalImg, trigger.dataset.modalTitle);
+  });
+
+  document.getElementById("img-modal-close").addEventListener("click", closeImageModal);
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeImageModal();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !modal.hidden) closeImageModal();
+  });
+
+  document.getElementById("img-zoom-in").addEventListener("click", () => {
+    modalZoom = modalZoom == null ? 1.25 : Math.min(3.0, Number((modalZoom + 0.25).toFixed(2)));
+    applyModalZoom();
+  });
+  document.getElementById("img-zoom-out").addEventListener("click", () => {
+    if (modalZoom == null) { modalZoom = 0.75; }
+    else if (modalZoom <= 0.5) { modalZoom = null; }
+    else { modalZoom = Number((modalZoom - 0.25).toFixed(2)); }
+    applyModalZoom();
+  });
+  document.getElementById("img-zoom-reset").addEventListener("click", () => {
+    modalZoom = null;
+    applyModalZoom();
+  });
+  img.addEventListener("click", () => {
+    modalZoom = modalZoom == null ? 1.0 : null;
+    applyModalZoom();
+  });
 }
 
 // ===== Utils =====

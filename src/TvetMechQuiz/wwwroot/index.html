@@ -113,13 +113,10 @@
         <!-- 題幹（位於選項上方） -->
         <div class="qstem" id="q-stem"></div>
 
-        <!-- 原卷題目截圖（可收合，保留公式、機械圖與工程圖表） -->
-        <details class="image-box" id="q-image-box" hidden>
-          <summary>觀看原卷題目截圖（含完整公式／機械圖排版）</summary>
-          <div class="image-body">
-            <img id="q-image" alt="原卷題目截圖" loading="lazy" />
-          </div>
-        </details>
+        <!-- 原卷題目截圖（點擊開啟最大 Modal 檢視） -->
+        <div class="image-btn-row" id="q-image-box" hidden>
+          <button type="button" class="img-modal-btn" id="q-image-btn">🔍 觀看原卷題目截圖（含完整公式／機械圖）</button>
+        </div>
 
         <!-- 單選選項區 -->
         <ul class="options" id="q-options"></ul>
@@ -240,6 +237,25 @@
       </div>
     </section>
   </main>
+
+  <!-- ===== Maximized Image Modal ===== -->
+  <div id="img-modal" class="img-modal" hidden role="dialog" aria-modal="true" aria-labelledby="img-modal-title">
+    <div class="img-modal-dialog">
+      <div class="img-modal-header">
+        <span class="img-modal-title" id="img-modal-title">原卷題目截圖</span>
+        <div class="img-modal-controls">
+          <button type="button" class="ghost" id="img-zoom-out" title="縮小">－</button>
+          <button type="button" class="ghost" id="img-zoom-reset" title="適應視窗">適應視窗</button>
+          <button type="button" class="ghost" id="img-zoom-in" title="放大">＋</button>
+          <span class="img-zoom-pct" id="img-zoom-pct">適應</span>
+          <button type="button" class="img-modal-close" id="img-modal-close" title="關閉 (Esc)">✕ 關閉</button>
+        </div>
+      </div>
+      <div class="img-modal-body" id="img-modal-body">
+        <img id="img-modal-img" alt="原卷截圖" />
+      </div>
+    </div>
+  </div>
 
   <script src="app.js"></script>
 </body>
