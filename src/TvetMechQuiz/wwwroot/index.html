@@ -113,9 +113,10 @@
         <!-- 題幹（位於選項上方） -->
         <div class="qstem" id="q-stem"></div>
 
-        <!-- 原卷題目截圖（點擊開啟最大 Modal 檢視） -->
+        <!-- 原卷題目截圖（點擊開啟最大 Modal 檢視或複製圖片） -->
         <div class="image-btn-row" id="q-image-box" hidden>
           <button type="button" class="img-modal-btn" id="q-image-btn">🔍 觀看原卷題目截圖（含完整公式／機械圖）</button>
+          <button type="button" class="img-copy-btn" id="q-image-copy-btn">📋 複製圖片</button>
         </div>
 
         <!-- 單選選項區 -->
@@ -244,6 +245,7 @@
       <div class="img-modal-header">
         <span class="img-modal-title" id="img-modal-title">原卷題目截圖</span>
         <div class="img-modal-controls">
+          <button type="button" class="img-copy-btn" id="img-modal-copy" title="複製圖片到剪貼簿">📋 複製圖片</button>
           <button type="button" class="ghost" id="img-zoom-out" title="縮小">－</button>
           <button type="button" class="ghost" id="img-zoom-reset" title="適應視窗">適應視窗</button>
           <button type="button" class="ghost" id="img-zoom-in" title="放大">＋</button>

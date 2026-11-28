@@ -403,12 +403,14 @@ function renderQuestion() {
 
   document.getElementById("q-stem").textContent = q.question;
 
-  // Original cropped image button (opens maximized modal)
+  // Original cropped image button (opens maximized modal) + copy button
   const imgBox = document.getElementById("q-image-box");
   const imgBtn = document.getElementById("q-image-btn");
+  const copyBtn = document.getElementById("q-image-copy-btn");
   if (q.image) {
     imgBtn.dataset.modalImg = q.image;
     imgBtn.dataset.modalTitle = `${qLabel(q)} 原卷題目截圖`;
+    copyBtn.dataset.copyImg = q.image;
     imgBox.hidden = false;
   } else {
     imgBox.hidden = true;
@@ -859,7 +861,7 @@ function detailItem(q, picked, ok, note) {
     ? `<details class="passage-box"><summary>題組引文／閱讀文章</summary><div class="passage-body"><div class="passage-text">${escapeHtml(q.passage)}</div>${q.passage_image ? `<div class="passage-img-wrap"><img src="${escapeHtml(q.passage_image)}" data-modal-img="${escapeHtml(q.passage_image)}" data-modal-title="${escapeHtml(qLabel(q))} 題組原卷截圖" title="點擊放大檢視" alt="題組原卷截圖" loading="lazy" /></div>` : ""}</div></details>`
     : "";
   const imageHtml = q.image
-    ? `<div class="image-btn-row"><button type="button" class="img-modal-btn" data-modal-img="${escapeHtml(q.image)}" data-modal-title="${escapeHtml(qLabel(q))} 原卷題目截圖">🔍 觀看原卷題目截圖</button></div>`
+    ? `<div class="image-btn-row"><button type="button" class="img-modal-btn" data-modal-img="${escapeHtml(q.image)}" data-modal-title="${escapeHtml(qLabel(q))} 原卷題目截圖">🔍 觀看原卷題目截圖</button><button type="button" class="img-copy-btn" data-copy-img="${escapeHtml(q.image)}">📋 複製圖片</button></div>`
     : "";
   const noteHtml = note
     ? `<div class="note-view"><div class="note-label">我的筆記</div><div class="note-text">${escapeHtml(note)}</div></div>`
@@ -954,7 +956,7 @@ function searchItem(q, query, note) {
     ? `<details class="passage-box"><summary>題組引文／閱讀文章</summary><div class="passage-body"><div class="passage-text">${highlight(q.passage, query)}</div></div></details>`
     : "";
   const imageHtml = q.image
-    ? `<div class="image-btn-row"><button type="button" class="img-modal-btn" data-modal-img="${escapeHtml(q.image)}" data-modal-title="${escapeHtml(qLabel(q))} 原卷題目截圖">🔍 觀看原卷題目截圖</button></div>`
+    ? `<div class="image-btn-row"><button type="button" class="img-modal-btn" data-modal-img="${escapeHtml(q.image)}" data-modal-title="${escapeHtml(qLabel(q))} 原卷題目截圖">🔍 觀看原卷題目截圖</button><button type="button" class="img-copy-btn" data-copy-img="${escapeHtml(q.image)}">📋 複製圖片</button></div>`
     : "";
   const noteHtml = note
     ? `<div class="note-view"><div class="note-label">我的筆記</div><div class="note-text">${highlight(note, query)}</div></div>`
@@ -1010,6 +1012,7 @@ function openImageModal(src, title) {
   const img = document.getElementById("img-modal-img");
   const body = document.getElementById("img-modal-body");
   document.getElementById("img-modal-title").textContent = title || "原卷題目截圖";
+  document.getElementById("img-modal-copy").dataset.copyImg = src;
   modalZoom = 1.0;
   img.onload = () => applyModalZoom();
   img.src = src;
@@ -1018,6 +1021,37 @@ function openImageModal(src, title) {
   body.scrollLeft = 0;
   modal.hidden = false;
   document.body.classList.add("modal-open");
+}
+
+async function copyImageToClipboard(src, btn) {
+  if (!src) return;
+  const origText = btn ? btn.textContent : "";
+  try {
+    if (!navigator.clipboard || typeof ClipboardItem === "undefined") {
+      throw new Error("此瀏覽器不支援剪貼簿圖片寫入");
+    }
+    if (btn) { btn.disabled = true; btn.textContent = "複製中…"; }
+    const resp = await fetch(src);
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    let blob = await resp.blob();
+    if (blob.type !== "image/png") {
+      const bmp = await createImageBitmap(blob);
+      const canvas = document.createElement("canvas");
+      canvas.width = bmp.width;
+      canvas.height = bmp.height;
+      canvas.getContext("2d").drawImage(bmp, 0, 0);
+      blob = await new Promise((res, rej) =>
+        canvas.toBlob(b => (b ? res(b) : rej(new Error("PNG 轉換失敗"))), "image/png"));
+    }
+    await navigator.clipboard.write([new ClipboardItem({ "image/png": blob })]);
+    if (btn) {
+      btn.textContent = "✓ 已複製圖片";
+      setTimeout(() => { btn.textContent = origText; btn.disabled = false; }, 1600);
+    }
+  } catch (e) {
+    if (btn) { btn.textContent = origText; btn.disabled = false; }
+    alert(`複製圖片失敗：${e.message}（請確認在 HTTPS 或 localhost 環境下開啟）`);
+  }
 }
 
 function closeImageModal() {
@@ -1032,6 +1066,11 @@ function attachImageModalHandlers() {
   const img = document.getElementById("img-modal-img");
 
   document.addEventListener("click", (e) => {
+    const copyBtn = e.target.closest("[data-copy-img]");
+    if (copyBtn) {
+      copyImageToClipboard(copyBtn.dataset.copyImg, copyBtn);
+      return;
+    }
     const trigger = e.target.closest("[data-modal-img]");
     if (!trigger) return;
     openImageModal(trigger.dataset.modalImg, trigger.dataset.modalTitle);
